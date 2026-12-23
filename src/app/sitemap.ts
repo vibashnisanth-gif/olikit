@@ -79,6 +79,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.85,
     })
+
+    if (locale.slug === "uk") {
+      entries.push({
+        url: `${SITE_URL}/uk/guides/send-money-uk-to-india`,
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.85,
+      })
+    }
   }
 
   // Research reports (flagship editorial assets)

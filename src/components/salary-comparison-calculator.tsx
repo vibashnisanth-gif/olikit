@@ -23,8 +23,19 @@ export function SalaryComparisonCalculator() {
   const [filingStatus, setFilingStatus] = useState<"single" | "married">("single")
   const [showPPP, setShowPPP] = useState(true)
   const [initialized, setInitialized] = useState(false)
+  const [copied, setCopied] = useState(false)
   const countries = getAllCountries()
   const taxCalc = useMemo(() => new TaxCalculator(), [])
+
+  const handleCopyLink = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    } catch {
+      setCopied(false)
+    }
+  }
 
   // Hydrate initial filter state from URL query params for shareable comparisons
   useEffect(() => {
@@ -155,6 +166,14 @@ export function SalaryComparisonCalculator() {
           />
           Show PPP-adjusted
         </label>
+
+        <button
+          type="button"
+          onClick={handleCopyLink}
+          className="ml-auto rounded-lg border border-zinc-300 bg-white px-3 py-2 text-xs font-medium text-zinc-700 shadow-sm hover:bg-zinc-50 hover:text-zinc-950 transition-colors cursor-pointer"
+        >
+          {copied ? "Link copied!" : "Copy share link"}
+        </button>
       </div>
 
       {/* Mobile card layout (<640px) to eliminate horizontal overflow */}
