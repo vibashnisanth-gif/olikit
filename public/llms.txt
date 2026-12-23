@@ -18,7 +18,7 @@ Olikit helps professionals, job seekers, and remote workers compare what an inco
 - [Product Manager Salary Index 2026](https://olikit.com/research/product-manager-salary-index-2026)
 
 ## Country Hubs & Calculators
-- [United States](https://olikit.com/us): Salaries, IRS tax calculator, mortgage calculator, and all 50 states.
+- [United States](https://olikit.com/us): Salaries, IRS tax calculator, mortgage calculator, all 50 states, and [Send Money from US to India (2026)](https://olikit.com/us/guides/send-money-us-to-india).
 - [United Kingdom](https://olikit.com/uk): Salaries, HMRC tax calculator, [Best Money Transfer Services in the UK (2026)](https://olikit.com/uk/guides/best-money-transfer-services), and [Send Money from UK to India (2026)](https://olikit.com/uk/guides/send-money-uk-to-india).
 - [Australia](https://olikit.com/au): Salaries, ATO tax calculator, and state hubs.
 - [Canada](https://olikit.com/ca): Salaries, CRA tax calculator, and provincial hubs.

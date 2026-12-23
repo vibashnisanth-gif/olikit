@@ -88,6 +88,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.85,
       })
     }
+
+    if (locale.slug === "us") {
+      entries.push({
+        url: `${SITE_URL}/us/guides/send-money-us-to-india`,
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.85,
+      })
+    }
   }
 
   // Research reports (flagship editorial assets)
