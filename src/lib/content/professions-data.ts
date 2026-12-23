@@ -37,7 +37,7 @@ export const professions: ProfessionData[] = [
     ],
     relatedTools: ["salary-calculator", "tax-calculator"],
     salaries: {
-      us: { average: 120000, entryLevel: 75000, experienced: 180000, rangeLow: 65000, rangeHigh: 220000 },
+      us: { average: 135980, entryLevel: 75000, experienced: 180000, rangeLow: 65000, rangeHigh: 220000 },
       uk: { average: 55000, entryLevel: 30000, experienced: 85000, rangeLow: 25000, rangeHigh: 110000 },
       au: { average: 110000, entryLevel: 65000, experienced: 160000, rangeLow: 55000, rangeHigh: 200000 },
       ca: { average: 85000, entryLevel: 50000, experienced: 130000, rangeLow: 45000, rangeHigh: 160000 },
@@ -63,7 +63,7 @@ export const professions: ProfessionData[] = [
     ],
     relatedTools: ["salary-calculator", "tax-calculator"],
     salaries: {
-      us: { average: 125000, entryLevel: 80000, experienced: 175000, rangeLow: 70000, rangeHigh: 210000 },
+      us: { average: 120230, entryLevel: 80000, experienced: 175000, rangeLow: 70000, rangeHigh: 210000 },
       uk: { average: 58000, entryLevel: 32000, experienced: 90000, rangeLow: 28000, rangeHigh: 115000 },
       au: { average: 115000, entryLevel: 70000, experienced: 165000, rangeLow: 60000, rangeHigh: 200000 },
       ca: { average: 88000, entryLevel: 55000, experienced: 135000, rangeLow: 50000, rangeHigh: 165000 },
@@ -89,7 +89,7 @@ export const professions: ProfessionData[] = [
     ],
     relatedTools: ["salary-calculator", "tax-calculator"],
     salaries: {
-      us: { average: 220000, entryLevel: 140000, experienced: 350000, rangeLow: 120000, rangeHigh: 400000 },
+      us: { average: 275930, entryLevel: 140000, experienced: 350000, rangeLow: 120000, rangeHigh: 400000 },
       uk: { average: 85000, entryLevel: 35000, experienced: 130000, rangeLow: 30000, rangeHigh: 155000 },
       au: { average: 180000, entryLevel: 90000, experienced: 300000, rangeLow: 75000, rangeHigh: 350000 },
       ca: { average: 200000, entryLevel: 100000, experienced: 350000, rangeLow: 85000, rangeHigh: 400000 },
@@ -115,7 +115,7 @@ export const professions: ProfessionData[] = [
     ],
     relatedTools: ["salary-calculator", "tax-calculator"],
     salaries: {
-      us: { average: 82000, entryLevel: 55000, experienced: 110000, rangeLow: 48000, rangeHigh: 130000 },
+      us: { average: 97550, entryLevel: 55000, experienced: 110000, rangeLow: 48000, rangeHigh: 130000 },
       uk: { average: 35000, entryLevel: 26000, experienced: 48000, rangeLow: 24000, rangeHigh: 55000 },
       au: { average: 80000, entryLevel: 55000, experienced: 105000, rangeLow: 50000, rangeHigh: 120000 },
       ca: { average: 75000, entryLevel: 55000, experienced: 100000, rangeLow: 50000, rangeHigh: 115000 },
@@ -141,7 +141,7 @@ export const professions: ProfessionData[] = [
     ],
     relatedTools: ["salary-calculator", "tax-calculator"],
     salaries: {
-      us: { average: 58000, entryLevel: 38000, experienced: 85000, rangeLow: 34000, rangeHigh: 95000 },
+      us: { average: 72040, entryLevel: 38000, experienced: 85000, rangeLow: 34000, rangeHigh: 95000 },
       uk: { average: 35000, entryLevel: 28000, experienced: 48000, rangeLow: 25000, rangeHigh: 52000 },
       au: { average: 75000, entryLevel: 55000, experienced: 100000, rangeLow: 50000, rangeHigh: 110000 },
       ca: { average: 65000, entryLevel: 45000, experienced: 90000, rangeLow: 40000, rangeHigh: 100000 },
@@ -167,7 +167,7 @@ export const professions: ProfessionData[] = [
     ],
     relatedTools: ["salary-calculator", "tax-calculator"],
     salaries: {
-      us: { average: 75000, entryLevel: 48000, experienced: 120000, rangeLow: 42000, rangeHigh: 140000 },
+      us: { average: 83680, entryLevel: 48000, experienced: 120000, rangeLow: 42000, rangeHigh: 140000 },
       uk: { average: 40000, entryLevel: 24000, experienced: 65000, rangeLow: 20000, rangeHigh: 80000 },
       au: { average: 80000, entryLevel: 50000, experienced: 120000, rangeLow: 45000, rangeHigh: 140000 },
       ca: { average: 65000, entryLevel: 42000, experienced: 100000, rangeLow: 38000, rangeHigh: 115000 },
@@ -193,7 +193,7 @@ export const professions: ProfessionData[] = [
     ],
     relatedTools: ["salary-calculator", "tax-calculator"],
     salaries: {
-      us: { average: 95000, entryLevel: 55000, experienced: 150000, rangeLow: 48000, rangeHigh: 180000 },
+      us: { average: 167790, entryLevel: 55000, experienced: 150000, rangeLow: 48000, rangeHigh: 180000 },
       uk: { average: 48000, entryLevel: 28000, experienced: 80000, rangeLow: 24000, rangeHigh: 100000 },
       au: { average: 95000, entryLevel: 55000, experienced: 140000, rangeLow: 48000, rangeHigh: 165000 },
       ca: { average: 75000, entryLevel: 45000, experienced: 115000, rangeLow: 40000, rangeHigh: 135000 },
@@ -219,7 +219,7 @@ export const professions: ProfessionData[] = [
     ],
     relatedTools: ["salary-calculator", "tax-calculator"],
     salaries: {
-      us: { average: 85000, entryLevel: 55000, experienced: 130000, rangeLow: 48000, rangeHigh: 150000 },
+      us: { average: 104110, entryLevel: 55000, experienced: 130000, rangeLow: 48000, rangeHigh: 150000 },
       uk: { average: 38000, entryLevel: 25000, experienced: 60000, rangeLow: 22000, rangeHigh: 72000 },
       au: { average: 85000, entryLevel: 55000, experienced: 125000, rangeLow: 50000, rangeHigh: 145000 },
       ca: { average: 70000, entryLevel: 45000, experienced: 105000, rangeLow: 40000, rangeHigh: 120000 },
@@ -245,7 +245,7 @@ export const professions: ProfessionData[] = [
     ],
     relatedTools: ["salary-calculator", "tax-calculator"],
     salaries: {
-      us: { average: 60000, entryLevel: 35000, experienced: 90000, rangeLow: 30000, rangeHigh: 105000 },
+      us: { average: 63190, entryLevel: 35000, experienced: 90000, rangeLow: 30000, rangeHigh: 105000 },
       uk: { average: 35000, entryLevel: 20000, experienced: 50000, rangeLow: 18000, rangeHigh: 58000 },
       au: { average: 85000, entryLevel: 50000, experienced: 120000, rangeLow: 45000, rangeHigh: 140000 },
       ca: { average: 65000, entryLevel: 38000, experienced: 95000, rangeLow: 32000, rangeHigh: 110000 },
@@ -401,7 +401,7 @@ export const professions: ProfessionData[] = [
     ],
     relatedTools: ["salary-calculator", "tax-calculator"],
     salaries: {
-      us: { average: 105000, entryLevel: 65000, experienced: 160000, rangeLow: 55000, rangeHigh: 195000 },
+      us: { average: 129180, entryLevel: 65000, experienced: 160000, rangeLow: 55000, rangeHigh: 195000 },
       uk: { average: 48000, entryLevel: 28000, experienced: 75000, rangeLow: 24000, rangeHigh: 90000 },
       au: { average: 100000, entryLevel: 60000, experienced: 150000, rangeLow: 52000, rangeHigh: 180000 },
       ca: { average: 78000, entryLevel: 48000, experienced: 120000, rangeLow: 42000, rangeHigh: 145000 },
@@ -453,7 +453,7 @@ export const professions: ProfessionData[] = [
     ],
     relatedTools: ["salary-calculator", "tax-calculator"],
     salaries: {
-      us: { average: 75000, entryLevel: 50000, experienced: 115000, rangeLow: 42000, rangeHigh: 140000 },
+      us: { average: 103570, entryLevel: 50000, experienced: 115000, rangeLow: 42000, rangeHigh: 140000 },
       uk: { average: 40000, entryLevel: 25000, experienced: 65000, rangeLow: 22000, rangeHigh: 80000 },
       au: { average: 80000, entryLevel: 50000, experienced: 120000, rangeLow: 45000, rangeHigh: 140000 },
       ca: { average: 62000, entryLevel: 40000, experienced: 95000, rangeLow: 35000, rangeHigh: 115000 },
@@ -505,7 +505,7 @@ export const professions: ProfessionData[] = [
     ],
     relatedTools: ["salary-calculator", "tax-calculator"],
     salaries: {
-      us: { average: 85000, entryLevel: 55000, experienced: 130000, rangeLow: 48000, rangeHigh: 155000 },
+      us: { average: 102320, entryLevel: 55000, experienced: 130000, rangeLow: 48000, rangeHigh: 155000 },
       uk: { average: 42000, entryLevel: 26000, experienced: 68000, rangeLow: 22000, rangeHigh: 85000 },
       au: { average: 90000, entryLevel: 55000, experienced: 135000, rangeLow: 48000, rangeHigh: 160000 },
       ca: { average: 68000, entryLevel: 42000, experienced: 105000, rangeLow: 38000, rangeHigh: 125000 },
