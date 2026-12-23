@@ -50,7 +50,7 @@ export default function financial_analystHubPage() {
       badge: "Career Intelligence",
       title: "Financial Analyst Salary & Career Intelligence",
       description: "Research financial analyst salaries, compare compensation across countries, evaluate career progression, and understand how finance expertise affects earnings.",
-      cta: { label: "View Salary by Country", href: "/financial-analyst-salary-by-country" },
+      cta: { label: "View Salary by Country", href: "/financial-analyst" },
       secondaryCta: { label: "Salary Index 2026", href: "/research/financial-analyst-salary-index-2026" },
     },
     salaryCards: [
@@ -85,12 +85,12 @@ export default function financial_analystHubPage() {
       { label: "Statistics Canada", url: "https://www.statcan.gc.ca" },
     ],
     relatedPages: [
-      { label: "Financial Analyst Salary", href: "/financial-analyst-salary" },
-      { label: "Salary by Country", href: "/financial-analyst-salary-by-country" },
-      { label: "Highest Paying Countries", href: "/financial-analyst-highest-paying-countries" },
-      { label: "Best Countries Overview", href: "/financial-analyst-best-countries" },
-      { label: "PPP-Adjusted Salary", href: "/financial-analyst-ppp-adjusted-salary" },
-      { label: "Tax-Adjusted Salary", href: "/financial-analyst-tax-adjusted-salary" },
+      { label: "Financial Analyst Salary", href: "/financial-analyst" },
+      { label: "Salary by Country", href: "/financial-analyst" },
+      { label: "Highest Paying Countries", href: "/financial-analyst" },
+      { label: "Best Countries Overview", href: "/financial-analyst" },
+      { label: "PPP-Adjusted Salary", href: "/financial-analyst" },
+      { label: "Tax-Adjusted Salary", href: "/financial-analyst" },
       { label: "Salary Index 2026", href: "/research/financial-analyst-salary-index-2026" },    ],
   }
 

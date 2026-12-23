@@ -16,11 +16,11 @@ export const metadata: Metadata = {
 }
 
 const seComparisons = [
-  { flagA: "\u{1F1FA}\u{1F1F8}", nameA: "United States", flagB: "\u{1F1E8}\u{1F1E6}", nameB: "Canada", href: "/software-engineer-us-vs-canada" },
-  { flagA: "\u{1F1FA}\u{1F1F8}", nameA: "United States", flagB: "\u{1F1E6}\u{1F1FA}", nameB: "Australia", href: "/software-engineer-us-vs-australia" },
-  { flagA: "\u{1F1EC}\u{1F1E7}", nameA: "United Kingdom", flagB: "\u{1F1E6}\u{1F1FA}", nameB: "Australia", href: "/software-engineer-uk-vs-australia" },
-  { flagA: "\u{1F1EE}\u{1F1F3}", nameA: "India", flagB: "\u{1F1F8}\u{1F1EC}", nameB: "Singapore", href: "/software-engineer-india-vs-singapore" },
-  { flagA: "\u{1F1FA}\u{1F1F8}", nameA: "United States", flagB: "\u{1F1EC}\u{1F1E7}", nameB: "United Kingdom", href: "/software-engineer-us-vs-uk" },
+  { flagA: "\u{1F1FA}\u{1F1F8}", nameA: "United States", flagB: "\u{1F1E8}\u{1F1E6}", nameB: "Canada", href: "/comparisons/software-engineer-us-vs-canada" },
+  { flagA: "\u{1F1FA}\u{1F1F8}", nameA: "United States", flagB: "\u{1F1E6}\u{1F1FA}", nameB: "Australia", href: "/comparisons/software-engineer-us-vs-australia" },
+  { flagA: "\u{1F1EC}\u{1F1E7}", nameA: "United Kingdom", flagB: "\u{1F1E6}\u{1F1FA}", nameB: "Australia", href: "/comparisons/software-engineer-uk-vs-australia" },
+  { flagA: "\u{1F1EE}\u{1F1F3}", nameA: "India", flagB: "\u{1F1F8}\u{1F1EC}", nameB: "Singapore", href: "/comparisons/software-engineer-india-vs-singapore" },
+  { flagA: "\u{1F1FA}\u{1F1F8}", nameA: "United States", flagB: "\u{1F1EC}\u{1F1E7}", nameB: "United Kingdom", href: "/comparisons/software-engineer-us-vs-uk" },
 ]
 
 const dsComparisons = [
@@ -32,20 +32,20 @@ const dsComparisons = [
 ]
 
 const pmComparisons = [
-  { flagA: "\u{1F1FA}\u{1F1F8}", nameA: "United States", flagB: "\u{1F1EC}\u{1F1E7}", nameB: "United Kingdom", href: "/product-manager-us-vs-uk" },
-  { flagA: "\u{1F1FA}\u{1F1F8}", nameA: "United States", flagB: "\u{1F1E8}\u{1F1E6}", nameB: "Canada", href: "/product-manager-us-vs-canada" },
-  { flagA: "\u{1F1EC}\u{1F1E7}", nameA: "United Kingdom", flagB: "\u{1F1E6}\u{1F1FA}", nameB: "Australia", href: "/product-manager-uk-vs-australia" },
+  { flagA: "\u{1F1FA}\u{1F1F8}", nameA: "United States", flagB: "\u{1F1EC}\u{1F1E7}", nameB: "United Kingdom", href: "/comparisons/product-manager-us-vs-uk" },
+  { flagA: "\u{1F1FA}\u{1F1F8}", nameA: "United States", flagB: "\u{1F1E8}\u{1F1E6}", nameB: "Canada", href: "/comparisons/product-manager-us-vs-canada" },
+  { flagA: "\u{1F1EC}\u{1F1E7}", nameA: "United Kingdom", flagB: "\u{1F1E6}\u{1F1FA}", nameB: "Australia", href: "/comparisons/product-manager-uk-vs-australia" },
 ]
 
 const crossProfessionComparisons = [
-  { nameA: "Software Engineer", nameB: "Data Scientist", href: "/software-engineer-vs-data-scientist", desc: "Compare compensation, skills, education, and career outlook." },
-  { nameA: "Software Engineer", nameB: "Product Manager", href: "/software-engineer-vs-product-manager", desc: "Side-by-side analysis of salary, career path, and job satisfaction." },
-  { nameA: "Software Engineer", nameB: "Cybersecurity Analyst", href: "/software-engineer-vs-cybersecurity-analyst", desc: "Salary, demand, and skill set comparison." },
-  { nameA: "Data Scientist", nameB: "Software Engineer", href: "/data-scientist-vs-software-engineer", desc: "Compensation, education requirements, and career trajectory." },
-  { nameA: "Data Scientist", nameB: "Product Manager", href: "/data-scientist-vs-product-manager", desc: "Salary benchmarks and career progression." },
-  { nameA: "Data Scientist", nameB: "Data Analyst", href: "/data-scientist-vs-data-analyst", desc: "Role scope, compression, and skill comparison." },
-  { nameA: "Product Manager", nameB: "Software Engineer", href: "/product-manager-vs-software-engineer", desc: "PM-focused comparison of salary, career path, and skills." },
-  { nameA: "Product Manager", nameB: "Data Scientist", href: "/product-manager-vs-data-scientist", desc: "Compensation, education, and career progression analysis." },
+  { nameA: "Software Engineer", nameB: "Data Scientist", href: "/comparisons/software-engineer-vs-data-scientist", desc: "Compare compensation, skills, education, and career outlook." },
+  { nameA: "Software Engineer", nameB: "Product Manager", href: "/comparisons/software-engineer-vs-product-manager", desc: "Side-by-side analysis of salary, career path, and job satisfaction." },
+  { nameA: "Software Engineer", nameB: "Cybersecurity Analyst", href: "/comparisons/software-engineer-vs-cybersecurity-analyst", desc: "Salary, demand, and skill set comparison." },
+  { nameA: "Data Scientist", nameB: "Software Engineer", href: "/comparisons/data-scientist-vs-software-engineer", desc: "Compensation, education requirements, and career trajectory." },
+  { nameA: "Data Scientist", nameB: "Product Manager", href: "/comparisons/data-scientist-vs-product-manager", desc: "Salary benchmarks and career progression." },
+  { nameA: "Data Scientist", nameB: "Data Analyst", href: "/comparisons/data-scientist-vs-data-analyst", desc: "Role scope, compression, and skill comparison." },
+  { nameA: "Product Manager", nameB: "Software Engineer", href: "/comparisons/product-manager-vs-software-engineer", desc: "PM-focused comparison of salary, career path, and skills." },
+  { nameA: "Product Manager", nameB: "Data Scientist", href: "/comparisons/product-manager-vs-data-scientist", desc: "Compensation, education, and career progression analysis." },
 ]
 
 export default function ComparisonsHubPage() {

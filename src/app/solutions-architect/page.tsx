@@ -50,7 +50,7 @@ export default function solutions_architectHubPage() {
       badge: "Career Intelligence",
       title: "Solutions Architect Salary & Career Intelligence",
       description: "Research solutions architect salaries, compare compensation across countries, evaluate career progression, and understand how architecture expertise affects earnings.",
-      cta: { label: "View Salary by Country", href: "/solutions-architect-salary-by-country" },
+      cta: { label: "View Salary by Country", href: "/solutions-architect" },
       secondaryCta: { label: "Salary Index 2026", href: "/research/solutions-architect-salary-index-2026" },
     },
     salaryCards: [
@@ -85,12 +85,12 @@ export default function solutions_architectHubPage() {
       { label: "Statistics Canada", url: "https://www.statcan.gc.ca" },
     ],
     relatedPages: [
-      { label: "Solutions Architect Salary", href: "/solutions-architect-salary" },
-      { label: "Salary by Country", href: "/solutions-architect-salary-by-country" },
-      { label: "Highest Paying Countries", href: "/solutions-architect-highest-paying-countries" },
-      { label: "Best Countries Overview", href: "/solutions-architect-best-countries" },
-      { label: "PPP-Adjusted Salary", href: "/solutions-architect-ppp-adjusted-salary" },
-      { label: "Tax-Adjusted Salary", href: "/solutions-architect-tax-adjusted-salary" },
+      { label: "Solutions Architect Salary", href: "/solutions-architect" },
+      { label: "Salary by Country", href: "/solutions-architect" },
+      { label: "Highest Paying Countries", href: "/solutions-architect" },
+      { label: "Best Countries Overview", href: "/solutions-architect" },
+      { label: "PPP-Adjusted Salary", href: "/solutions-architect" },
+      { label: "Tax-Adjusted Salary", href: "/solutions-architect" },
       { label: "Salary Index 2026", href: "/research/solutions-architect-salary-index-2026" },    ],
   }
 

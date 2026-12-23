@@ -50,7 +50,7 @@ export default function business_analystHubPage() {
       badge: "Career Intelligence",
       title: "Business Analyst Salary & Career Intelligence",
       description: "Research business analyst salaries, compare compensation across countries, evaluate career progression, and understand how business analysis skills affect earnings.",
-      cta: { label: "View Salary by Country", href: "/business-analyst-salary-by-country" },
+      cta: { label: "View Salary by Country", href: "/business-analyst" },
       secondaryCta: { label: "Salary Index 2026", href: "/research/business-analyst-salary-index-2026" },
     },
     salaryCards: [
@@ -85,12 +85,12 @@ export default function business_analystHubPage() {
       { label: "Statistics Canada", url: "https://www.statcan.gc.ca" },
     ],
     relatedPages: [
-      { label: "Business Analyst Salary", href: "/business-analyst-salary" },
-      { label: "Salary by Country", href: "/business-analyst-salary-by-country" },
-      { label: "Highest Paying Countries", href: "/business-analyst-highest-paying-countries" },
-      { label: "Best Countries Overview", href: "/business-analyst-best-countries" },
-      { label: "PPP-Adjusted Salary", href: "/business-analyst-ppp-adjusted-salary" },
-      { label: "Tax-Adjusted Salary", href: "/business-analyst-tax-adjusted-salary" },
+      { label: "Business Analyst Salary", href: "/business-analyst" },
+      { label: "Salary by Country", href: "/business-analyst" },
+      { label: "Highest Paying Countries", href: "/business-analyst" },
+      { label: "Best Countries Overview", href: "/business-analyst" },
+      { label: "PPP-Adjusted Salary", href: "/business-analyst" },
+      { label: "Tax-Adjusted Salary", href: "/business-analyst" },
       { label: "Salary Index 2026", href: "/research/business-analyst-salary-index-2026" },    ],
   }
 

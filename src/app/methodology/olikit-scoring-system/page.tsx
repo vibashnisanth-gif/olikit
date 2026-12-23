@@ -432,8 +432,8 @@ export default function OlikitScoringSystemPage() {
         <section className="rounded-xl border border-zinc-200 bg-white px-6 py-8 shadow-sm sm:px-8">
           <h2 className="mb-4 text-2xl font-semibold text-zinc-950">Related Intelligence</h2>
           <div className="flex flex-wrap gap-2">
-            <a href="/professions/software-engineer" className="rounded-md bg-zinc-100 px-3 py-1.5 text-sm font-medium text-zinc-700 transition hover:bg-zinc-200">Software Engineer Hub</a>
-            <a href="/professions/data-scientist" className="rounded-md bg-zinc-100 px-3 py-1.5 text-sm font-medium text-zinc-700 transition hover:bg-zinc-200">Data Scientist Hub</a>
+            <a href="/software-engineer" className="rounded-md bg-zinc-100 px-3 py-1.5 text-sm font-medium text-zinc-700 transition hover:bg-zinc-200">Software Engineer Hub</a>
+            <a href="/data-scientist" className="rounded-md bg-zinc-100 px-3 py-1.5 text-sm font-medium text-zinc-700 transition hover:bg-zinc-200">Data Scientist Hub</a>
             <a href="/research/software-engineer-salary-index-2026" className="rounded-md bg-zinc-100 px-3 py-1.5 text-sm font-medium text-zinc-700 transition hover:bg-zinc-200">Software Engineer Research</a>
             <a href="/research/data-scientist-salary-index-2026" className="rounded-md bg-zinc-100 px-3 py-1.5 text-sm font-medium text-zinc-700 transition hover:bg-zinc-200">Data Scientist Research</a>
             <a href="/rankings/highest-paying-countries-data-scientists" className="rounded-md bg-zinc-100 px-3 py-1.5 text-sm font-medium text-zinc-700 transition hover:bg-zinc-200">Highest Paying Countries</a>

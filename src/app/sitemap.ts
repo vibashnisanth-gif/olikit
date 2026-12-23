@@ -133,7 +133,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "rankings/highest-paying-cities-data-scientists",
     "rankings/highest-paying-countries-data-scientists",
     "rankings/highest-paying-cities-product-managers",
-    "best-countries-for-product-managers",
+    "rankings/best-countries-for-product-managers",
   ]
 
   for (const page of rankingPages) {

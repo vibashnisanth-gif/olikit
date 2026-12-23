@@ -50,7 +50,7 @@ export default function ai_engineerHubPage() {
       badge: "Career Intelligence",
       title: "AI Engineer Salary & Career Intelligence",
       description: "Research AI engineer salaries, compare compensation across countries, evaluate career progression, and understand how taxes and cost of living affect take-home earnings.",
-      cta: { label: "View Salary by Country", href: "/ai-engineer-salary-by-country" },
+      cta: { label: "View Salary by Country", href: "/ai-engineer" },
       secondaryCta: { label: "Salary Index 2026", href: "/research/ai-engineer-salary-index-2026" },
     },
     salaryCards: [
@@ -86,12 +86,12 @@ export default function ai_engineerHubPage() {
       { label: "Statistics Canada", url: "https://www.statcan.gc.ca" },
     ],
     relatedPages: [
-      { label: "AI Engineer Salary", href: "/ai-engineer-salary" },
-      { label: "Salary by Country", href: "/ai-engineer-salary-by-country" },
-      { label: "Highest Paying Countries", href: "/ai-engineer-highest-paying-countries" },
-      { label: "Best Countries Overview", href: "/ai-engineer-best-countries" },
-      { label: "PPP-Adjusted Salary", href: "/ai-engineer-ppp-adjusted-salary" },
-      { label: "Tax-Adjusted Salary", href: "/ai-engineer-tax-adjusted-salary" },
+      { label: "AI Engineer Salary", href: "/ai-engineer" },
+      { label: "Salary by Country", href: "/ai-engineer" },
+      { label: "Highest Paying Countries", href: "/ai-engineer" },
+      { label: "Best Countries Overview", href: "/ai-engineer" },
+      { label: "PPP-Adjusted Salary", href: "/ai-engineer" },
+      { label: "Tax-Adjusted Salary", href: "/ai-engineer" },
       { label: "Salary Index 2026", href: "/research/ai-engineer-salary-index-2026" },    ],
   }
 

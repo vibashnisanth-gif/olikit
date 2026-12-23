@@ -50,7 +50,7 @@ export default function machine_learning_engineerHubPage() {
       badge: "Career Intelligence",
       title: "Machine Learning Engineer Salary & Career Intelligence",
       description: "Research machine learning engineer salaries, compare compensation across countries, evaluate career progression, and understand how taxes and cost of living affect take-home earnings.",
-      cta: { label: "View Salary by Country", href: "/machine-learning-engineer-salary-by-country" },
+      cta: { label: "View Salary by Country", href: "/machine-learning-engineer" },
       secondaryCta: { label: "Salary Index 2026", href: "/research/machine-learning-engineer-salary-index-2026" },
     },
     salaryCards: [
@@ -85,12 +85,12 @@ export default function machine_learning_engineerHubPage() {
       { label: "Statistics Canada", url: "https://www.statcan.gc.ca" },
     ],
     relatedPages: [
-      { label: "Machine Learning Engineer Salary", href: "/machine-learning-engineer-salary" },
-      { label: "Salary by Country", href: "/machine-learning-engineer-salary-by-country" },
-      { label: "Highest Paying Countries", href: "/machine-learning-engineer-highest-paying-countries" },
-      { label: "Best Countries Overview", href: "/machine-learning-engineer-best-countries" },
-      { label: "PPP-Adjusted Salary", href: "/machine-learning-engineer-ppp-adjusted-salary" },
-      { label: "Tax-Adjusted Salary", href: "/machine-learning-engineer-tax-adjusted-salary" },
+      { label: "Machine Learning Engineer Salary", href: "/machine-learning-engineer" },
+      { label: "Salary by Country", href: "/machine-learning-engineer" },
+      { label: "Highest Paying Countries", href: "/machine-learning-engineer" },
+      { label: "Best Countries Overview", href: "/machine-learning-engineer" },
+      { label: "PPP-Adjusted Salary", href: "/machine-learning-engineer" },
+      { label: "Tax-Adjusted Salary", href: "/machine-learning-engineer" },
       { label: "Salary Index 2026", href: "/research/machine-learning-engineer-salary-index-2026" },    ],
   }
 

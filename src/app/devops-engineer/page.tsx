@@ -50,7 +50,7 @@ export default function devops_engineerHubPage() {
       badge: "Career Intelligence",
       title: "DevOps Engineer Salary & Career Intelligence",
       description: "Research DevOps engineer salaries, compare compensation across countries, evaluate career progression, and understand how infrastructure automation skills affect earnings.",
-      cta: { label: "View Salary by Country", href: "/devops-engineer-salary-by-country" },
+      cta: { label: "View Salary by Country", href: "/devops-engineer" },
       secondaryCta: { label: "Salary Index 2026", href: "/research/devops-engineer-salary-index-2026" },
     },
     salaryCards: [
@@ -85,12 +85,12 @@ export default function devops_engineerHubPage() {
       { label: "Statistics Canada", url: "https://www.statcan.gc.ca" },
     ],
     relatedPages: [
-      { label: "DevOps Engineer Salary", href: "/devops-engineer-salary" },
-      { label: "Salary by Country", href: "/devops-engineer-salary-by-country" },
-      { label: "Highest Paying Countries", href: "/devops-engineer-highest-paying-countries" },
-      { label: "Best Countries Overview", href: "/devops-engineer-best-countries" },
-      { label: "PPP-Adjusted Salary", href: "/devops-engineer-ppp-adjusted-salary" },
-      { label: "Tax-Adjusted Salary", href: "/devops-engineer-tax-adjusted-salary" },
+      { label: "DevOps Engineer Salary", href: "/devops-engineer" },
+      { label: "Salary by Country", href: "/devops-engineer" },
+      { label: "Highest Paying Countries", href: "/devops-engineer" },
+      { label: "Best Countries Overview", href: "/devops-engineer" },
+      { label: "PPP-Adjusted Salary", href: "/devops-engineer" },
+      { label: "Tax-Adjusted Salary", href: "/devops-engineer" },
       { label: "Salary Index 2026", href: "/research/devops-engineer-salary-index-2026" },    ],
   }
 

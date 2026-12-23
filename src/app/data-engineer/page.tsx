@@ -50,7 +50,7 @@ export default function data_engineerHubPage() {
       badge: "Career Intelligence",
       title: "Data Engineer Salary & Career Intelligence",
       description: "Research data engineer salaries, compare compensation across countries, evaluate career progression, and understand how data infrastructure skills affect earnings.",
-      cta: { label: "View Salary by Country", href: "/data-engineer-salary-by-country" },
+      cta: { label: "View Salary by Country", href: "/data-engineer" },
       secondaryCta: { label: "Salary Index 2026", href: "/research/data-engineer-salary-index-2026" },
     },
     salaryCards: [
@@ -85,12 +85,12 @@ export default function data_engineerHubPage() {
       { label: "Statistics Canada", url: "https://www.statcan.gc.ca" },
     ],
     relatedPages: [
-      { label: "Data Engineer Salary", href: "/data-engineer-salary" },
-      { label: "Salary by Country", href: "/data-engineer-salary-by-country" },
-      { label: "Highest Paying Countries", href: "/data-engineer-highest-paying-countries" },
-      { label: "Best Countries Overview", href: "/data-engineer-best-countries" },
-      { label: "PPP-Adjusted Salary", href: "/data-engineer-ppp-adjusted-salary" },
-      { label: "Tax-Adjusted Salary", href: "/data-engineer-tax-adjusted-salary" },
+      { label: "Data Engineer Salary", href: "/data-engineer" },
+      { label: "Salary by Country", href: "/data-engineer" },
+      { label: "Highest Paying Countries", href: "/data-engineer" },
+      { label: "Best Countries Overview", href: "/data-engineer" },
+      { label: "PPP-Adjusted Salary", href: "/data-engineer" },
+      { label: "Tax-Adjusted Salary", href: "/data-engineer" },
       { label: "Salary Index 2026", href: "/research/data-engineer-salary-index-2026" },    ],
   }
 

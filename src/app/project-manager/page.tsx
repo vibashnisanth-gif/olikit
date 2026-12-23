@@ -50,7 +50,7 @@ export default function project_managerHubPage() {
       badge: "Career Intelligence",
       title: "Project Manager Salary & Career Intelligence",
       description: "Research project manager salaries, compare compensation across countries, evaluate career progression, and understand how project management skills affect earnings.",
-      cta: { label: "View Salary by Country", href: "/project-manager-salary-by-country" },
+      cta: { label: "View Salary by Country", href: "/project-manager" },
       secondaryCta: { label: "Salary Index 2026", href: "/research/project-manager-salary-index-2026" },
     },
     salaryCards: [
@@ -85,12 +85,12 @@ export default function project_managerHubPage() {
       { label: "Statistics Canada", url: "https://www.statcan.gc.ca" },
     ],
     relatedPages: [
-      { label: "Project Manager Salary", href: "/project-manager-salary" },
-      { label: "Salary by Country", href: "/project-manager-salary-by-country" },
-      { label: "Highest Paying Countries", href: "/project-manager-highest-paying-countries" },
-      { label: "Best Countries Overview", href: "/project-manager-best-countries" },
-      { label: "PPP-Adjusted Salary", href: "/project-manager-ppp-adjusted-salary" },
-      { label: "Tax-Adjusted Salary", href: "/project-manager-tax-adjusted-salary" },
+      { label: "Project Manager Salary", href: "/project-manager" },
+      { label: "Salary by Country", href: "/project-manager" },
+      { label: "Highest Paying Countries", href: "/project-manager" },
+      { label: "Best Countries Overview", href: "/project-manager" },
+      { label: "PPP-Adjusted Salary", href: "/project-manager" },
+      { label: "Tax-Adjusted Salary", href: "/project-manager" },
       { label: "Salary Index 2026", href: "/research/project-manager-salary-index-2026" },    ],
   }
 

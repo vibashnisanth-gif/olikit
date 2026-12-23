@@ -86,12 +86,12 @@ export default function ComparePage() {
         </p>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {[
-            { from: "us", to: "uk", href: "/software-engineer-us-vs-uk" },
-            { from: "us", to: "au", href: "/software-engineer-us-vs-australia" },
-            { from: "us", to: "ca", href: "/software-engineer-us-vs-canada" },
-            { from: "uk", to: "au", href: "/software-engineer-uk-vs-australia" },
+            { from: "us", to: "uk", href: "/comparisons/software-engineer-us-vs-uk" },
+            { from: "us", to: "au", href: "/comparisons/software-engineer-us-vs-australia" },
+            { from: "us", to: "ca", href: "/comparisons/software-engineer-us-vs-canada" },
+            { from: "uk", to: "au", href: "/comparisons/software-engineer-uk-vs-australia" },
             { from: "ca", to: "au", href: "/ca/comparisons/salary/ca-vs-au" },
-            { from: "in", to: "sg", href: "/software-engineer-india-vs-singapore" },
+            { from: "in", to: "sg", href: "/comparisons/software-engineer-india-vs-singapore" },
           ].map((pair) => {
             const fromSlug = pair.from
             const toSlug = pair.to

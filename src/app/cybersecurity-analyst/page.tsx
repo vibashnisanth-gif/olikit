@@ -50,7 +50,7 @@ export default function cybersecurity_analystHubPage() {
       badge: "Career Intelligence",
       title: "Cybersecurity Analyst Salary & Career Intelligence",
       description: "Research cybersecurity analyst salaries, compare compensation across countries, evaluate career progression, and understand how security expertise affects earnings.",
-      cta: { label: "View Salary by Country", href: "/cybersecurity-analyst-salary-by-country" },
+      cta: { label: "View Salary by Country", href: "/cybersecurity-analyst" },
       secondaryCta: { label: "Salary Index 2026", href: "/research/cybersecurity-analyst-salary-index-2026" },
     },
     salaryCards: [
@@ -85,12 +85,12 @@ export default function cybersecurity_analystHubPage() {
       { label: "Statistics Canada", url: "https://www.statcan.gc.ca" },
     ],
     relatedPages: [
-      { label: "Cybersecurity Analyst Salary", href: "/cybersecurity-analyst-salary" },
-      { label: "Salary by Country", href: "/cybersecurity-analyst-salary-by-country" },
-      { label: "Highest Paying Countries", href: "/cybersecurity-analyst-highest-paying-countries" },
-      { label: "Best Countries Overview", href: "/cybersecurity-analyst-best-countries" },
-      { label: "PPP-Adjusted Salary", href: "/cybersecurity-analyst-ppp-adjusted-salary" },
-      { label: "Tax-Adjusted Salary", href: "/cybersecurity-analyst-tax-adjusted-salary" },
+      { label: "Cybersecurity Analyst Salary", href: "/cybersecurity-analyst" },
+      { label: "Salary by Country", href: "/cybersecurity-analyst" },
+      { label: "Highest Paying Countries", href: "/cybersecurity-analyst" },
+      { label: "Best Countries Overview", href: "/cybersecurity-analyst" },
+      { label: "PPP-Adjusted Salary", href: "/cybersecurity-analyst" },
+      { label: "Tax-Adjusted Salary", href: "/cybersecurity-analyst" },
       { label: "Salary Index 2026", href: "/research/cybersecurity-analyst-salary-index-2026" },    ],
   }
 

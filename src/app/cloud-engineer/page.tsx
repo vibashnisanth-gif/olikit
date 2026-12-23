@@ -50,7 +50,7 @@ export default function cloud_engineerHubPage() {
       badge: "Career Intelligence",
       title: "Cloud Engineer Salary & Career Intelligence",
       description: "Research cloud engineer salaries, compare compensation across countries, evaluate career progression, and understand how cloud computing expertise affects earnings.",
-      cta: { label: "View Salary by Country", href: "/cloud-engineer-salary-by-country" },
+      cta: { label: "View Salary by Country", href: "/cloud-engineer" },
       secondaryCta: { label: "Salary Index 2026", href: "/research/cloud-engineer-salary-index-2026" },
     },
     salaryCards: [
@@ -85,12 +85,12 @@ export default function cloud_engineerHubPage() {
       { label: "Statistics Canada", url: "https://www.statcan.gc.ca" },
     ],
     relatedPages: [
-      { label: "Cloud Engineer Salary", href: "/cloud-engineer-salary" },
-      { label: "Salary by Country", href: "/cloud-engineer-salary-by-country" },
-      { label: "Highest Paying Countries", href: "/cloud-engineer-highest-paying-countries" },
-      { label: "Best Countries Overview", href: "/cloud-engineer-best-countries" },
-      { label: "PPP-Adjusted Salary", href: "/cloud-engineer-ppp-adjusted-salary" },
-      { label: "Tax-Adjusted Salary", href: "/cloud-engineer-tax-adjusted-salary" },
+      { label: "Cloud Engineer Salary", href: "/cloud-engineer" },
+      { label: "Salary by Country", href: "/cloud-engineer" },
+      { label: "Highest Paying Countries", href: "/cloud-engineer" },
+      { label: "Best Countries Overview", href: "/cloud-engineer" },
+      { label: "PPP-Adjusted Salary", href: "/cloud-engineer" },
+      { label: "Tax-Adjusted Salary", href: "/cloud-engineer" },
       { label: "Salary Index 2026", href: "/research/cloud-engineer-salary-index-2026" },    ],
   }
 
