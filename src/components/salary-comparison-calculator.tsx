@@ -65,7 +65,7 @@ export function SalaryComparisonCalculator() {
       params.set("role", selectedProfession)
       params.set("filing", filingStatus)
       params.set("ppp", showPPP ? "1" : "0")
-      const nextUrl = `${window.location.pathname}?${params.toString()}`
+      const nextUrl = `${window.location.pathname}?${params.toString()}${window.location.hash}`
       window.history.replaceState(null, "", nextUrl)
     } catch {}
   }, [initialized, selectedProfession, filingStatus, showPPP])

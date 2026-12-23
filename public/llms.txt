@@ -28,6 +28,7 @@ Olikit helps professionals, job seekers, and remote workers compare what an inco
 
 ## Methodology & Trust
 - [Methodology](https://olikit.com/methodology)
+- [Tax, Payroll, FX & Salary Updates](https://olikit.com/updates)
 - [Olikit Scoring System](https://olikit.com/methodology/olikit-scoring-system)
 - [Data Sources](https://olikit.com/data-sources)
 - [Editorial Policy](https://olikit.com/editorial-policy)

@@ -123,6 +123,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: "monthly",
         priority: 0.85,
       })
+      entries.push({
+        url: `${SITE_URL}/updates`,
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.75,
+      })
     }
   }
 
