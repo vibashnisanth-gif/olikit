@@ -3,6 +3,7 @@ import Link from "next/link"
 import { Shell } from "@/components/shell"
 import { HeaderNew } from "@/components/homepage/header-new"
 import { FooterNew } from "@/components/homepage/footer-new"
+import { TransferSavingsCalculator } from "@/components/transfer-savings-calculator"
 import { SITE_URL } from "@/lib/seo/constants"
 
 const PAGE_URL = `${SITE_URL}/us/guides/send-money-us-to-india`
@@ -145,6 +146,17 @@ export default function SendMoneyUsToIndiaPage() {
             banners.
           </div>
         </header>
+
+        <TransferSavingsCalculator
+          currencySymbol="$"
+          currencyCode="USD"
+          midMarketRate={USD_TO_INR_ECB}
+          rateAsOf="2026-12-22"
+          defaultAmount={1000}
+          specialistFeePct={0.65}
+          bankMarkupPct={3.0}
+          bankFixedFee={35}
+        />
 
         <section className="mt-10">
           <h2 className="text-xl font-semibold">Provider Comparison (USD → INR)</h2>
