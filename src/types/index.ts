@@ -161,6 +161,10 @@ export interface TaxOutput {
   grossIncome: number
   taxableIncome: number
   totalTax: number
+  incomeTax?: number
+  payrollTax?: number
+  payrollTaxLabel?: string
+  takeHomePay?: number
   effectiveTaxRate: number
   marginalTaxRate: number
   brackets: TaxBracketResult[]

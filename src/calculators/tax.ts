@@ -118,9 +118,59 @@ function getBrackets(locale: string | undefined, status: 'single' | 'married' | 
   }
 }
 
+function calculatePayrollTax(
+  locale: string | undefined,
+  annualIncome: number,
+  incomeTax: number
+): { amount: number; label: string } {
+  const l = locale ?? 'us'
+  const gross = Math.max(0, annualIncome)
+
+  switch (l) {
+    case 'uk': {
+      // Employee Class 1 National Insurance (2025/26 thresholds)
+      const band1 = Math.max(0, Math.min(gross, 50270) - 12570) * 0.08
+      const band2 = Math.max(0, gross - 50270) * 0.02
+      return { amount: band1 + band2, label: 'National Insurance (Class 1)' }
+    }
+    case 'au': {
+      // Australian Medicare Levy (2% above low-income threshold)
+      const levy = gross > 27222 ? gross * 0.02 : 0
+      return { amount: levy, label: 'Medicare Levy (2%)' }
+    }
+    case 'ca': {
+      // CPP (5.95% between $3,500 and $71,300) + EI (1.64% up to $65,700)
+      const cpp = Math.max(0, Math.min(gross, 71300) - 3500) * 0.0595
+      const ei = Math.min(gross, 65700) * 0.0164
+      return { amount: cpp + ei, label: 'CPP & EI Contributions' }
+    }
+    case 'nz': {
+      // ACC Earners' Levy (1.67% up to $152,790)
+      const acc = Math.min(gross, 152790) * 0.0167
+      return { amount: acc, label: "ACC Earners' Levy (1.67%)" }
+    }
+    case 'sg': {
+      // Employee CPF (≤55 yrs, 20% of OW capped at S$96,000/yr from Jan 2026)
+      const cpf = Math.min(gross, 96000) * 0.2
+      return { amount: cpf, label: 'Employee CPF (20%)' }
+    }
+    case 'in': {
+      // Health & Education Cess (4% on income tax under New Regime)
+      const cess = incomeTax * 0.04
+      return { amount: cess, label: 'Health & Education Cess (4%)' }
+    }
+    default: {
+      // US FICA: Social Security (6.2% up to $176,100) + Medicare (1.45%, +0.9% over $200k)
+      const ss = Math.min(gross, 176100) * 0.062
+      const medicare = gross * 0.0145 + Math.max(0, gross - 200000) * 0.009
+      return { amount: ss + medicare, label: 'FICA (Social Security & Medicare)' }
+    }
+  }
+}
+
 export class TaxCalculator implements Calculator<TaxInput, TaxOutput> {
   name = 'Tax Calculator'
-  description = 'Calculates income tax using progressive tax brackets'
+  description = 'Calculates national income tax and mandatory employee payroll/social contributions'
   category = 'tax' as const
 
   calculate(input: TaxInput): TaxOutput {
@@ -128,7 +178,7 @@ export class TaxCalculator implements Calculator<TaxInput, TaxOutput> {
     const taxableIncome = Math.max(0, annualIncome - deductions)
     const brackets = getBrackets(locale, filingStatus)
 
-    let totalTax = 0
+    let incomeTax = 0
     let marginalTaxRate = 0
     const bracketResults: TaxBracketResult[] = []
 
@@ -136,7 +186,7 @@ export class TaxCalculator implements Calculator<TaxInput, TaxOutput> {
       if (taxableIncome > b.min) {
         const taxableInBracket = Math.min(taxableIncome, b.max) - b.min
         const taxInBracket = taxableInBracket * b.rate / 100
-        totalTax += taxInBracket
+        incomeTax += taxInBracket
         marginalTaxRate = b.rate
         bracketResults.push({
           rate: b.rate,
@@ -147,12 +197,19 @@ export class TaxCalculator implements Calculator<TaxInput, TaxOutput> {
       }
     }
 
+    const payroll = calculatePayrollTax(locale, annualIncome, incomeTax)
+    const totalTax = incomeTax + payroll.amount
     const effectiveTaxRate = annualIncome > 0 ? (totalTax / annualIncome) * 100 : 0
+    const takeHomePay = Math.max(0, annualIncome - totalTax)
 
     return {
       grossIncome: annualIncome,
       taxableIncome: Math.round(taxableIncome * 100) / 100,
       totalTax: Math.round(totalTax * 100) / 100,
+      incomeTax: Math.round(incomeTax * 100) / 100,
+      payrollTax: Math.round(payroll.amount * 100) / 100,
+      payrollTaxLabel: payroll.label,
+      takeHomePay: Math.round(takeHomePay * 100) / 100,
       effectiveTaxRate: Math.round(effectiveTaxRate * 100) / 100,
       marginalTaxRate,
       brackets: bracketResults,

@@ -254,8 +254,8 @@ export function SalaryComparisonCalculator() {
           <p><strong>Benchmark notice:</strong> Figures are directional 2026 benchmarks designed for cross-country comparison—individual offers vary by city, seniority, equity, and employer.</p>
           <p><strong>Gross (Local):</strong> Estimated average annual base salary in the country&apos;s native currency.</p>
           <p><strong>Gross (USD):</strong> Converted using European Central Bank (ECB) reference rates as of <strong>2026-12-22</strong>.</p>
-          <p><strong>Effective Tax:</strong> Estimated using progressive <strong>national income tax brackets only</strong>. Excludes state/provincial taxes, mandatory social contributions (e.g., FICA, UK NI, AU Medicare levy, CA CPP/EI, SG CPF), and individualized credits.</p>
-          <p><strong>Take-Home (USD):</strong> Gross salary minus estimated national income tax, converted to USD.</p>
+          <p><strong>Effective Tax:</strong> Includes progressive <strong>national income tax plus mandatory employee payroll contributions</strong> (US FICA, UK Class 1 National Insurance, AU Medicare levy, CA CPP &amp; EI, NZ ACC Earners&apos; Levy, SG employee CPF, IN 4% cess). Excludes state/provincial taxes and individualized credits.</p>
+          <p><strong>Take-Home (USD):</strong> Gross salary minus estimated national income tax and mandatory payroll contributions, converted to USD.</p>
           <p><strong>PPP (USD):</strong> Purchasing Power Parity estimate — take-home pay divided by each country&apos;s relative Cost of Living index (US = 100, excluding rent; normalized from Numbeo Mid-Year 2026 consumer price snapshots: Singapore 130, Australia 102, US 100, UK 98, Canada 88, New Zealand 86, India 27).</p>
         </div>
       </details>

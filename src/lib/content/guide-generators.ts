@@ -316,6 +316,14 @@ export function generateGuideContent(
             body: `${moneyTransferProducts.map((p, i) => `${i + 1}. ${p.name} — ${p.desc.replace(/\.$/, "")}`).join(". ")}. Each service has strengths depending on your transfer amount, destination currency, and speed requirements. Wise is best for small to medium transfers with transparent pricing. Revolut is ideal for frequent travelers and multi-currency account holders. Remitly works well for recurring transfers to specific countries. OFX offers competitive rates for large transfers.`,
           },
           {
+            heading: `Worked Cost Example: Sending ${currency}1,000 vs ${currency}5,000 from ${locale.name}`,
+            body: `To illustrate the real cost difference, consider sending ${currency}1,000 abroad (indicative 2026 fee ranges; exact quotes vary by destination currency and payment method): a traditional high-street bank with a 3.5% exchange-rate markup plus a ${currency}15 wire fee costs roughly ${currency}50 total. By comparison, Wise typically charges ~0.41%–0.65% at the mid-market rate (${currency}4–${currency}7 total), while Revolut offers interbank rates on weekdays within plan limits (with a 1% weekend surcharge on standard plans). At ${currency}5,000, the same bank markup reaches ~${currency}190 compared with roughly ${currency}25–${currency}35 on specialist platforms—or lower with a negotiated spread on OFX for ${currency}10,000+ transfers.`,
+          },
+          {
+            heading: `Safety & Regulation in ${locale.name}`,
+            body: `Before sending money, verify that your provider is authorized by the relevant financial regulator—such as the FCA (UK), FinCEN/state regulators (US), ASIC (Australia), FINTRAC (Canada), FMA (New Zealand), MAS (Singapore), or RBI (India). Regulated e-money and money-transfer institutions hold customer funds in safeguarded or segregated accounts separate from company operating funds.`,
+          },
+          {
             heading: `How to Choose the Right Money Transfer Service in ${locale.name}`,
             body: `When choosing a money transfer service in ${locale.name}, consider the following factors. Transfer amount - some services offer better rates for larger amounts. Destination currency - not all providers support every currency pair equally well. Transfer speed - express options cost more but deliver faster. Frequency - regular transfers may qualify for better rates or fee waivers. Account type - personal vs business needs differ significantly. Always compare the total cost including both the fee and the exchange rate markup. A service with a higher fee but better exchange rate might be cheaper overall than one with a low fee but poor rate. Use comparison tools to find the best deal for your specific transfer.`,
           },
@@ -330,6 +338,8 @@ export function generateGuideContent(
           { question: `Is Wise safe to use in ${locale.name}?`, answer: `Yes, Wise is a regulated financial institution authorized by financial authorities. It uses bank-level security and holds client funds in segregated accounts. It is one of the most trusted money transfer services globally.` },
           { question: `What is the maximum amount I can transfer from ${locale.name}?`, answer: `Transfer limits vary by provider. Wise typically allows up to ${currency}1,000,000 per transfer, while OFX has no maximum. Revolut and Remitly have lower limits but offer higher tiers for verified accounts.` },
           { question: `Do I need to pay tax on money received from abroad in ${locale.name}?`, answer: `Tax treatment of international transfers depends on the purpose. Gifts from family are typically not taxable in ${locale.name}. Income earned abroad may be taxable. Consult a tax professional for your specific situation.` },
+          { question: `Why are weekend exchange rates worse on money transfer apps?`, answer: `Global foreign exchange markets close over the weekend, so providers like Revolut add a markup (often 1%) to protect against Monday price swings. Scheduling transfers on weekdays during market hours avoids weekend surcharges.` },
+          { question: `What are hidden SWIFT or correspondent bank fees?`, answer: `Traditional wire transfers routed through the SWIFT network may pass through one or more intermediary banks that deduct ${currency}10–${currency}30 from the transfer amount before it reaches your recipient. Local-rail providers like Wise avoid SWIFT fees for most major corridors.` },
         ],
         toolLinks,
         steps: [
