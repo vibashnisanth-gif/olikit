@@ -27,8 +27,33 @@ export default function ComparePage() {
   const topProfessions = ["software-engineer", "doctor", "teacher", "registered-nurse", "accountant"] as const
   const professionMap = Object.fromEntries(professions.map((p) => [p.id, p]))
 
+  const datasetJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    name: "Olikit Global Salary, Tax & Purchasing Power Comparison Dataset (2026)",
+    description:
+      "Comparative 2026 dataset of average salaries, estimated national income tax rates, take-home pay, and cost-of-living adjusted purchasing power parity (PPP) across 7 countries (US, UK, AU, CA, NZ, SG, IN) and 21 professions.",
+    url: `${SITE_URL}/compare`,
+    creator: { "@type": "Organization", name: "Olikit", url: SITE_URL },
+    license: `${SITE_URL}/terms`,
+    isAccessibleForFree: true,
+    temporalCoverage: "2026",
+    dateModified: "2026-12-22",
+    spatialCoverage: ["United States", "United Kingdom", "Australia", "Canada", "New Zealand", "Singapore", "India"],
+    variableMeasured: [
+      "Average annual gross salary",
+      "Estimated national effective income tax rate",
+      "Estimated net take-home pay (USD)",
+      "Cost-of-living adjusted purchasing power parity (USD)",
+    ],
+  }
+
   return (
     <Shell>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(datasetJsonLd) }}
+      />
       <div className="space-y-8">
       <section className="rounded-xl border border-zinc-200 bg-white px-6 py-10 shadow-sm sm:px-10 sm:py-14">
         <h1 className="text-3xl font-bold tracking-tight text-zinc-950 sm:text-4xl">Global Comparisons</h1>

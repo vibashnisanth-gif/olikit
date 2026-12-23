@@ -1,0 +1,38 @@
+# Olikit
+
+> Career and financial intelligence platform comparing salaries, national income taxes, purchasing power parity (PPP), and financial calculators across 7 core countries: United States, United Kingdom, Australia, Canada, New Zealand, Singapore, and India.
+
+Olikit helps professionals, job seekers, and remote workers compare what an income is actually worth across countries using transparent methodology, ECB reference exchange rates (updated December 22, 2026), and normalized Numbeo Mid-Year 2026 cost-of-living indices (excluding rent).
+
+## Core Tools & Hubs
+- [Global Home](https://olikit.com/): Overview of career intelligence, rankings, and country entry points.
+- [Global Salary Comparison Tool](https://olikit.com/compare): Interactive cross-country salary, tax, and PPP comparison calculator with shareable URLs.
+- [Career Intelligence Index](https://olikit.com/professions): Directory of 21 professions with salary benchmarks across 7 countries.
+- [Global Rankings](https://olikit.com/rankings): Highest-paying countries and cities for software engineers, data scientists, and product managers.
+- [Salary Comparisons Hub](https://olikit.com/comparisons): Side-by-side country and cross-profession comparisons.
+
+## Flagship 2026 Research Reports
+- [Global Tech Salary Index 2026](https://olikit.com/research/global-salary-index-2026): Composite Olikit Global Salary Score (OGSS) across 12 profiled jurisdictions (7 core hubs + 5 benchmarked tech markets).
+- [Software Engineer Salary Index 2026](https://olikit.com/research/software-engineer-salary-index-2026)
+- [Data Scientist Salary Index 2026](https://olikit.com/research/data-scientist-salary-index-2026)
+- [Product Manager Salary Index 2026](https://olikit.com/research/product-manager-salary-index-2026)
+
+## Country Hubs & Calculators
+- [United States](https://olikit.com/us): Salaries, IRS tax calculator, mortgage calculator, and all 50 states.
+- [United Kingdom](https://olikit.com/uk): Salaries, HMRC tax calculator, and [Best Money Transfer Services in the UK (2026)](https://olikit.com/uk/guides/best-money-transfer-services).
+- [Australia](https://olikit.com/au): Salaries, ATO tax calculator, and state hubs.
+- [Canada](https://olikit.com/ca): Salaries, CRA tax calculator, and provincial hubs.
+- [New Zealand](https://olikit.com/nz): Salaries and IRD tax calculator.
+- [Singapore](https://olikit.com/sg): Salaries and IRAS tax calculator.
+- [India](https://olikit.com/in): Salaries, Income Tax calculator, and state hubs.
+
+## Methodology & Trust
+- [Methodology](https://olikit.com/methodology)
+- [Olikit Scoring System](https://olikit.com/methodology/olikit-scoring-system)
+- [Data Sources](https://olikit.com/data-sources)
+- [Editorial Policy](https://olikit.com/editorial-policy)
+- [About Olikit](https://olikit.com/about)
+- [Contact](https://olikit.com/contact)
+- [Privacy Policy](https://olikit.com/privacy-policy)
+- [Terms](https://olikit.com/terms)
+- [Disclaimer](https://olikit.com/disclaimer)

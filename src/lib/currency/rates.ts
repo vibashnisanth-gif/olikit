@@ -5,16 +5,20 @@ export interface ExchangeRateProvider {
   convert(amount: number, from: CurrencyCode, to: CurrencyCode): number
 }
 
+// Reference FX rates to USD sourced from ECB via Frankfurter API (2026-12-22)
+export const FX_RATES_AS_OF = "2026-12-22"
+export const FX_RATES_SOURCE = "European Central Bank (ECB) via Frankfurter"
+
 const BASE_RATES: Record<CurrencyCode, number> = {
   USD: 1,
-  GBP: 1.27,
-  AUD: 0.67,
-  CAD: 0.73,
-  EUR: 1.08,
-  SGD: 0.74,
-  CHF: 1.12,
-  NZD: 0.60,
-  INR: 0.012,
+  GBP: 1.2786,
+  AUD: 0.6495,
+  CAD: 0.6966,
+  EUR: 1.069,
+  SGD: 0.7686,
+  CHF: 1.1561,
+  NZD: 0.538,
+  INR: 0.01078,
 }
 
 const CURRENCY_INFO: Record<CurrencyCode, { symbol: string; name: string; locale: string }> = {

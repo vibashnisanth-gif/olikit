@@ -251,10 +251,11 @@ export function SalaryComparisonCalculator() {
           How are these calculated?
         </summary>
         <div className="mt-2 space-y-2 text-xs text-zinc-500 leading-relaxed">
-          <p><strong>Gross (Local):</strong> Average annual salary in the country&apos;s native currency based on government labor statistics.</p>
-          <p><strong>Gross (USD):</strong> Converted using mid-market exchange rates.</p>
-          <p><strong>Effective Tax:</strong> Estimated using progressive national income tax brackets for each country. Does not account for state/provincial taxes, social security contributions, or credits.</p>
-          <p><strong>Take-Home (USD):</strong> Gross salary minus estimated income tax, converted to USD.</p>
+          <p><strong>Benchmark notice:</strong> Figures are directional 2026 benchmarks designed for cross-country comparison—individual offers vary by city, seniority, equity, and employer.</p>
+          <p><strong>Gross (Local):</strong> Estimated average annual base salary in the country&apos;s native currency.</p>
+          <p><strong>Gross (USD):</strong> Converted using European Central Bank (ECB) reference rates as of <strong>2026-12-22</strong>.</p>
+          <p><strong>Effective Tax:</strong> Estimated using progressive <strong>national income tax brackets only</strong>. Excludes state/provincial taxes, mandatory social contributions (e.g., FICA, UK NI, AU Medicare levy, CA CPP/EI, SG CPF), and individualized credits.</p>
+          <p><strong>Take-Home (USD):</strong> Gross salary minus estimated national income tax, converted to USD.</p>
           <p><strong>PPP (USD):</strong> Purchasing Power Parity estimate — take-home pay divided by each country&apos;s relative Cost of Living index (US = 100, excluding rent; normalized from Numbeo Mid-Year 2026 consumer price snapshots: Singapore 130, Australia 102, US 100, UK 98, Canada 88, New Zealand 86, India 27).</p>
         </div>
       </details>
