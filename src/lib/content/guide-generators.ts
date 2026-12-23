@@ -364,7 +364,7 @@ export function generateGuideContent(
       const localProducts = taxProducts.filter(p => p.country.includes(locale.slug) || p.country.includes("all"))
       return {
         h1: `Best Tax Software in ${locale.name} (${taxYear})`,
-        intro: `Filing your taxes in ${locale.name} doesn't have to be complicated or expensive. Tax software makes it easy to prepare and file your tax return accurately, with step-by-step guidance, error checking, and maximum refund calculations. This guide compares the best tax software available in ${locale.name} for the ${taxYear} tax year, covering features, pricing, and who each platform is best suited for.`,
+        intro: `Modern tax software in ${locale.name} handles income forms, deductions, and electronic filing for the ${taxYear} tax year. Below is a direct comparison of pricing tiers, supported filing situations, and local platform options in ${locale.name}.`,
         keyTakeaways: [
           `The best tax software in ${locale.name} depends on your filing situation - simple returns, self-employment, investments, or business income.`,
           `Most tax software in ${locale.name} offers free filing for simple returns, with paid upgrades for complex situations.`,
@@ -375,11 +375,11 @@ export function generateGuideContent(
         sections: [
           {
             heading: `Best Tax Software Options in ${locale.name}`,
-            body: `${localProducts.length > 0 ? localProducts.map((p, i) => `**${p.name}** — ${p.desc}`).join(". ") : `Several excellent tax software options are available in ${locale.name}. Popular choices include major international platforms and local providers that specialize in ${locale.name}'s tax system. Each offers different features, pricing tiers, and levels of support.`} When choosing tax software, consider your filing complexity, budget, and whether you need professional support. Most providers offer a free version for simple returns, with paid upgrades for investment income, rental property, self-employment, and business returns.`,
+            body: `${localProducts.length > 0 ? localProducts.map((p) => `${p.name} — ${p.desc}`).join(" ") : `Several established tax software options serve ${locale.name}, including major international platforms and local providers tailored to ${locale.name}'s tax rules.`} When choosing software, weigh filing complexity, total price (including state/provincial returns), and whether you want optional accountant review.`,
           },
           {
             heading: `How to Choose the Right Tax Software in ${locale.name}`,
-            body: `Choosing the right tax software in ${locale.name} depends on several factors. First, consider your filing situation - are you a W-2 employee, self-employed, contractor, or business owner? Second, evaluate your comfort with tax concepts - do you want full guidance or a more DIY approach? Third, consider your budget - free options exist for simple returns, while complex returns may require paid software. Fourth, check if the software supports all the forms and schedules you need. Finally, read reviews and check customer support options. Many providers in ${locale.name} offer audit support and maximum refund guarantees, which can provide peace of mind.`,
+            body: `Choosing tax software in ${locale.name} comes down to four practical checks: your income type (salaried, self-employed, contractor, or business owner), how much guided Q&A you want, total cost including extra schedules, and whether the platform supports every required form. If you file complex returns, compare tiers that include audit assistance and calculation guarantees.`,
           },
           {
             heading: `Tips for Maximizing Your Tax Refund in ${locale.name}`,
@@ -409,7 +409,7 @@ export function generateGuideContent(
         sections: [
           {
             heading: `Types of Investment Platforms Available in ${locale.name}`,
-            body: `Investment platforms in ${locale.name} generally fall into three categories. **Full-service brokerages** offer comprehensive investment options including stocks, ETFs, bonds, mutual funds, and options trading with research tools and customer support. **Robo-advisors** automatically manage a diversified portfolio based on your risk tolerance and goals, ideal for hands-off investors. **Micro-investing apps** allow you to invest small amounts, often by rounding up purchases or making small regular contributions. Many platforms in ${locale.name} now offer commission-free trading, making it affordable to start investing regardless of your budget. When choosing a platform, consider the assets you want to invest in, the account types offered (including tax-advantaged options), and the overall cost structure.`,
+            body: `Investment platforms in ${locale.name} generally fall into three categories. Full-service brokerages offer broad asset access—stocks, ETFs, bonds, mutual funds, and options—along with research tools. Robo-advisors automate a diversified portfolio based on your risk tolerance and timeline. Micro-investing apps let you start with small recurring deposits or round-ups. Before opening an account, compare trading commissions, FX conversion spreads, custody fees, and tax-advantaged account support.`,
           },
           {
             heading: `How to Choose the Best Investment Platform in ${locale.name}`,

@@ -162,7 +162,7 @@ export function generateComparisonPage(
   const h1 = `${typeLabel}: ${nameA} vs ${nameB} (${localeA.taxTerms.incomeTaxYear})`
   const metaDescription = `Compare ${typeLabel.toLowerCase()} between ${nameA} and ${nameB}. ${salaryDiff}. ${colDiff}. Free comparison tool with detailed analysis.`
 
-  let intro = `Comprehensive comparison of ${typeLabel.toLowerCase()} between ${nameA} and ${nameB}.`
+  let intro = `${nameA} vs ${nameB} ${typeLabel.toLowerCase()} snapshot: ${salaryDiff}, and ${colDiff.toLowerCase()}.`
   if (type === "salary") intro = `Compare average salaries, take-home pay, and compensation between ${nameA} and ${nameB}. The average salary in ${nameA} is ${symbolA}${avgA.toLocaleString()}, while in ${nameB} it is ${symbolB}${avgB.toLocaleString()}. ${salaryDiff}.`
   if (type === "cost-of-living") intro = `Compare the cost of living between ${nameA} and ${nameB}. ${colDiff}. Understand how housing, utilities, food, transportation, and healthcare costs differ.`
   if (type === "tax") intro = `Compare tax systems between ${nameA} and ${nameB}. ${nameA} has a top rate of ${taxA}, while ${nameB} has a top rate of ${taxB}. See how tax brackets, rates, and deductions differ.`
