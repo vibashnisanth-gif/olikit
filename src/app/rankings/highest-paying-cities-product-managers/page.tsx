@@ -8,11 +8,11 @@ import { buildBreadcrumbJsonLd } from "@/lib/seo/json-ld"
 const pagePath = "/rankings/highest-paying-cities-product-managers"
 
 export const metadata: Metadata = {
-  title: "Highest Paying Cities for Product Managers (2026) | Olikit Research",
+  title: "Highest Paying Cities for Product Managers (2026)",
   description: "Research on the highest paying cities for product managers. Compare city-level compensation, cost of living, tax environments, and purchasing power across global technology hubs.",
   alternates: { canonical: `${SITE_URL}${pagePath}` },
   openGraph: {
-    title: "Highest Paying Cities for Product Managers (2026) | Olikit Research",
+    title: "Highest Paying Cities for Product Managers (2026)",
     description: "Research on the highest paying cities for product managers. Compare city-level compensation, cost of living, tax environments, and purchasing power across global technology hubs.",
     url: `${SITE_URL}${pagePath}`,
     siteName: "Olikit",

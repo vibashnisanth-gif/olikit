@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
   twitter: {
     card: "summary_large_image",
-    title: "Highest Paying Countries for Software Engineers (2026) | Olikit Research",
+    title: "Highest Paying Countries for Software Engineers (2026)",
     description: "Definitive 2026 research on the highest paying countries for software engineers. Compare qualitative compensation, tax environments, and purchasing power parity.",
   },
 }

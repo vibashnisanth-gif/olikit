@@ -8,11 +8,11 @@ import { buildBreadcrumbJsonLd } from "@/lib/seo/json-ld"
 const pagePath = "/rankings/best-countries-for-software-engineers"
 
 export const metadata: Metadata = {
-  title: "Best Countries for Software Engineers (2026) | Olikit Research",
+  title: "Best Countries for Software Engineers (2026)",
   description: "Multi-factor evaluation of countries for software engineers. Compare salary, taxation, purchasing power, immigration pathways, career growth, and technology ecosystem strength across 7 major economies.",
   alternates: { canonical: `${SITE_URL}${pagePath}` },
   openGraph: {
-    title: "Best Countries for Software Engineers (2026) | Olikit Research",
+    title: "Best Countries for Software Engineers (2026)",
     description: "Multi-factor evaluation of countries for software engineers. Compare salary, taxation, purchasing power, immigration pathways, career growth, and technology ecosystem strength across 7 major economies.",
     url: `${SITE_URL}${pagePath}`,
     siteName: "Olikit",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Countries for Software Engineers (2026) | Olikit Research",
+    title: "Best Countries for Software Engineers (2026)",
     description: "Multi-factor evaluation of countries for software engineers. Compare salary, taxation, purchasing power, immigration pathways, career growth, and technology ecosystem strength across 7 major economies.",
   },
 }
