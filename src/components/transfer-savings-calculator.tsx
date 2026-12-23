@@ -129,6 +129,41 @@ export function TransferSavingsCalculator({
         </div>
       </div>
 
+      {/* Visual cost comparison bar */}
+      <div className="mt-4 space-y-2 rounded-lg border border-zinc-100 bg-zinc-50/70 p-3">
+        <div className="flex items-center justify-between text-[11px] font-medium text-zinc-600">
+          <span>Total fee + FX markup comparison</span>
+          <span className="tabular-nums text-emerald-700">
+            Save {bankEffectiveCost > 0 ? Math.round((savingsLocal / bankEffectiveCost) * 100) : 0}% in fees
+          </span>
+        </div>
+        <div className="space-y-1.5">
+          <div className="flex items-center gap-2 text-[11px]">
+            <span className="w-20 shrink-0 text-zinc-600">Specialist</span>
+            <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-zinc-200">
+              <div
+                className="h-full rounded-full bg-emerald-600 transition-all duration-300"
+                style={{
+                  width: `${bankEffectiveCost > 0 ? Math.max(4, Math.min(100, (specialistFee / bankEffectiveCost) * 100)) : 4}%`,
+                }}
+              />
+            </div>
+            <span className="w-14 shrink-0 text-right font-medium tabular-nums text-zinc-900">
+              ~{fmtLocal(specialistFee)}
+            </span>
+          </div>
+          <div className="flex items-center gap-2 text-[11px]">
+            <span className="w-20 shrink-0 text-zinc-600">Bank</span>
+            <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-zinc-200">
+              <div className="h-full w-full rounded-full bg-zinc-400 transition-all duration-300" />
+            </div>
+            <span className="w-14 shrink-0 text-right font-medium tabular-nums text-zinc-700">
+              ~{fmtLocal(bankEffectiveCost)}
+            </span>
+          </div>
+        </div>
+      </div>
+
       <p className="mt-3 text-[11px] text-zinc-500">
         Directional estimate based on ECB {rateAsOf} mid-market reference rates and typical 2026
         fee ranges. Always confirm the live payout quote before sending.
