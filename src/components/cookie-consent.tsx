@@ -15,9 +15,12 @@ function getStoredConsent(): boolean | null {
 }
 
 export function CookieConsent() {
-  const [consent, setConsent] = useState<boolean | null>(getStoredConsent)
+  const [mounted, setMounted] = useState(false)
+  const [consent, setConsent] = useState<boolean | null>(null)
 
   useEffect(() => {
+    setConsent(getStoredConsent())
+    setMounted(true)
     const onConsent = () => setConsent(getStoredConsent())
     window.addEventListener("consent-updated", onConsent)
     return () => window.removeEventListener("consent-updated", onConsent)
@@ -35,7 +38,7 @@ export function CookieConsent() {
     window.dispatchEvent(new Event("consent-updated"))
   }, [])
 
-  if (consent !== null) return null
+  if (!mounted || consent !== null) return null
 
   return (
     <div className="fixed bottom-0 left-0 right-0 z-50 border-t border-border-light bg-white p-4 shadow-lg">

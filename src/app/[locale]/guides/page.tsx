@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!locale) return {}
 
   return {
-    title: `Financial Guides for ${locale.name} | Olikit`,
+    title: `Financial Guides for ${locale.name}`,
     description: `Comprehensive financial guides for ${locale.name}. Learn about salary, tax, mortgage, retirement, and investment planning.`,
     alternates: {
       canonical: `https://olikit.com/${locale.slug}/guides`,
@@ -62,9 +62,9 @@ export default async function GuidesPage({ params }: Props) {
             <p className="mb-2 text-xs font-semibold uppercase text-zinc-500">
               {guide.category}
             </p>
-            <h3 className="mb-2 text-lg font-semibold text-zinc-950">{guide.name}</h3>
+            <h3 className="mb-2 text-lg font-semibold text-zinc-950">{guide.name.replaceAll("{country}", name)}</h3>
             <p className="text-sm leading-6 text-zinc-600">
-              {guide.description.replace("{country}", name)}
+              {guide.description.replaceAll("{country}", name)}
             </p>
           </a>
         ))}

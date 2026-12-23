@@ -7,7 +7,7 @@ import type { SalaryIndexContent } from "@/lib/content/salary-index-types"
 
 const pagePath = "/research/global-salary-index-2026"
 const seoTitle = "Olikit Global Tech Salary Index 2026 | OGSS Rankings & International Compensation Research"
-const seoDesc = "The definitive 2026 Global Salary Index covering software engineers, data scientists, and product managers across 20 economies. Proprietary OGSS framework, purchasing power parity, tax efficiency analysis, and strategic career mobility datasets."
+const seoDesc = "The 2026 Global Salary Index covering software engineers, data scientists, and product managers across Olikit's 7 core economies plus 5 additional benchmarked tech markets (12 profiled jurisdictions). OGSS framework, purchasing power parity, and tax efficiency analysis."
 
 export const metadata: Metadata = buildProfessionMetadata(seoTitle, seoDesc, pagePath)
 
@@ -75,14 +75,14 @@ export default function GlobalSalaryIndexPage() {
     hero: {
       badge: "Olikit Research Report 2026",
       title: "Olikit Global Tech Salary Index 2026",
-      description: "An annual, data-driven research asset quantifying the comparative economic yield of technology compensation across 20 sovereign jurisdictions. Proprietary OGSS framework unifying nominal salary, tax reality, purchasing power parity, and cost-of-living indices for strategic workforce planning.",
+      description: "An annual, data-driven research asset quantifying the comparative economic yield of technology compensation across Olikit's 7 core hubs plus 5 additional benchmarked tech economies (12 jurisdictions profiled in this report). Proprietary OGSS framework unifying nominal salary, tax reality, purchasing power parity, and cost-of-living indices.",
     },
 
     researchMetadata: {
       coverageYear: "2026",
       profession: "Software Engineer, Data Scientist, Product Manager",
       methodologyVersion: "Olikit Global Salary Score (OGSS) v2.0",
-      countriesCount: "20",
+      countriesCount: "12 (7 core + 5 benchmarked)",
       lastUpdated: "April 2026",
       dataStatus: "Published",
     },
@@ -97,7 +97,7 @@ export default function GlobalSalaryIndexPage() {
 
     executiveSummary: {
       paragraphs: [
-        "The global technology labor market in 2026 is characterized by skill bifurcation. While baseline engineering talent requirements suggest an equilibrium, capital allocations are disproportionately targeting specialized competencies in Artificial Intelligence infrastructure, advanced data architecture, and high-security platform engineering. This report unifies comparative global salary indicators into the proprietary Olikit Global Salary Score (OGSS) framework to estimate the purchasing power of tech compensation across 20 sovereign jurisdictions.",
+        "The global technology labor market in 2026 is characterized by skill bifurcation. While baseline engineering talent requirements suggest an equilibrium, capital allocations are disproportionately targeting specialized competencies in Artificial Intelligence infrastructure, advanced data architecture, and high-security platform engineering. This report unifies comparative global salary indicators into the proprietary Olikit Global Salary Score (OGSS) framework to estimate the purchasing power of tech compensation across 12 profiled jurisdictions (Olikit's 7 core country hubs plus 5 additional benchmarked tech economies).",
       ],
       insights: [
         "The United States maintains systemic dominance over absolute nominal compensation and career velocity ceilings, generally driven by dense venture capital infrastructure and Restricted Stock Unit (RSU) distributions.",
@@ -108,7 +108,7 @@ export default function GlobalSalaryIndexPage() {
         "Localized housing supply constraints act as a hidden wage-deflation mechanism, with severe real estate friction in hubs like Dublin and London significantly reducing net disposable income.",
       ],
       metrics: [
-        { label: "Countries Analyzed", value: "20" },
+        { label: "Countries Profiled", value: "12 (7 Core)" },
         { label: "Top OGSS Score", value: "89.4 (US)" },
         { label: "Professions Tracked", value: "3" },
       ],
@@ -552,7 +552,7 @@ export default function GlobalSalaryIndexPage() {
     },
 
     faq: [
-      { question: "How does the Olikit Global Salary Score (OGSS) differ from standard salary metrics?", answer: "Standard metrics generally rank countries purely on nominal exchange values. The OGSS is a comparative model that incorporates estimated progressive tax liabilities, localized consumer costs, and purchasing power parity to provide directional guidance on net capital accumulation potential across 20 sovereign jurisdictions." },
+      { question: "How does the Olikit Global Salary Score (OGSS) differ from standard salary metrics?", answer: "Standard metrics generally rank countries purely on nominal exchange values. The OGSS is a comparative model that incorporates estimated progressive tax liabilities, localized consumer costs, and purchasing power parity to provide directional guidance on net capital accumulation potential across 12 profiled jurisdictions (7 core Olikit hubs plus 5 additional benchmarked tech markets)." },
       { question: "Why does the United States consistently rank highly despite expensive coastal living costs?", answer: "The US retains a structural advantage largely due to high liquid equity distribution (RSUs) and deep venture capital pools. This dynamic allows nominal compensation ceilings to regularly outpace international markets, even when adjusting for high regional living costs." },
       { question: "Is it guaranteed that moving to a 0% tax jurisdiction will result in higher wealth accumulation?", answer: "No. While tax liabilities are eliminated, these jurisdictions often carry elevated costs of living, housing, and privatized education/healthcare expenses. The OGSS factors these in, indicating strong efficiency, but individual outcomes depend heavily on personal spending behaviors and family size." },
       { question: "How does the index treat remote work compensation?", answer: "The methodology tracks both localized standard employment and B2B remote contracting. Evidence suggests that while junior remote roles may face localized downward pay adjustments, elite infrastructure and specialized AI specialists tend to retain compensation aligned more closely with global baselines." },

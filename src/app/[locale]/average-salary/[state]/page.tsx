@@ -33,7 +33,7 @@ export async function generateMetadata(props: {
   if (!content) return {}
 
   return {
-    title: `Average Salary in ${subRegion.name} (2025-2026) | Olikit`,
+    title: `Average Salary in ${subRegion.name} (2025-2026)`,
     description: `The average salary in ${subRegion.name} is $${content.averageSalary.toLocaleString()} per year. Median household income: $${content.medianIncome.toLocaleString()}. Cost of living index: ${stateDataSets.find(s => s.stateSlug === stateSlug)?.dataPoints.costOfLivingIndex}. Free salary calculator included.`,
     alternates: { canonical: `${SITE_URL}/${locale.slug}/average-salary/${stateSlug}` },
     openGraph: {

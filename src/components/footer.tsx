@@ -90,8 +90,8 @@ export function Footer({ currentSlug }: Props) {
         </div>
 
         <div className="mt-10 border-t border-zinc-200 pt-6 text-center text-xs text-zinc-600">
-          <p>&copy; {new Date().getFullYear()} Olikit Global. All rights reserved.</p>
-          <p className="mt-1">Independent financial intelligence</p>
+          <p>&copy; 2026 Olikit. All rights reserved.</p>
+          <p className="mt-1">Independent career &amp; financial intelligence</p>
         </div>
       </div>
     </footer>

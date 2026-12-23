@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description: "Official Olikit comparison of Data Scientist and Software Engineer careers in 2026. Compare salaries, skill requirements, and the Olikit Career Opportunity Score.",
   alternates: { canonical: `${SITE_URL}${pagePath}` },
   openGraph: {
-    title: "Data Scientist vs Software Engineer: 2026 Career & Salary Guide | Olikit",
+    title: "Data Scientist vs Software Engineer: 2026 Career & Salary Guide",
     description: "Official Olikit comparison of Data Scientist and Software Engineer careers in 2026. Salary, skills, and career outlook analysis.",
     url: `${SITE_URL}${pagePath}`,
     siteName: "Olikit",

@@ -19,18 +19,15 @@ const STORAGE_KEY = "olikit-currency-preference"
 
 export function CurrencyProvider({ children }: { children: ReactNode }) {
   const [mounted, setMounted] = useState(false)
-  const [activeCurrency, setActiveCurrencyState] = useState<CurrencyCode>(() => {
-    if (typeof window === "undefined") return "USD"
+  const [activeCurrency, setActiveCurrencyState] = useState<CurrencyCode>("USD")
+
+  useEffect(() => {
     try {
       const stored = localStorage.getItem(STORAGE_KEY)
       if (stored && SUPPORTED_CURRENCIES.includes(stored as CurrencyCode)) {
-        return stored as CurrencyCode
+        setActiveCurrencyState(stored as CurrencyCode)
       }
     } catch {}
-    return "USD"
-  })
-
-  useEffect(() => {
     setMounted(true)
   }, [])
 

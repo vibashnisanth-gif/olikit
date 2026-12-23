@@ -43,14 +43,20 @@ export default function EditorialPolicyPage() {
       <section>
         <h2 className="text-xl font-semibold text-zinc-950 mb-3">Corrections</h2>
         <p className="text-sm leading-7 text-zinc-600">
-          If you identify an error in our data or calculations, please contact us. We investigate all reports promptly and correct verified errors. We maintain a record of significant corrections and updates.
+          If you identify an error in our data or calculations, please contact us at{" "}
+          <a href="mailto:support@olikit.com" className="text-emerald-700 hover:underline">support@olikit.com</a>.
+          We investigate all reports promptly and correct verified errors. We maintain a record of significant corrections and updates, and publish our{" "}
+          <a href="/data-sources" className="text-emerald-700 hover:underline">data sources</a>{" "}
+          and{" "}
+          <a href="/methodology" className="text-emerald-700 hover:underline">methodology</a>{" "}
+          publicly for verification.
         </p>
       </section>
 
       <section>
         <h2 className="text-xl font-semibold text-zinc-950 mb-3">Updates</h2>
         <p className="text-sm leading-7 text-zinc-600">
-          This policy is reviewed and updated as needed. The last update was June 2026. Major changes to our editorial practices will be noted here.
+          This policy is reviewed and updated as needed. The last update was December 2026. Major changes to our editorial practices will be noted here.
         </p>
       </section>
     </div>

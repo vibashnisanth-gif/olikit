@@ -22,7 +22,7 @@ const CURRENCY_INFO: Record<CurrencyCode, { symbol: string; name: string; locale
   GBP: { symbol: "£", name: "British Pound", locale: "en-GB" },
   AUD: { symbol: "A$", name: "Australian Dollar", locale: "en-AU" },
   CAD: { symbol: "C$", name: "Canadian Dollar", locale: "en-CA" },
-  EUR: { symbol: "€", name: "Euro", locale: "de-DE" },
+  EUR: { symbol: "€", name: "Euro", locale: "en-IE" },
   SGD: { symbol: "S$", name: "Singapore Dollar", locale: "en-SG" },
   CHF: { symbol: "CHF", name: "Swiss Franc", locale: "de-CH" },
   NZD: { symbol: "NZ$", name: "New Zealand Dollar", locale: "en-NZ" },

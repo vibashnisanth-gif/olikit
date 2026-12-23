@@ -88,7 +88,7 @@ export function FooterNew() {
           className="mt-9 text-[10px]"
           style={{ borderTop: "1px solid var(--line)", paddingTop: "17px", color: "var(--muted)" }}
         >
-          © Olikit. Information is provided for research and comparison purposes; individual outcomes vary.
+          © 2026 Olikit. All rights reserved. Information is provided for research and comparison purposes; individual outcomes vary.
         </div>
       </div>
     </footer>

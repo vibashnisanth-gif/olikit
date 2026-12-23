@@ -11,7 +11,6 @@ import { AffiliateSidebar } from "@/components/affiliate-sidebar"
 import { NewsletterSignup } from "@/components/newsletter-signup"
 import { AdUnit } from "@/components/ad-unit"
 import { formatSalary as fmtSalary, formatSalaryFull as fmtSalaryFull, slugToCurrency } from "@/lib/currency"
-import { Shell } from "@/components/shell"
 
 type Props = {
   params: Promise<{ locale: string; profession: string }>
@@ -33,8 +32,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const profession = getProfession(professionSlug)
   if (!locale || !profession) return {}
 
-  const title = profession.metaTitleTemplate.replace("{country}", locale.name)
-  const description = profession.metaDescriptionTemplate.replace("{country}", locale.name)
+  const title = profession.metaTitleTemplate
+    .replaceAll("{country}", locale.name)
+    .replaceAll("(2025)", `(${locale.taxTerms.incomeTaxYear})`)
+  const description = profession.metaDescriptionTemplate.replaceAll("{country}", locale.name)
 
   return {
     title,
@@ -90,7 +91,6 @@ export default async function ProfessionPage({ params }: Props) {
   }
 
   return (
-    <Shell localeSlug={localeSlug}>
       <div className="space-y-10">
       <script
         type="application/ld+json"
@@ -359,6 +359,5 @@ export default async function ProfessionPage({ params }: Props) {
         </aside>
       </div>
     </div>
-    </Shell>
   )
 }

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   description: "Compare software engineer salaries, taxes, cost of living, and career opportunities between India and Singapore. Data-driven analysis for informed career decisions.",
   alternates: { canonical: `${SITE_URL}${pagePath}` },
   openGraph: {
-    title: "Software Engineer India vs Singapore: Salary & Career Comparison (2026) | Olikit",
+    title: "Software Engineer India vs Singapore: Salary & Career Comparison (2026)",
     description: "Detailed comparison of software engineer careers in India vs Singapore. Salary, tax, cost of living, and opportunity analysis.",
     url: `${SITE_URL}${pagePath}`,
     siteName: "Olikit",

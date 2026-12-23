@@ -7,6 +7,8 @@ import { Header } from "@/components/header"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { Footer } from "@/components/footer"
 import { CookieConsent } from "@/components/cookie-consent"
+import { PageTracker } from "@/lib/analytics/page-tracker"
+import { CurrencyToggle } from "@/components/ui/currency-toggle"
 
 type Props = {
   children: React.ReactNode
@@ -35,9 +37,13 @@ export default async function LocaleLayout({
   return (
     <div className="flex flex-col min-h-full">
       <ContextBar slug={slug} name={name} currencyCode={locale.currency.code} taxAuthority={locale.taxAuthority} />
+      <PageTracker />
       <Header currentSlug={slug} />
-      <main className="flex-1 mx-auto w-full max-w-6xl px-4 py-8 sm:py-10">
+      <main className="flex-1 mx-auto w-full max-w-6xl px-4 py-8 sm:py-10 min-w-0">
         <Breadcrumbs />
+        <div className="flex justify-end mb-4">
+          <CurrencyToggle />
+        </div>
         {children}
       </main>
       <Footer currentSlug={slug} />

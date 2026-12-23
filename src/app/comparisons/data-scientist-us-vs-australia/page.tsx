@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   description: "Compare data scientist salaries, taxes, cost of living, and career opportunities between the United States and Australia. Data-driven analysis for informed career decisions.",
   alternates: { canonical: `${SITE_URL}${pagePath}` },
   openGraph: {
-    title: "Data Scientist US vs Australia: Salary & Career Comparison (2026) | Olikit",
+    title: "Data Scientist US vs Australia: Salary & Career Comparison (2026)",
     description: "Detailed comparison of data scientist careers in the US vs Australia. Salary, tax, cost of living, and opportunity analysis.",
     url: `${SITE_URL}${pagePath}`,
     siteName: "Olikit",

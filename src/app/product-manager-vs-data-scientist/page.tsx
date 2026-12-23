@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE_URL}${pagePath}` },
   robots: { index: false, follow: true },
   openGraph: {
-    title: "Product Manager vs Data Scientist (2026) | Olikit",
+    title: "Product Manager vs Data Scientist (2026)",
     description: "Detailed comparison of product manager and data scientist careers. Salary, education, skills, and job outlook analysis.",
     url: `${SITE_URL}${pagePath}`,
     siteName: "Olikit",

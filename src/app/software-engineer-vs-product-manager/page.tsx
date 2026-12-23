@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description: "Compare software engineer and product manager salaries, career paths, education requirements, and job outlook. Detailed compensation analysis across experience levels and industries.",
   alternates: { canonical: `${SITE_URL}${pagePath}` },
   openGraph: {
-    title: "Software Engineer vs Product Manager: Salary & Career Comparison (2026) | Olikit",
+    title: "Software Engineer vs Product Manager: Salary & Career Comparison (2026)",
     description: "Detailed comparison of software engineer and product manager careers. Salary, education, skills, and job outlook analysis.",
     url: `${SITE_URL}${pagePath}`,
     siteName: "Olikit",

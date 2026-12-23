@@ -9,12 +9,12 @@ import { FooterNew } from "@/components/homepage/footer-new"
 import { formatSalaryBySlug } from "@/lib/currency"
 
 export const metadata: Metadata = {
-  title: "Olikit \u2014 Career Intelligence Index",
+  title: "Career Intelligence Index — Salaries by Profession",
   description:
     "Explore careers by profession, salary and country. Compare career economics across major markets with Olikit\u2019s profession intelligence index.",
   alternates: { canonical: `${SITE_URL}/professions` },
   openGraph: {
-    title: "Olikit \u2014 Career Intelligence Index",
+    title: "Career Intelligence Index — Salaries by Profession",
     description:
       "Explore careers by profession, salary and country. Compare career economics across major markets.",
     url: `${SITE_URL}/professions`,

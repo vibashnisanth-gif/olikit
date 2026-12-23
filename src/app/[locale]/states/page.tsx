@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const locale = getLocale(localeSlug)
   if (!locale || !locale.states) return {}
   return {
-    title: `${locale.name} States & Regions — State-by-State Financial Tools | Olikit`,
+    title: `${locale.name} States & Regions — State-by-State Financial Tools`,
     description: `Browse financial calculators and guides for all ${locale.states.length} states and regions in ${locale.name}. State-specific salary, tax, and mortgage calculators.`,
     alternates: { canonical: `https://olikit.com/${locale.slug}/states` },
     openGraph: {

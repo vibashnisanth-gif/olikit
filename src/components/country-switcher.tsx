@@ -28,18 +28,13 @@ export function CountrySwitcher({ currentSlug, currentName, countries }: Props) 
   }
 
   return (
-    <label className="flex items-center gap-2 rounded-md border border-zinc-200 bg-zinc-50 px-2 py-1 text-zinc-700">
-      <span className="hidden whitespace-nowrap text-xs font-medium sm:inline">
-        {currentFlag} {currentName}
-      </span>
+    <label className="flex items-center rounded-md border border-zinc-200 bg-zinc-50 px-2 py-1 text-zinc-700">
       <select
-        className="max-w-32 bg-transparent text-sm font-medium text-zinc-950 outline-none sm:max-w-40"
+        className="max-w-36 bg-transparent text-sm font-medium text-zinc-950 outline-none sm:max-w-44 cursor-pointer"
         onChange={(e) => {
-          if (e.target.value !== undefined) {
-            router.push(switchUrl(e.target.value))
-          }
+          router.push(switchUrl(e.target.value))
         }}
-        defaultValue={safeSlug}
+        value={safeSlug}
         aria-label="Select country"
       >
         {allOptions.map((opt) => (

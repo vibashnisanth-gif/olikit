@@ -21,7 +21,7 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
   if (!locale) return {}
 
   return {
-    title: `Salary Guide and Resources for ${locale.name} | Olikit`,
+    title: `Salary Guide and Resources for ${locale.name}`,
     description: `Free salary resources for ${locale.name}. Calculate your take-home pay, explore average salaries by state, compare cost of living, and read expert guides on salary and tax planning.`,
     alternates: { canonical: `${SITE_URL}/${locale.slug}/salary` },
     openGraph: {

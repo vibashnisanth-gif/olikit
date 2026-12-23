@@ -81,14 +81,20 @@ export default function AboutPage() {
             Tax brackets, contribution rates, and financial thresholds are sourced from official government publications for each country. Every calculator uses the most recent published data from the relevant national authority:
           </p>
           <ul className="list-disc pl-6 space-y-1 text-sm text-zinc-600 dark:text-zinc-400">
-            <li>United States — IRS Publication 15, state revenue departments, Bureau of Labor Statistics, Social Security Administration</li>
-            <li>United Kingdom — HMRC rates and allowances, Office for National Statistics, gov.uk</li>
-            <li>Australia — Australian Taxation Office tax rates, Super Guarantee legislation, Australian Bureau of Statistics</li>
-            <li>Canada — Canada Revenue Agency tax brackets, CPP/EI contribution rates, Statistics Canada</li>
-            <li>India — Income Tax Act, CBDT notifications, EPFO orders, Ministry of Statistics</li>
-            <li>New Zealand — Inland Revenue Department tax rates, ACC levy schedules, Stats NZ</li>
-            <li>Singapore — IRAS tax rates, CPF Board contribution schedules, Department of Statistics</li>
+            <li>United States — <a href="https://www.irs.gov" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">IRS Publication 15</a>, state revenue departments, <a href="https://www.bls.gov/oes/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Bureau of Labor Statistics</a>, Social Security Administration</li>
+            <li>United Kingdom — <a href="https://www.gov.uk/income-tax-rates" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">HMRC rates and allowances</a>, <a href="https://www.ons.gov.uk/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Office for National Statistics</a></li>
+            <li>Australia — <a href="https://www.ato.gov.au/tax-rates-and-codes/tax-rates" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Australian Taxation Office</a>, Super Guarantee legislation, <a href="https://www.abs.gov.au/statistics/labour/earnings-and-work-hours" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Australian Bureau of Statistics</a></li>
+            <li>Canada — <a href="https://www.canada.ca/en/revenue-agency.html" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Canada Revenue Agency</a>, CPP/EI contribution rates, <a href="https://www.statcan.gc.ca/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Statistics Canada</a></li>
+            <li>India — <a href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Income Tax Department</a>, CBDT notifications, EPFO orders, <a href="https://www.mospi.gov.in/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">MOSPI</a></li>
+            <li>New Zealand — <a href="https://www.ird.govt.nz/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Inland Revenue Department</a>, ACC levy schedules, <a href="https://www.stats.govt.nz/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Stats NZ</a></li>
+            <li>Singapore — <a href="https://www.iras.gov.sg/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">IRAS tax rates</a>, CPF Board contribution schedules, <a href="https://www.singstat.gov.sg/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">SingStat</a></li>
           </ul>
+          <p className="text-sm text-zinc-600 mt-4">
+            See our full <Link href="/data-sources" className="text-blue-600 hover:underline">Data Sources</Link>,{" "}
+            <Link href="/methodology" className="text-blue-600 hover:underline">Methodology</Link>, and{" "}
+            <Link href="/editorial-policy" className="text-blue-600 hover:underline">Editorial Policy</Link>. Questions or corrections can be sent to{" "}
+            <a href="mailto:support@olikit.com" className="text-blue-600 hover:underline">support@olikit.com</a>.
+          </p>
         </section>
 
         <section>

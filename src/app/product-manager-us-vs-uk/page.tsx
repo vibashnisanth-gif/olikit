@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE_URL}${pagePath}` },
   robots: { index: false, follow: true },
   openGraph: {
-    title: "Product Manager US vs UK (2026) Comparison | Olikit",
+    title: "Product Manager US vs UK (2026) Comparison",
     description: "Detailed comparison of product manager careers in the US vs UK. Salary, tax, cost of living, and opportunity analysis.",
     url: `${SITE_URL}${pagePath}`,
     siteName: "Olikit",

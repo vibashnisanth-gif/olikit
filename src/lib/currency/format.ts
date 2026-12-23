@@ -21,7 +21,7 @@ export function formatSalary(
       maximumFractionDigits: 0,
     }).format(amount)
 
-    if (options?.showCode) {
+    if (options?.showCode && !["EUR", "GBP", "INR"].includes(currency)) {
       return `${formatted} ${currency}`
     }
     return formatted

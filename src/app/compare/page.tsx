@@ -144,10 +144,10 @@ export default function ComparePage() {
 
       <SalaryComparisonCalculator />
 
-      <section className="rounded-xl border border-zinc-200 bg-zinc-50 px-6 py-8 sm:px-10">
+      <section className="min-w-0 overflow-hidden rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-6 sm:px-10 sm:py-8">
         <h2 className="mb-6 text-lg font-semibold text-zinc-950 sm:text-xl">Salary Comparison by Profession</h2>
-        <p className="mb-6 text-sm leading-6 text-zinc-500">Annual average salaries across major economies for key professions (converted to USD for comparison).</p>
-        <div className="overflow-x-auto">
+        <p className="mb-6 text-sm leading-6 text-zinc-500">Annual average salaries across major economies for key professions (in local currency).</p>
+        <div className="max-w-full overflow-x-auto -mx-2 px-2">
           <table className="w-full text-sm">
             <thead>
               <tr className="border-b border-zinc-200">

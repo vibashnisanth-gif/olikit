@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description: "A comprehensive research report analyzing software engineer salaries, purchasing power, and career dynamics across the world's leading technology markets including the US, UK, Canada, Australia, Singapore, India, and New Zealand.",
   alternates: { canonical: `${SITE_URL}${pagePath}` },
   openGraph: {
-    title: "Software Engineer Salary Index 2026 | Global Research Report | Olikit",
+    title: "Software Engineer Salary Index 2026 | Global Research Report",
     description: "Flagship research report analyzing software engineer salaries across 7 major economies. Includes salary rankings, purchasing power analysis, and country profiles.",
     url: `${SITE_URL}${pagePath}`,
     siteName: "Olikit",

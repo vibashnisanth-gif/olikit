@@ -1,27 +1,62 @@
 "use client"
 
-import { useState, useMemo } from "react"
+import { useState, useMemo, useEffect } from "react"
 import { professions } from "@/lib/content/professions-data"
 import { getAllCountries } from "@/lib/content/country-registry"
 import { formatSalaryBySlug, slugToCurrency, convertSalary, formatSalary } from "@/lib/currency"
 import { TaxCalculator } from "@/calculators/tax"
 
+// Normalized Mid-Year 2026 Cost of Living Index (excluding rent) from Numbeo (US = 100 baseline: 69.7 NYC-indexed)
 const COL_INDICES: Record<string, number> = {
-  us: 100,
-  uk: 100,
-  au: 100,
-  ca: 100,
-  nz: 100,
-  sg: 120,
-  in: 100,
+  us: 100, // Numbeo ~69.7
+  uk: 98,  // Numbeo ~68.2
+  au: 102, // Numbeo ~71.4
+  ca: 88,  // Numbeo ~61.3
+  nz: 86,  // Numbeo ~60.2
+  sg: 130, // Numbeo ~90.8
+  in: 27,  // Numbeo ~18.5
 }
 
 export function SalaryComparisonCalculator() {
   const [selectedProfession, setSelectedProfession] = useState("software-engineer")
   const [filingStatus, setFilingStatus] = useState<"single" | "married">("single")
   const [showPPP, setShowPPP] = useState(true)
+  const [initialized, setInitialized] = useState(false)
   const countries = getAllCountries()
   const taxCalc = useMemo(() => new TaxCalculator(), [])
+
+  // Hydrate initial filter state from URL query params for shareable comparisons
+  useEffect(() => {
+    try {
+      const params = new URLSearchParams(window.location.search)
+      const roleParam = params.get("role")
+      const filingParam = params.get("filing")
+      const pppParam = params.get("ppp")
+      if (roleParam && professions.some((p) => p.id === roleParam)) {
+        setSelectedProfession(roleParam)
+      }
+      if (filingParam === "single" || filingParam === "married") {
+        setFilingStatus(filingParam)
+      }
+      if (pppParam === "0" || pppParam === "false") {
+        setShowPPP(false)
+      }
+    } catch {}
+    setInitialized(true)
+  }, [])
+
+  // Sync filter state back to URL without triggering navigation
+  useEffect(() => {
+    if (!initialized) return
+    try {
+      const params = new URLSearchParams(window.location.search)
+      params.set("role", selectedProfession)
+      params.set("filing", filingStatus)
+      params.set("ppp", showPPP ? "1" : "0")
+      const nextUrl = `${window.location.pathname}?${params.toString()}`
+      window.history.replaceState(null, "", nextUrl)
+    } catch {}
+  }, [initialized, selectedProfession, filingStatus, showPPP])
 
   const rows = useMemo(() => {
     const profession = professions.find((p) => p.id === selectedProfession)
@@ -46,13 +81,14 @@ export function SalaryComparisonCalculator() {
         const takeHome = avg - taxResult.totalTax
         const takeHomeUsd = convertSalary(Math.round(takeHome), curr, "USD")
 
-        const colIndex = COL_INDICES[c.slug]
+        const colIndex = COL_INDICES[c.slug] ?? 100
         const pppAdjusted = Math.round((takeHomeUsd / colIndex) * 100)
 
         return {
           slug: c.slug,
           name: c.name,
           flag: c.flag,
+          colIndex,
           grossLocal: avg,
           grossLocalFormatted: formatSalaryBySlug(avg, c.slug),
           grossUsd: usdValue,
@@ -69,10 +105,10 @@ export function SalaryComparisonCalculator() {
   }, [selectedProfession, filingStatus, countries, taxCalc])
 
   return (
-    <section className="rounded-xl border border-zinc-200 bg-white px-6 py-8 shadow-sm sm:px-10">
+    <section className="min-w-0 overflow-hidden rounded-xl border border-zinc-200 bg-white px-4 py-6 shadow-sm sm:px-10 sm:py-8">
       <h2 className="text-lg font-semibold text-zinc-950 sm:text-xl">Salary Comparison Calculator</h2>
       <p className="mt-1 text-sm leading-6 text-zinc-500">
-        Compare gross salary, take-home pay, and purchasing power across countries. Select a profession and filing status to see detailed breakdowns.
+        Compare gross salary, estimated take-home pay, and cost-of-living adjusted purchasing power across 7 countries. Select a profession and filing status to see detailed breakdowns.
       </p>
 
       <div className="mt-6 flex flex-wrap items-end gap-4">
@@ -120,7 +156,47 @@ export function SalaryComparisonCalculator() {
         </label>
       </div>
 
-      <div className="mt-6 overflow-x-auto">
+      {/* Mobile card layout (<640px) to eliminate horizontal overflow */}
+      <div className="mt-6 space-y-3 sm:hidden">
+        {rows.map((r) => (
+          <div key={r.slug} className="rounded-lg border border-zinc-200 bg-zinc-50 p-4">
+            <div className="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-zinc-200">
+              <span className="flex items-center gap-2 font-semibold text-zinc-900">
+                <span className="text-lg">{r.flag}</span>
+                {r.name}
+              </span>
+              <span
+                className={`inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium ${
+                  r.effectiveRate > 25
+                    ? "bg-red-50 text-red-700 ring-1 ring-red-200"
+                    : r.effectiveRate > 10
+                      ? "bg-amber-50 text-amber-700 ring-1 ring-amber-200"
+                      : "bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200"
+                }`}
+              >
+                {r.effectiveRate.toFixed(1)}% tax
+              </span>
+            </div>
+            <dl className="grid grid-cols-2 gap-y-1.5 text-xs">
+              <dt className="text-zinc-500">Gross (Local)</dt>
+              <dd className="text-right font-medium text-zinc-800 tabular-nums">{r.grossLocalFormatted}</dd>
+              <dt className="text-zinc-500">Gross (USD)</dt>
+              <dd className="text-right font-medium text-zinc-900 tabular-nums">{r.grossUsdFormatted}</dd>
+              <dt className="text-zinc-500">Take-Home (USD)</dt>
+              <dd className="text-right font-semibold text-zinc-950 tabular-nums">{r.takeHomeUsdFormatted}</dd>
+              {showPPP && (
+                <>
+                  <dt className="text-zinc-500">PPP-Adjusted (COL {r.colIndex})</dt>
+                  <dd className="text-right font-semibold text-emerald-700 tabular-nums">{r.pppAdjustedFormatted}</dd>
+                </>
+              )}
+            </dl>
+          </div>
+        ))}
+      </div>
+
+      {/* Desktop / tablet table */}
+      <div className="mt-6 hidden sm:block max-w-full overflow-x-auto">
         <table className="w-full text-sm">
           <thead>
             <tr className="border-b border-zinc-200">
@@ -141,6 +217,7 @@ export function SalaryComparisonCalculator() {
                   <span className="flex items-center gap-2">
                     <span className="text-lg">{r.flag}</span>
                     <span className="font-medium text-zinc-900">{r.name}</span>
+                    {showPPP && <span className="text-[10px] text-zinc-400">COL {r.colIndex}</span>}
                   </span>
                 </td>
                 <td className="px-3 py-3 text-right text-zinc-600 tabular-nums">{r.grossLocalFormatted}</td>
@@ -160,7 +237,7 @@ export function SalaryComparisonCalculator() {
                 </td>
                 <td className="px-3 py-3 text-right text-zinc-700 tabular-nums font-medium">{r.takeHomeUsdFormatted}</td>
                 {showPPP && (
-                  <td className="pl-3 py-3 text-right text-zinc-600 tabular-nums">{r.pppAdjustedFormatted}</td>
+                  <td className="pl-3 py-3 text-right text-emerald-700 font-medium tabular-nums">{r.pppAdjustedFormatted}</td>
                 )}
               </tr>
             ))}
@@ -175,9 +252,9 @@ export function SalaryComparisonCalculator() {
         <div className="mt-2 space-y-2 text-xs text-zinc-500 leading-relaxed">
           <p><strong>Gross (Local):</strong> Average annual salary in the country&apos;s native currency based on government labor statistics.</p>
           <p><strong>Gross (USD):</strong> Converted using mid-market exchange rates.</p>
-          <p><strong>Effective Tax:</strong> Estimated using progressive tax brackets for each country (single filer, no deductions). Includes national income tax only — does not account for state/provincial taxes, social security contributions, or credits.</p>
+          <p><strong>Effective Tax:</strong> Estimated using progressive national income tax brackets for each country. Does not account for state/provincial taxes, social security contributions, or credits.</p>
           <p><strong>Take-Home (USD):</strong> Gross salary minus estimated income tax, converted to USD.</p>
-          <p><strong>PPP (USD):</strong> Purchasing Power Parity — take-home pay adjusted for cost of living differences. A value of $100 = US national average buying power.</p>
+          <p><strong>PPP (USD):</strong> Purchasing Power Parity estimate — take-home pay divided by each country&apos;s relative Cost of Living index (US = 100, excluding rent; normalized from Numbeo Mid-Year 2026 consumer price snapshots: Singapore 130, Australia 102, US 100, UK 98, Canada 88, New Zealand 86, India 27).</p>
         </div>
       </details>
     </section>

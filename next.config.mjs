@@ -47,6 +47,21 @@ const nextConfig = {
         destination: "/highest-paying-countries-for-product-managers",
         permanent: true,
       },
+      {
+        source: "/rankings/best-countries-for-product-managers",
+        destination: "/best-countries-for-product-managers",
+        permanent: true,
+      },
+      {
+        source: "/rankings/highest-paying-countries-for-product-managers",
+        destination: "/highest-paying-countries-for-product-managers",
+        permanent: true,
+      },
+      {
+        source: "/us/cost-of-living",
+        destination: "/us/best-states-for-cost-of-living",
+        permanent: true,
+      },
     ]
   },
   async headers() {

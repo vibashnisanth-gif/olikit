@@ -32,7 +32,7 @@ export async function generateMetadata(props: {
   if (!content) return {}
 
   return {
-    title: `Cost of Living in ${subRegion.name} (2025-2026) | Olikit`,
+    title: `Cost of Living in ${subRegion.name} (2025-2026)`,
     description: `The cost of living in ${subRegion.name} is ${content.breakdown.overall}% of the US average. Housing: ${content.breakdown.housing}%, Utilities: ${content.breakdown.utilities}%, Food: ${content.breakdown.food}%. Free salary calculator included.`,
     alternates: { canonical: `${SITE_URL}/${locale.slug}/cost-of-living/${stateSlug}` },
     openGraph: {

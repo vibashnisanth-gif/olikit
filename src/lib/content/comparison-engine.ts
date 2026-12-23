@@ -136,12 +136,11 @@ export function generateComparisonPage(
   const salaryAUsd = toUSD(salaryA, currencyCodeA)
   const salaryBUsd = toUSD(salaryB, currencyCodeB)
 
-  let colIndexA = 100
-  let colIndexB = 100
-  if (colA) colIndexA = colA.overall
-  if (colB) colIndexB = colB.overall
-  if (!colA && pairA === "sg") colIndexA = 120
-  if (!colB && pairB === "sg") colIndexB = 120
+  const COUNTRY_COL_INDICES: Record<string, number> = {
+    us: 100, uk: 98, au: 102, ca: 88, nz: 86, sg: 130, in: 27,
+  }
+  const colIndexA = colA ? colA.overall : (COUNTRY_COL_INDICES[pairA] ?? 100)
+  const colIndexB = colB ? colB.overall : (COUNTRY_COL_INDICES[pairB] ?? 100)
 
   const salaryDiff = salaryAUsd > salaryBUsd
     ? `${nameA} salaries are ${Math.round((salaryAUsd / salaryBUsd - 1) * 100)}% higher`

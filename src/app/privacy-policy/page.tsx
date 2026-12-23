@@ -43,7 +43,7 @@ export default function PrivacyPolicyPage() {
       <div className="max-w-3xl space-y-10">
         <section>
           <h1 className="text-3xl font-bold tracking-tight text-zinc-950 sm:text-4xl">Privacy Policy</h1>
-          <p className="mt-3 text-sm text-zinc-500 mb-4">Last updated: June 2026</p>
+          <p className="mt-3 text-sm text-zinc-500 mb-4">Last updated: December 2026</p>
           <p className="text-zinc-600">
             Olikit (&quot;we&quot;, &quot;our&quot;, &quot;us&quot;) is committed to protecting your privacy. This policy
             explains how we collect, use, and safeguard your information when you visit our website.
@@ -110,6 +110,49 @@ export default function PrivacyPolicyPage() {
             We may share anonymized, aggregate data with analytics and advertising partners
             (Google) as described above. We may disclose information if required by law or
             to protect our rights.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-xl font-semibold text-zinc-950 mb-3">European Economic Area, UK &amp; Switzerland Privacy Rights (GDPR / UK GDPR)</h2>
+          <p className="text-zinc-600 leading-relaxed mb-3">
+            If you visit Olikit from the European Economic Area (EEA), the United Kingdom, or Switzerland,
+            we process personal data (such as cookies, IP addresses, and analytics identifiers) under the
+            following legal bases: your <strong>consent</strong> (for non-essential analytics and personalized
+            advertising cookies) and our <strong>legitimate interests</strong> (for site security, reliability,
+            and aggregated measurement).
+          </p>
+          <ul className="list-disc pl-6 space-y-1 text-zinc-600">
+            <li><strong>Access &amp; Portability:</strong> Request confirmation of any personal data we process and receive a copy where applicable.</li>
+            <li><strong>Rectification &amp; Erasure:</strong> Request correction or deletion of personal data we hold directly.</li>
+            <li><strong>Withdraw Consent:</strong> Change or withdraw your cookie and advertising consent at any time by clearing site storage or adjusting Google ad settings.</li>
+            <li><strong>Lodge a Complaint:</strong> Contact your local data protection supervisory authority if you believe your rights have been infringed.</li>
+          </ul>
+          <p className="text-zinc-600 leading-relaxed mt-3">
+            Note that Olikit does not require user accounts and stores no calculator inputs on our servers.
+            Analytics and advertising partners (Google) retain data according to their own published retention schedules.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-xl font-semibold text-zinc-950 mb-3">California Privacy Rights (CCPA / CPRA)</h2>
+          <p className="text-zinc-600 leading-relaxed mb-3">
+            If you are a California resident, you have rights under the California Consumer Privacy Act (CCPA),
+            as amended by the California Privacy Rights Act (CPRA), including the right to know what categories
+            of personal information are collected, the right to request deletion of personal information, the
+            right to opt out of cross-context behavioral advertising (&quot;Do Not Sell or Share My Personal Information&quot;),
+            and the right to non-discrimination for exercising these rights.
+          </p>
+          <p className="text-zinc-600 leading-relaxed">
+            Olikit does not sell personal information for monetary consideration. To opt out of personalized
+            advertising cookies from Google, select &quot;Reject All&quot; on our consent banner or visit{" "}
+            <a href="https://adssettings.google.com" className="text-emerald-600 hover:text-emerald-700" target="_blank" rel="noopener noreferrer">
+              adssettings.google.com
+            </a>{" "}
+            or{" "}
+            <a href="https://optout.aboutads.info/" className="text-emerald-600 hover:text-emerald-700" target="_blank" rel="noopener noreferrer">
+              aboutads.info
+            </a>.
           </p>
         </section>
 

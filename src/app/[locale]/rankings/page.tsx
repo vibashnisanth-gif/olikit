@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const locale = getLocale(localeSlug)
   if (!locale) return {}
   return {
-    title: `Financial Rankings for ${locale.name} | Olikit`,
+    title: `Financial Rankings for ${locale.name}`,
     description: `Rank and compare financial tools, tax rates, salaries, and cost of living for ${locale.name}.`,
     alternates: { canonical: `https://olikit.com/${locale.slug}/rankings` },
     openGraph: {

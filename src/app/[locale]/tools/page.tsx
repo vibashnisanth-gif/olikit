@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!locale) return {}
 
   return {
-    title: `Financial Calculators for ${locale.name} | Olikit`,
+    title: `Financial Calculators for ${locale.name}`,
     description: `Free financial calculators for ${locale.name}. Salary, tax, mortgage, investment, retirement, business loan, and profit margin calculators with ${locale.name}-specific rates and regulations.`,
     alternates: {
       canonical: `https://olikit.com/${locale.slug}/tools`,

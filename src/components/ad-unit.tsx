@@ -28,11 +28,13 @@ export function AdUnit({ slot, format = "auto", className }: Props) {
   const clientId = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID
   if (!clientId) return null
 
+  const minHeight = format === "rectangle" ? 250 : format === "horizontal" ? 90 : 100
+
   return (
-    <div ref={adRef} className={className}>
+    <div ref={adRef} className={className} style={{ minHeight }}>
       <ins
         className="adsbygoogle"
-        style={{ display: "block" }}
+        style={{ display: "block", minHeight }}
         data-ad-client={clientId}
         data-ad-slot={slot}
         data-ad-format={format}

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   description: "Compare software engineer salaries, taxes, cost of living, and career opportunities between the United States and the United Kingdom. Data-driven analysis for informed career decisions.",
   alternates: { canonical: `${SITE_URL}${pagePath}` },
   openGraph: {
-    title: "Software Engineer US vs UK: Salary & Career Comparison (2026) | Olikit",
+    title: "Software Engineer US vs UK: Salary & Career Comparison (2026)",
     description: "Detailed comparison of software engineer careers in the US vs UK. Salary, tax, cost of living, and opportunity analysis.",
     url: `${SITE_URL}${pagePath}`,
     siteName: "Olikit",

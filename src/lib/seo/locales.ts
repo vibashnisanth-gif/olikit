@@ -15,13 +15,11 @@ export const locales: Locale[] = [
     },
     language: "en",
     region: "north-america",
-    defaultTitle: "Free Online Finance & Business Tools",
+    defaultTitle: "United States Salary, Tax & Cost of Living Calculator",
     defaultDescription:
-      "Free finance, salary, tax, mortgage and business calculators. Make informed decisions with our comprehensive suite of online tools.",
+      "Compare US salaries, federal and state income tax brackets, take-home pay, mortgage affordability, and cost of living across all 50 states using IRS and BLS data.",
     states: usStates(),
     googleProperty: "olikit.com",
-    googleAdsId: "ca-pub-xxxxxxxx",
-    googleSearchConsoleId: "G-zqYpV3qRnw",
   },
   {
     code: "en-GB",
@@ -37,11 +35,10 @@ export const locales: Locale[] = [
     },
     language: "en",
     region: "europe",
-    defaultTitle: "Free Online Finance & Business Tools United Kingdom",
+    defaultTitle: "UK Salary, Tax & Take-Home Pay Intelligence",
     defaultDescription:
-      "Free UK finance, salary, tax and business calculators. Make informed decisions with our comprehensive suite of online tools.",
+      "Compare UK salaries, HMRC income tax bands, National Insurance, take-home pay, and cost of living using official HMRC and ONS data.",
     googleProperty: "olikit.com",
-    googleSearchConsoleId: "G-zqYpV3qRnw",
   },
   {
     code: "en-AU",
@@ -57,9 +54,9 @@ export const locales: Locale[] = [
     },
     language: "en",
     region: "oceania",
-    defaultTitle: "Free Online Finance & Business Tools Australia",
+    defaultTitle: "Australia Salary, Tax & Cost of Living Intelligence",
     defaultDescription:
-      "Free Australian finance, salary, tax and business calculators. Make informed decisions with our online tools.",
+      "Compare Australian salaries, ATO tax brackets, superannuation, take-home pay, and state-level cost of living using ATO and ABS data.",
     states: [
       { code: "nsw", name: "New South Wales", slug: "nsw" },
       { code: "vic", name: "Victoria", slug: "vic" },
@@ -68,7 +65,6 @@ export const locales: Locale[] = [
       { code: "sa", name: "South Australia", slug: "sa" },
       { code: "tas", name: "Tasmania", slug: "tas" },
     ],
-    googleSearchConsoleId: "G-zqYpV3qRnw",
   },
   {
     code: "en-CA",
@@ -84,16 +80,15 @@ export const locales: Locale[] = [
     },
     language: "en",
     region: "north-america",
-    defaultTitle: "Free Online Finance & Business Tools Canada",
+    defaultTitle: "Canada Salary, Tax & Cost of Living Intelligence",
     defaultDescription:
-      "Free Canadian finance, salary, tax and mortgage calculators. Make informed decisions with our online tools.",
+      "Compare Canadian salaries, federal and provincial tax brackets, CPP/EI deductions, take-home pay, and cost of living using CRA and Statistics Canada data.",
     states: [
       { code: "on", name: "Ontario", slug: "ontario" },
       { code: "bc", name: "British Columbia", slug: "british-columbia" },
       { code: "ab", name: "Alberta", slug: "alberta" },
       { code: "qc", name: "Quebec", slug: "quebec" },
     ],
-    googleSearchConsoleId: "G-zqYpV3qRnw",
   },
   {
     code: "en-NZ",
@@ -109,10 +104,9 @@ export const locales: Locale[] = [
     },
     language: "en",
     region: "oceania",
-    defaultTitle: "Free Online Finance & Business Tools New Zealand",
+    defaultTitle: "New Zealand Salary, Tax & Cost of Living Intelligence",
     defaultDescription:
-      "Free New Zealand finance, salary, tax and business calculators. Make informed decisions with our online tools.",
-    googleSearchConsoleId: "G-zqYpV3qRnw",
+      "Compare New Zealand salaries, IRD income tax brackets, KiwiSaver and ACC levies, take-home pay, and cost of living using official IRD and Stats NZ data.",
   },
   {
     code: "en-IN",
@@ -128,9 +122,9 @@ export const locales: Locale[] = [
     },
     language: "en",
     region: "asia",
-    defaultTitle: "Free Online Finance & Business Tools India",
+    defaultTitle: "India Salary, Tax & Cost of Living Intelligence",
     defaultDescription:
-      "Free Indian finance, salary, tax and business calculators. Make informed decisions with our online tools.",
+      "Compare Indian salaries, Income Tax slabs, take-home pay, and state-level living costs using Income Tax Department and MOSPI data.",
     states: [
       { code: "mh", name: "Maharashtra", slug: "maharashtra" },
       { code: "dl", name: "Delhi", slug: "delhi" },
@@ -141,7 +135,6 @@ export const locales: Locale[] = [
       { code: "gj", name: "Gujarat", slug: "gujarat" },
       { code: "rj", name: "Rajasthan", slug: "rajasthan" },
     ],
-    googleSearchConsoleId: "G-zqYpV3qRnw",
   },
   {
     code: "en-SG",
@@ -157,10 +150,9 @@ export const locales: Locale[] = [
     },
     language: "en",
     region: "asia",
-    defaultTitle: "Free Online Finance & Business Tools Singapore",
+    defaultTitle: "Singapore Salary, Tax & Cost of Living Intelligence",
     defaultDescription:
-      "Free Singapore finance, salary, tax and business calculators. Make informed decisions with our online tools.",
-    googleSearchConsoleId: "G-zqYpV3qRnw",
+      "Compare Singapore salaries, IRAS progressive income tax rates, CPF contributions, take-home pay, and living costs using IRAS and SingStat data.",
   },
 ]
 
