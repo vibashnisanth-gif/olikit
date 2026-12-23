@@ -80,7 +80,7 @@ function generateSections(
     "salary-calculator": [
       {
         heading: `How to Use the ${tool.name}`,
-        body: `Enter your gross annual salary in ${currencySymbol} to calculate your take-home pay after ${locale.taxTerms.incomeTaxYear} income tax and deductions in ${locationName}. Adjust for superannuation, social security, and other deductions specific to ${locationName}.`,
+        body: `Enter your gross pay in ${currencySymbol} and select your pay period to convert between annual, monthly, bi-weekly, weekly, and hourly rates for ${locationName}. ${locale.slug === "au" ? "Remember to factor in superannuation and ATO tax obligations separately." : locale.slug === "us" ? "Remember to factor in federal/state income tax, Social Security, and Medicare separately using our US Tax Calculator." : `Use our ${locationName} Tax Calculator to estimate net take-home pay after income tax and mandatory contributions.`}`,
       },
       {
         heading: `${locationName} Tax Brackets`,

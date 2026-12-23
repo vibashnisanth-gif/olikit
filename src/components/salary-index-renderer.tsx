@@ -254,24 +254,50 @@ function RankingTable({ table }: { table: SalaryIndexRankingTable }) {
             <tbody className="divide-y divide-zinc-100">
               {table.rows.map((row, i) => (
                 <tr key={i} className="hover:bg-zinc-50">
-                  <td className="px-3 py-2.5 text-zinc-800">{row.rank}</td>
-                  <td className="px-3 py-2.5">
-                    <span className="mr-1.5">{row.flag}</span>
-                    <span className="text-zinc-800">{row.country}</span>
-                  </td>
-                  {row.ogssScore !== undefined && (
-                    <td className="px-3 py-2.5">
-                      <span className="inline-flex items-center rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-semibold text-emerald-800">
-                        {row.ogssScore.toFixed(1)}
-                      </span>
-                    </td>
-                  )}
-                  {row.nominalSalary && <td className="px-3 py-2.5 text-zinc-700">{row.nominalSalary}</td>}
-                  {row.pppMultiplier && <td className="px-3 py-2.5 text-zinc-700">{row.pppMultiplier}</td>}
-                  {row.taxEfficiency && <td className="px-3 py-2.5 text-zinc-700">{row.taxEfficiency}</td>}
-                  {row.growthClassification && <td className="px-3 py-2.5 text-zinc-700">{row.growthClassification}</td>}
-                  {row.dominantSkill && <td className="px-3 py-2.5 text-zinc-700">{row.dominantSkill}</td>}
-                  {row.primaryDriver && <td className="px-3 py-2.5 text-zinc-700">{row.primaryDriver}</td>}
+                  {table.headers.map((h, colIdx) => {
+                    const key = h.toLowerCase()
+                    if (key === "rank" || key === "#") {
+                      return <td key={colIdx} className="px-3 py-2.5 text-zinc-800">{row.rank}</td>
+                    }
+                    if (key === "country" || key === "city" || key === "market") {
+                      return (
+                        <td key={colIdx} className="px-3 py-2.5">
+                          <span className="mr-1.5">{row.flag}</span>
+                          <span className="text-zinc-800">{row.country}</span>
+                        </td>
+                      )
+                    }
+                    if (key.includes("salary")) {
+                      return <td key={colIdx} className="px-3 py-2.5 text-zinc-700 tabular-nums">{row.nominalSalary ?? "—"}</td>
+                    }
+                    if (key.includes("ogss") || key.includes("score")) {
+                      return (
+                        <td key={colIdx} className="px-3 py-2.5">
+                          {row.ogssScore !== undefined ? (
+                            <span className="inline-flex items-center rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-semibold text-emerald-800 tabular-nums">
+                              {row.ogssScore.toFixed(1)}
+                            </span>
+                          ) : "—"}
+                        </td>
+                      )
+                    }
+                    if (key.includes("tax")) {
+                      return <td key={colIdx} className="px-3 py-2.5 text-zinc-700">{row.taxEfficiency ?? "—"}</td>
+                    }
+                    if (key.includes("ppp")) {
+                      return <td key={colIdx} className="px-3 py-2.5 text-zinc-700 tabular-nums">{row.pppMultiplier ?? "—"}</td>
+                    }
+                    if (key.includes("growth")) {
+                      return <td key={colIdx} className="px-3 py-2.5 text-zinc-700">{row.growthClassification ?? "—"}</td>
+                    }
+                    if (key.includes("skill")) {
+                      return <td key={colIdx} className="px-3 py-2.5 text-zinc-700">{row.dominantSkill ?? "—"}</td>
+                    }
+                    if (key.includes("driver")) {
+                      return <td key={colIdx} className="px-3 py-2.5 text-zinc-700">{row.primaryDriver ?? "—"}</td>
+                    }
+                    return <td key={colIdx} className="px-3 py-2.5 text-zinc-700">—</td>
+                  })}
                 </tr>
               ))}
             </tbody>

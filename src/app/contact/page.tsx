@@ -78,11 +78,12 @@ export default function ContactPage() {
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold text-zinc-950 mb-3">Feedback Form</h2>
+          <h2 className="text-xl font-semibold text-zinc-950 mb-3">Data Corrections &amp; Feedback</h2>
           <p className="text-zinc-600">
-            Prefer a form? Email us directly with the details above. For data correction
-            requests, please include the specific tax year, country, and source URL
-            for the updated rate.
+            Email us directly at{" "}
+            <a href="mailto:support@olikit.com" className="text-emerald-700 hover:underline font-medium">support@olikit.com</a>{" "}
+            with the details above. For data correction requests, please include the specific tax year,
+            country, and official source URL for the updated rate.
           </p>
         </section>
 

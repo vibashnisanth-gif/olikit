@@ -14,14 +14,13 @@ export function formatSalary(
   }
 
   try {
-    const formatted = new Intl.NumberFormat(locale, {
-      style: "currency",
-      currency,
+    const num = new Intl.NumberFormat(locale === "en-IN" ? "en-IN" : "en-US", {
       minimumFractionDigits: 0,
       maximumFractionDigits: 0,
-    }).format(amount)
+    }).format(Math.round(amount))
 
-    if (options?.showCode && !["EUR", "GBP", "INR"].includes(currency)) {
+    const formatted = currency === "CHF" ? `CHF ${num}` : `${info.symbol}${num}`
+    if (options?.showCode && !["EUR", "GBP", "INR", "AUD", "CAD", "NZD", "SGD", "CHF"].includes(currency)) {
       return `${formatted} ${currency}`
     }
     return formatted

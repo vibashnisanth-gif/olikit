@@ -9,7 +9,6 @@ import { Footer } from "./footer"
 import { Breadcrumbs } from "./breadcrumbs"
 import { CookieConsent } from "./cookie-consent"
 import { PageTracker } from "@/lib/analytics/page-tracker"
-import { CurrencyToggle } from "@/components/ui/currency-toggle"
 
 type ShellProps = {
   children: React.ReactNode
@@ -47,11 +46,8 @@ export function Shell({ children, localeSlug, customHeader, customFooter, bare }
       <ContextBar slug={country?.slug ?? null} name={country?.name ?? null} currencyCode={country?.currencyCode ?? ""} taxAuthority={country?.taxAuthority ?? ""} />
       <PageTracker />
       {customHeader ?? <Header currentSlug={country?.slug ?? null} />}
-      <main className="flex-1 mx-auto w-full max-w-6xl px-4 py-8 sm:py-10">
+      <main className="flex-1 mx-auto w-full max-w-6xl px-4 py-8 sm:py-10 min-w-0">
         <Breadcrumbs />
-        <div className="flex justify-end mb-4">
-          <CurrencyToggle />
-        </div>
         {children}
       </main>
       {customFooter ?? <Footer currentSlug={country?.slug ?? null} />}

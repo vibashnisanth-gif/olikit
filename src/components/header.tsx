@@ -26,10 +26,10 @@ export function Header({ currentSlug }: Props) {
 
   const navLinks = [
     { label: "Home", href: isGlobal ? "/" : `/${currentSlug}` },
+    { label: isGlobal ? "Careers" : "Guides", href: isGlobal ? "/professions" : `/${currentSlug}/guides` },
     { label: "Comparisons", href: "/compare" },
     { label: "Rankings", href: "/rankings" },
     { label: "Research", href: "/research" },
-    { label: "Guides", href: isGlobal ? "/research" : `/${currentSlug}/guides` },
     { label: "About", href: "/about" },
   ]
 

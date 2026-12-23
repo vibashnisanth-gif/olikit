@@ -21,7 +21,7 @@ export function FooterNew() {
 
           {/* Explore */}
           <div>
-            <h4 className="mb-3 text-[9px] uppercase" style={{ letterSpacing: ".12em", color: "var(--muted)" }}>
+            <h4 className="mb-3 text-[11px] uppercase" style={{ letterSpacing: ".12em", color: "var(--muted)" }}>
               Explore
             </h4>
             <ul className="grid gap-[7px] text-[12px]">
@@ -42,7 +42,7 @@ export function FooterNew() {
 
           {/* Trust */}
           <div>
-            <h4 className="mb-3 text-[9px] uppercase" style={{ letterSpacing: ".12em", color: "var(--muted)" }}>
+            <h4 className="mb-3 text-[11px] uppercase" style={{ letterSpacing: ".12em", color: "var(--muted)" }}>
               Trust
             </h4>
             <ul className="grid gap-[7px] text-[12px]">
@@ -63,7 +63,7 @@ export function FooterNew() {
 
           {/* Legal */}
           <div>
-            <h4 className="mb-3 text-[9px] uppercase" style={{ letterSpacing: ".12em", color: "var(--muted)" }}>
+            <h4 className="mb-3 text-[11px] uppercase" style={{ letterSpacing: ".12em", color: "var(--muted)" }}>
               Legal
             </h4>
             <ul className="grid gap-[7px] text-[12px]">
@@ -85,7 +85,7 @@ export function FooterNew() {
 
         {/* Copyright */}
         <div
-          className="mt-9 text-[10px]"
+          className="mt-9 text-[11px]"
           style={{ borderTop: "1px solid var(--line)", paddingTop: "17px", color: "var(--muted)" }}
         >
           © 2026 Olikit. All rights reserved. Information is provided for research and comparison purposes; individual outcomes vary.

@@ -91,7 +91,7 @@ export default async function AverageSalaryPage(props: {
       <div className="max-w-4xl mx-auto px-4 py-12 space-y-10">
         <section>
           <h1 className="text-4xl font-bold mb-4">{content.h1}</h1>
-          <p className="text-lg text-zinc-600 dark:text-zinc-400">{content.intro}</p>
+          <p className="text-lg text-zinc-600">{content.intro}</p>
         </section>
 
         <section className="rounded-xl border border-zinc-200 bg-white shadow-sm">
@@ -104,9 +104,9 @@ export default async function AverageSalaryPage(props: {
           </div>
         </section>
 
-        <section className="bg-zinc-50 dark:bg-zinc-800/50 rounded-lg p-6">
+        <section className="bg-zinc-50 rounded-lg p-6">
           <h2 className="text-xl font-semibold mb-3">Key Takeaways</h2>
-          <ul className="list-disc pl-6 space-y-2 text-zinc-700 dark:text-zinc-300">
+          <ul className="list-disc pl-6 space-y-2 text-zinc-700">
             {content.keyTakeaways.map((item, i) => (
               <li key={i}>{item}</li>
             ))}
@@ -119,15 +119,15 @@ export default async function AverageSalaryPage(props: {
             <table className="w-full border-collapse">
               <thead>
                 <tr className="border-b-2">
-                  <th className="text-left py-3 px-4 font-semibold text-zinc-700 dark:text-zinc-300">Metric</th>
-                  <th className="text-right py-3 px-4 font-semibold text-zinc-700 dark:text-zinc-300">{subRegion.name}</th>
+                  <th className="text-left py-3 px-4 font-semibold text-zinc-700">Metric</th>
+                  <th className="text-right py-3 px-4 font-semibold text-zinc-700">{subRegion.name}</th>
                   <th className="text-right py-3 px-4 font-semibold text-zinc-500">US Average</th>
                 </tr>
               </thead>
               <tbody>
                 {content.comparisonTable.map((row, i) => (
                   <tr key={i} className="border-b">
-                    <td className="py-3 px-4 text-zinc-700 dark:text-zinc-300">{row.label}</td>
+                    <td className="py-3 px-4 text-zinc-700">{row.label}</td>
                     <td className="py-3 px-4 text-right font-medium">{row.value}</td>
                     <td className="py-3 px-4 text-right text-zinc-500">
                       {row.label === "Average Annual Salary" ? "$63,000" :
@@ -142,9 +142,9 @@ export default async function AverageSalaryPage(props: {
           <p className="text-xs text-zinc-500 mt-2">Source: {data?.source}</p>
         </section>
 
-        <section className="border rounded-lg p-6 bg-white dark:bg-zinc-800/50">
+        <section className="border rounded-lg p-6 bg-white">
           <h2 className="text-2xl font-semibold mb-4">Calculate Your Take-Home Pay in {subRegion.name}</h2>
-          <p className="text-zinc-700 dark:text-zinc-300 mb-4">
+          <p className="text-zinc-700 mb-4">
             Use our free salary calculator to estimate your after-tax income in {subRegion.name}, accounting for federal and state taxes.
           </p>
           <Link
@@ -158,7 +158,7 @@ export default async function AverageSalaryPage(props: {
         {content.sections.map((section, i) => (
           <section key={i}>
             <h2 className="text-2xl font-semibold mb-3">{section.heading}</h2>
-            <div className="text-zinc-700 dark:text-zinc-300 leading-relaxed space-y-3">
+            <div className="text-zinc-700 leading-relaxed space-y-3">
               {section.body.split("\n\n").map((p, j) => (
                 <p key={j}>{p}</p>
               ))}
@@ -171,8 +171,8 @@ export default async function AverageSalaryPage(props: {
           <div className="space-y-4">
             {content.faqs.map((faq, i) => (
               <div key={i} className="border-b pb-4">
-                <h3 className="font-medium text-zinc-800 dark:text-zinc-200 mb-2">{faq.question}</h3>
-                <p className="text-zinc-600 dark:text-zinc-400">{faq.answer}</p>
+                <h3 className="font-medium text-zinc-800 mb-2">{faq.question}</h3>
+                <p className="text-zinc-600">{faq.answer}</p>
               </div>
             ))}
           </div>
@@ -201,8 +201,8 @@ export default async function AverageSalaryPage(props: {
           </Link>
         </section>
 
-        <section className="text-sm text-zinc-500 dark:text-zinc-500">
-          <h2 className="text-lg font-semibold text-zinc-700 dark:text-zinc-300 mb-2">Sources</h2>
+        <section className="text-sm text-zinc-500">
+          <h2 className="text-lg font-semibold text-zinc-700 mb-2">Sources</h2>
           <ul className="list-disc pl-6 space-y-1">
             {content.sources.map((src, i) => (
               <li key={i}>{src}</li>

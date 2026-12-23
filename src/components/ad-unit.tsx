@@ -11,9 +11,10 @@ type Props = {
 export function AdUnit({ slot, format = "auto", className }: Props) {
   const adRef = useRef<HTMLDivElement>(null)
   const initialized = useRef(false)
+  const isValidSlot = /^\d+$/.test(slot)
 
   useEffect(() => {
-    if (!process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID) return
+    if (!process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID || !isValidSlot) return
     if (initialized.current) return
     initialized.current = true
 
@@ -23,10 +24,10 @@ export function AdUnit({ slot, format = "auto", className }: Props) {
     } catch {
       // AdSense not available
     }
-  }, [])
+  }, [isValidSlot])
 
   const clientId = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID
-  if (!clientId) return null
+  if (!clientId || !isValidSlot) return null
 
   const minHeight = format === "rectangle" ? 250 : format === "horizontal" ? 90 : 100
 

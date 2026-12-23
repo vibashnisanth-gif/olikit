@@ -28,18 +28,21 @@ export function ContextBar({ slug, name, currencyCode, taxAuthority }: Props) {
 
   return (
     <div className={`sticky top-0 z-40 ${style}`}>
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-1.5">
-        <span className="flex items-center gap-1.5 text-xs font-semibold tracking-wider">
-          <span className="text-sm leading-none">{flag}</span>
-          {name}
-          <span className="text-[10px] font-normal opacity-60">
-            &nbsp;&bull; {currencyCode} &bull; {taxAuthority}
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-1.5">
+        <span className="flex min-w-0 items-center gap-1.5 text-xs font-semibold tracking-wide truncate">
+          <span className="text-sm leading-none shrink-0">{flag}</span>
+          <span className="truncate">{name}</span>
+          <span className="hidden sm:inline text-[11px] font-normal opacity-75 truncate">
+            &bull; {currencyCode} &bull; {taxAuthority}
+          </span>
+          <span className="sm:hidden text-[11px] font-normal opacity-75 shrink-0">
+            &bull; {currencyCode}
           </span>
         </span>
         <a
           href="/"
           onClick={() => trackCountrySwitch(slug, "global")}
-          className="text-[10px] font-medium opacity-60 hover:opacity-100 transition-opacity"
+          className="shrink-0 whitespace-nowrap text-[11px] font-medium opacity-80 hover:opacity-100 transition-opacity"
         >
           View Global
         </a>

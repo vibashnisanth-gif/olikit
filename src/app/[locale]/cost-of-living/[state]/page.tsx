@@ -78,7 +78,7 @@ export default async function CostOfLivingPage(props: {
       <div className="max-w-4xl mx-auto px-4 py-12 space-y-10">
         <section>
           <h1 className="text-4xl font-bold mb-4">{content.h1}</h1>
-          <p className="text-lg text-zinc-600 dark:text-zinc-400">{content.intro}</p>
+          <p className="text-lg text-zinc-600">{content.intro}</p>
         </section>
 
         <section className="rounded-xl border border-zinc-200 bg-white shadow-sm">
@@ -91,9 +91,9 @@ export default async function CostOfLivingPage(props: {
           </div>
         </section>
 
-        <section className="bg-zinc-50 dark:bg-zinc-800/50 rounded-lg p-6">
+        <section className="bg-zinc-50 rounded-lg p-6">
           <h2 className="text-xl font-semibold mb-3">Key Takeaways</h2>
-          <ul className="list-disc pl-6 space-y-2 text-zinc-700 dark:text-zinc-300">
+          <ul className="list-disc pl-6 space-y-2 text-zinc-700">
             {content.keyTakeaways.map((item, i) => (
               <li key={i}>{item}</li>
             ))}
@@ -106,8 +106,8 @@ export default async function CostOfLivingPage(props: {
             <table className="w-full border-collapse">
               <thead>
                 <tr className="border-b-2">
-                  <th className="text-left py-3 px-4 font-semibold text-zinc-700 dark:text-zinc-300">Category</th>
-                  <th className="text-right py-3 px-4 font-semibold text-zinc-700 dark:text-zinc-300">{subRegion.name} Index</th>
+                  <th className="text-left py-3 px-4 font-semibold text-zinc-700">Category</th>
+                  <th className="text-right py-3 px-4 font-semibold text-zinc-700">{subRegion.name} Index</th>
                   <th className="text-right py-3 px-4 font-semibold text-zinc-500">US Average</th>
                   <th className="text-right py-3 px-4 font-semibold text-zinc-500">Difference</th>
                 </tr>
@@ -122,7 +122,7 @@ export default async function CostOfLivingPage(props: {
                   { label: "Healthcare", value: col.healthcare },
                 ].map((row, i) => (
                   <tr key={i} className="border-b">
-                    <td className="py-3 px-4 font-medium text-zinc-700 dark:text-zinc-300">{row.label}</td>
+                    <td className="py-3 px-4 font-medium text-zinc-700">{row.label}</td>
                     <td className="py-3 px-4 text-right">{row.value}</td>
                     <td className="py-3 px-4 text-right text-zinc-500">100</td>
                     <td className={`py-3 px-4 text-right ${row.value > 100 ? "text-red-600" : "text-green-600"}`}>
@@ -136,9 +136,9 @@ export default async function CostOfLivingPage(props: {
           <p className="text-xs text-zinc-500 mt-2">Base: US average = 100. Values above 100 indicate above-average costs.</p>
         </section>
 
-        <section className="border rounded-lg p-6 bg-white dark:bg-zinc-800/50">
+        <section className="border rounded-lg p-6 bg-white">
           <h2 className="text-2xl font-semibold mb-4">Calculate Your Budget in {subRegion.name}</h2>
-          <p className="text-zinc-700 dark:text-zinc-300 mb-4">
+          <p className="text-zinc-700 mb-4">
             Use our free calculators to estimate your salary, mortgage, and taxes in {subRegion.name}.
           </p>
           <div className="flex flex-wrap gap-3">
@@ -150,13 +150,13 @@ export default async function CostOfLivingPage(props: {
             </Link>
             <Link
               href={`/${locale.slug}/tools/mortgage-calculator`}
-              className="inline-block bg-zinc-800 text-white px-5 py-2.5 rounded-lg hover:bg-zinc-700 transition text-sm dark:bg-zinc-200 dark:text-zinc-900"
+              className="inline-block bg-zinc-800 text-white px-5 py-2.5 rounded-lg hover:bg-zinc-700 transition text-sm"
             >
               Mortgage Calculator
             </Link>
             <Link
               href={`/${locale.slug}/average-salary/${stateSlug}`}
-              className="inline-block border border-zinc-300 px-5 py-2.5 rounded-lg hover:border-blue-400 transition text-sm text-zinc-700 dark:text-zinc-300"
+              className="inline-block border border-zinc-300 px-5 py-2.5 rounded-lg hover:border-blue-400 transition text-sm text-zinc-700"
             >
               Average Salary in {subRegion.name}
             </Link>
@@ -166,7 +166,7 @@ export default async function CostOfLivingPage(props: {
         {content.sections.map((section, i) => (
           <section key={i}>
             <h2 className="text-2xl font-semibold mb-3">{section.heading}</h2>
-            <div className="text-zinc-700 dark:text-zinc-300 leading-relaxed space-y-3">
+            <div className="text-zinc-700 leading-relaxed space-y-3">
               {section.body.split("\n\n").map((p, j) => (
                 <p key={j}>{p}</p>
               ))}
@@ -179,8 +179,8 @@ export default async function CostOfLivingPage(props: {
           <div className="space-y-4">
             {content.faqs.map((faq, i) => (
               <div key={i} className="border-b pb-4">
-                <h3 className="font-medium text-zinc-800 dark:text-zinc-200 mb-2">{faq.question}</h3>
-                <p className="text-zinc-600 dark:text-zinc-400">{faq.answer}</p>
+                <h3 className="font-medium text-zinc-800 mb-2">{faq.question}</h3>
+                <p className="text-zinc-600">{faq.answer}</p>
               </div>
             ))}
           </div>
@@ -200,8 +200,8 @@ export default async function CostOfLivingPage(props: {
           </Link>
         </section>
 
-        <section className="text-sm text-zinc-500 dark:text-zinc-500">
-          <h2 className="text-lg font-semibold text-zinc-700 dark:text-zinc-300 mb-2">Sources</h2>
+        <section className="text-sm text-zinc-500">
+          <h2 className="text-lg font-semibold text-zinc-700 mb-2">Sources</h2>
           <ul className="list-disc pl-6 space-y-1">
             {content.sources.map((src, i) => (
               <li key={i}>{src}</li>

@@ -4,6 +4,7 @@ import { getDateModified } from "@/lib/seo/freshness"
 import { locales, getLocale } from "@/lib/seo/locales"
 import { getProfession } from "@/lib/content/professions-data"
 import { getAllCountries, COUNTRY_FLAGS, toUSD } from "@/lib/content/country-registry"
+import { TaxCalculator } from "@/calculators/tax"
 import { Shell } from "@/components/shell"
 import { HeaderNew } from "@/components/homepage/header-new"
 import { FooterNew } from "@/components/homepage/footer-new"
@@ -136,11 +137,18 @@ const rankings = countries
   .slice(0, 7)
 const rankMax = Math.max(...rankings.map((r) => r.avg), 1)
 
-// Financial panel: US software engineer data
+// Financial panel: US software engineer data (computed via shared TaxCalculator to match /compare)
 const usSE = seProf.salaries.us
 const grossSalary = usSE?.average || 120000
-const takeHome = Math.round(grossSalary * 0.737)
-const savings = grossSalary - takeHome - Math.round(grossSalary * 0.1)
+const usTaxResult = new TaxCalculator().calculate({
+  annualIncome: grossSalary,
+  filingStatus: "single",
+  deductions: 0,
+  taxYear: 2026,
+  locale: "us",
+} as never)
+const takeHome = Math.round(grossSalary - usTaxResult.totalTax)
+const savings = Math.max(0, takeHome - Math.round(grossSalary * 0.45))
 
 // --- Sections ---
 
@@ -157,7 +165,7 @@ function Section({ children, className = "", style = {} }: { children: React.Rea
 export default function GlobalHomePage() {
   return (
     <Shell bare customHeader={<HeaderNew />} customFooter={<FooterNew />}>
-      <div style={{ background: "var(--paper)", color: "var(--ink)" }}>
+      <main style={{ background: "var(--paper)", color: "var(--ink)" }}>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteJsonLd) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }} />
@@ -165,7 +173,7 @@ export default function GlobalHomePage() {
 
         {/* 01 · HERO */}
         <Section className="pt-22 pb-18 sm:pt-[88px] sm:pb-[74px]" style={{ borderBottomColor: "var(--line)" }}>
-          <div className="mb-1 text-[10px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>
+          <div className="mb-1 text-[11px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>
             Global career intelligence
           </div>
           <h1
@@ -221,7 +229,7 @@ export default function GlobalHomePage() {
         <Section className="py-[72px]">
           <div className="mb-7 flex items-end justify-between gap-8">
             <div>
-              <div className="mb-2 text-[10px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>01 · Career discovery</div>
+              <div className="mb-2 text-[11px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>01 · Career discovery</div>
               <h2 className="text-[clamp(31px,4vw,46px)] font-bold leading-[1.05]" style={{ fontFamily: "Georgia, serif", letterSpacing: "-.04em" }}>Start with the work.</h2>
               <p className="mt-2 max-w-[650px] text-[14px]" style={{ color: "var(--muted)" }}>Choose a profession and then see how its economics change from one market to another.</p>
             </div>
@@ -248,7 +256,7 @@ export default function GlobalHomePage() {
         <Section className="py-[72px]">
           <div className="mb-7 flex items-end justify-between gap-8">
             <div>
-              <div className="mb-2 text-[10px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>02 · Country intelligence</div>
+              <div className="mb-2 text-[11px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>02 · Country intelligence</div>
               <h2 className="text-[clamp(31px,4vw,46px)] font-bold leading-[1.05]" style={{ fontFamily: "Georgia, serif", letterSpacing: "-.04em" }}>The same career can produce a different outcome.</h2>
               <p className="mt-2 max-w-[650px] text-[14px]" style={{ color: "var(--muted)" }}>Gross salary is only the starting point. Country context changes what an income actually means.</p>
             </div>
@@ -273,7 +281,7 @@ export default function GlobalHomePage() {
           <div className="grid gap-[18px] md:grid-cols-2">
             {/* Panel: The money question */}
             <div className="rounded-[18px] border p-7" style={{ background: "var(--blue-soft)", borderColor: "#D7E0FF" }}>
-              <div className="mb-2 text-[10px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>03 · The money question</div>
+              <div className="mb-2 text-[11px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>03 · The money question</div>
               <h3 className="mb-2.5 text-[27px] leading-[1.1]" style={{ fontFamily: "Georgia, serif", letterSpacing: "-.035em" }}>What remains after the headline salary?</h3>
               <p className="mb-5.5 text-[13px]" style={{ color: "var(--muted)" }}>Move from gross compensation to the numbers that matter for a real financial decision.</p>
               <div className="grid gap-2.5">
@@ -293,7 +301,7 @@ export default function GlobalHomePage() {
             {/* Panel: Outcome */}
             <div className="flex flex-col justify-between rounded-[18px] border p-7" style={{ background: "var(--green-soft)", borderColor: "#D5EBDD" }}>
               <div>
-                <div className="mb-2 text-[10px] font-extrabold uppercase" style={{ color: "var(--green)", letterSpacing: ".15em" }}>04 · Outcome</div>
+                <div className="mb-2 text-[11px] font-extrabold uppercase" style={{ color: "var(--green)", letterSpacing: ".15em" }}>04 · Outcome</div>
                 <h3 className="mb-2.5 text-[27px] leading-[1.1]" style={{ fontFamily: "Georgia, serif", letterSpacing: "-.035em" }}>Compare the outcome, not just the offer.</h3>
                 <p className="mb-5.5 text-[13px]" style={{ color: "var(--muted)" }}>Olikit is designed to put compensation, tax and living costs into the same decision frame.</p>
               </div>
@@ -312,7 +320,7 @@ export default function GlobalHomePage() {
         <Section className="py-[72px]">
           <div className="mb-7 flex items-end justify-between gap-8">
             <div>
-              <div className="mb-2 text-[10px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>05 · Explore</div>
+              <div className="mb-2 text-[11px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>05 · Explore</div>
               <h2 className="text-[clamp(31px,4vw,46px)] font-bold leading-[1.05]" style={{ fontFamily: "Georgia, serif", letterSpacing: "-.04em" }}>Follow the question that matters.</h2>
               <p className="mt-2 max-w-[650px] text-[14px]" style={{ color: "var(--muted)" }}>A small set of useful entry points, each connected to a real Olikit destination.</p>
             </div>
@@ -348,7 +356,7 @@ export default function GlobalHomePage() {
           <div className="mx-auto px-6" style={{ maxWidth: "var(--max)" }}>
             <div className="mb-7 flex items-end justify-between gap-8">
               <div>
-                <div className="mb-2 text-[10px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>06 · Olikit indexes</div>
+                <div className="mb-2 text-[11px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>06 · Olikit indexes</div>
                 <h2 className="text-[clamp(31px,4vw,46px)] font-bold leading-[1.05]" style={{ fontFamily: "Georgia, serif", letterSpacing: "-.04em" }}>See the bigger picture.</h2>
                 <p className="mt-2 max-w-[650px] text-[14px]" style={{ color: "#aaa" }}>A compact view of how markets compare across compensation, tax and financial outcomes.</p>
               </div>
@@ -378,7 +386,7 @@ export default function GlobalHomePage() {
         <Section className="py-[72px]">
           <div className="mb-7 flex items-end justify-between gap-8">
             <div>
-              <div className="mb-2 text-[10px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>07 · Research</div>
+              <div className="mb-2 text-[11px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>07 · Research</div>
               <h2 className="text-[clamp(31px,4vw,46px)] font-bold leading-[1.05]" style={{ fontFamily: "Georgia, serif", letterSpacing: "-.04em" }}>Useful answers, not content for content&apos;s sake.</h2>
               <p className="mt-2 max-w-[650px] text-[14px]" style={{ color: "var(--muted)" }}>Research should explain the numbers and help users make better comparisons.</p>
             </div>
@@ -386,13 +394,13 @@ export default function GlobalHomePage() {
           </div>
           <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { tag: "Global salary", title: "How compensation differs across major markets", desc: "Explore the patterns behind headline salary figures." },
-              { tag: "Career economics", title: "What changes the value of an offer?", desc: "Put salary, tax and country context into one frame." },
-              { tag: "Country intelligence", title: "Where does income go further?", desc: "Understand why the same income can produce different outcomes." },
+              { href: "/research/global-salary-index-2026", tag: "Global salary", title: "How compensation differs across major markets", desc: "Explore the patterns behind headline salary figures." },
+              { href: "/research/software-engineer-salary-index-2026", tag: "Career economics", title: "What changes the value of an offer?", desc: "Put salary, tax and country context into one frame." },
+              { href: "/research/data-scientist-salary-index-2026", tag: "Country intelligence", title: "Where does income go further?", desc: "Understand why the same income can produce different outcomes." },
             ].map((card) => (
               <a
                 key={card.title}
-                href="/research"
+                href={card.href}
                 className="flex min-h-[205px] flex-col rounded-[16px] border p-[23px] transition-all hover:-translate-y-[3px] hover:shadow-lg"
                 style={{ background: "var(--white)", borderColor: "var(--line)" }}
               >
@@ -409,7 +417,7 @@ export default function GlobalHomePage() {
         <Section className="py-[72px]">
           <div className="grid items-start gap-10 md:grid-cols-2">
             <div>
-              <div className="mb-2 text-[10px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>08 · Trust</div>
+              <div className="mb-2 text-[11px] font-extrabold uppercase" style={{ color: "var(--blue)", letterSpacing: ".15em" }}>08 · Trust</div>
               <h2 className="text-[clamp(32px,4vw,48px)] font-bold leading-[1.05]" style={{ fontFamily: "Georgia, serif", letterSpacing: "-.04em" }}>Know what the number means.</h2>
               <p className="mt-3.5 max-w-[590px] text-[14px]" style={{ color: "var(--muted)" }}>Important figures should be understandable: what they represent, where they came from, when they were updated and what their limitations are.</p>
             </div>
@@ -436,7 +444,7 @@ export default function GlobalHomePage() {
 
         {/* Spacer before footer */}
         <div style={{ height: 1 }} />
-      </div>
+      </main>
     </Shell>
   )
 }

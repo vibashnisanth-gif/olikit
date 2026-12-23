@@ -36,6 +36,8 @@ export default function ComparePage() {
         </p>
       </section>
 
+      <SalaryComparisonCalculator />
+
       <section className="rounded-xl border border-amber-200 bg-amber-50 px-6 py-4 sm:px-8">
         <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5">
           <span className="shrink-0 inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-800">
@@ -84,12 +86,12 @@ export default function ComparePage() {
         </p>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {[
-            { from: "us", to: "uk" },
-            { from: "us", to: "au" },
-            { from: "us", to: "ca" },
-            { from: "uk", to: "au" },
-            { from: "ca", to: "au" },
-            { from: "sg", to: "au" },
+            { from: "us", to: "uk", href: "/software-engineer-us-vs-uk" },
+            { from: "us", to: "au", href: "/software-engineer-us-vs-australia" },
+            { from: "us", to: "ca", href: "/software-engineer-us-vs-canada" },
+            { from: "uk", to: "au", href: "/software-engineer-uk-vs-australia" },
+            { from: "ca", to: "au", href: "/ca/comparisons/salary/ca-vs-au" },
+            { from: "in", to: "sg", href: "/software-engineer-india-vs-singapore" },
           ].map((pair) => {
             const fromSlug = pair.from
             const toSlug = pair.to
@@ -131,8 +133,8 @@ export default function ComparePage() {
                   </div>
                 </div>
                 <a
-                  href={`/${fromSlug}/comparisons`}
-                  className="mt-3 inline-flex items-center gap-1 text-xs font-medium text-emerald-600 hover:text-emerald-700 transition-colors"
+                  href={pair.href}
+                  className="mt-3 inline-flex items-center gap-1 text-xs font-medium text-emerald-700 hover:text-emerald-800 transition-colors"
                 >
                   Full comparison →
                 </a>
@@ -141,8 +143,6 @@ export default function ComparePage() {
           })}
         </div>
       </section>
-
-      <SalaryComparisonCalculator />
 
       <section className="min-w-0 overflow-hidden rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-6 sm:px-10 sm:py-8">
         <h2 className="mb-6 text-lg font-semibold text-zinc-950 sm:text-xl">Salary Comparison by Profession</h2>

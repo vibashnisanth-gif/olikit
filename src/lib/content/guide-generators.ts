@@ -313,7 +313,7 @@ export function generateGuideContent(
           },
           {
             heading: `Top Money Transfer Services Available in ${locale.name}`,
-            body: `${moneyTransferProducts.map((p, i) => `${i + 1}. **${p.name}** — ${p.desc}`).join(". ")}. Each service has strengths depending on your transfer amount, destination currency, and speed requirements. Wise is best for small to medium transfers with transparent pricing. Revolut is ideal for frequent travelers and multi-currency account holders. Remitly works well for recurring transfers to specific countries. OFX offers competitive rates for large transfers.`,
+            body: `${moneyTransferProducts.map((p, i) => `${i + 1}. ${p.name} — ${p.desc.replace(/\.$/, "")}`).join(". ")}. Each service has strengths depending on your transfer amount, destination currency, and speed requirements. Wise is best for small to medium transfers with transparent pricing. Revolut is ideal for frequent travelers and multi-currency account holders. Remitly works well for recurring transfers to specific countries. OFX offers competitive rates for large transfers.`,
           },
           {
             heading: `How to Choose the Right Money Transfer Service in ${locale.name}`,
@@ -334,7 +334,7 @@ export function generateGuideContent(
         toolLinks,
         steps: [
           { name: "Compare providers", text: `Compare at least three money transfer services to find the best rate for your specific transfer amount and destination.`, url: toolPath },
-          { name: "Create an account", text: "Sign up with your chosen provider. Most services in ${locale.name} offer free account setup with online verification." },
+          { name: "Create an account", text: `Sign up with your chosen provider. Most services in ${locale.name} offer free account setup with online verification.` },
           { name: "Check the exchange rate", text: "Lock in a rate if it is favorable. Some providers allow you to set target rates and execute automatically." },
           { name: "Send your transfer", text: "Enter recipient details and fund your transfer via bank transfer, debit card, or credit card depending on the provider." },
           { name: "Track your transfer", text: "Monitor the transfer status online or via the provider app. Most services provide real-time tracking. Confirm receipt with your recipient." },

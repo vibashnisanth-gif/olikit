@@ -97,8 +97,8 @@ export default function ProfessionsPage() {
 
   return (
     <Shell bare customHeader={<HeaderNew />} customFooter={<FooterNew />}>
-      <div style={{ background: "var(--paper)", color: "var(--ink)" }}>
-        {/* 01 \u00b7 HERO */}
+      <main style={{ background: "var(--paper)", color: "var(--ink)" }}>
+        {/* 01 · HERO */}
         <Section className="pt-22 pb-18 sm:pt-[88px] sm:pb-[74px]">
           <div
             className="mb-1 text-[10px] font-extrabold uppercase"
@@ -125,7 +125,7 @@ export default function ProfessionsPage() {
               className="inline-flex min-h-[47px] items-center justify-center rounded-[10px] border px-[17px] text-[13px] font-extrabold"
               style={{ borderColor: "var(--ink)", background: "var(--ink)", color: "#fff" }}
             >
-              Explore professions&nbsp;\u2192
+              Explore professions&nbsp;→
             </a>
             <a
               href="/compare"
@@ -174,7 +174,7 @@ export default function ProfessionsPage() {
           </div>
         </Section>
 
-        {/* 02 \u00b7 FEATURED PROFESSION HUBS */}
+        {/* 02 · FEATURED PROFESSION HUBS */}
         <Section className="py-[66px]">
           <div className="mb-7 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between sm:gap-8">
             <div>
@@ -182,7 +182,7 @@ export default function ProfessionsPage() {
                 className="mb-2 text-[10px] font-extrabold uppercase"
                 style={{ color: "var(--blue)", letterSpacing: ".15em" }}
               >
-                01 \u00b7 Career intelligence hubs
+                01 · Career intelligence hubs
               </div>
               <h2
                 className="text-[clamp(31px,4vw,46px)] font-bold leading-[1.05]"
@@ -203,7 +203,7 @@ export default function ProfessionsPage() {
               style={{ color: "var(--blue)" }}
               href="#professions"
             >
-              Browse all professions&nbsp;\u2192
+              Browse all professions&nbsp;→
             </a>
           </div>
           <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-3">
@@ -245,7 +245,7 @@ export default function ProfessionsPage() {
                     {["Salary by country", "Rankings", "Comparisons"].map((tag) => (
                       <span
                         key={tag}
-                        className="rounded-[6px] border px-[7px] py-[5px] text-[9px] font-bold"
+                        className="rounded-[6px] border px-[7px] py-[5px] text-[11px] font-bold"
                         style={{
                           background: "var(--paper-2)",
                           borderColor: "var(--line)",
@@ -260,7 +260,7 @@ export default function ProfessionsPage() {
                     className="mt-auto pt-[18px] text-[12px] font-extrabold"
                     style={{ color: "var(--blue)" }}
                   >
-                    Explore hub&nbsp;\u2192
+                    Explore hub&nbsp;→
                   </span>
                 </a>
               )
@@ -268,14 +268,14 @@ export default function ProfessionsPage() {
           </div>
         </Section>
 
-        {/* 03 \u00b7 PROFESSION DIRECTORY */}
+        {/* 03 · PROFESSION DIRECTORY */}
         <Section className="py-[66px]" id="professions">
           <div className="mb-7">
             <div
               className="mb-2 text-[10px] font-extrabold uppercase"
               style={{ color: "var(--blue)", letterSpacing: ".15em" }}
             >
-              02 \u00b7 Profession directory
+              02 · Profession directory
             </div>
             <h2
               className="text-[clamp(31px,4vw,46px)] font-bold leading-[1.05]"
@@ -301,24 +301,24 @@ export default function ProfessionsPage() {
               >
                 <strong className="text-[14px]">{prof.name}</strong>
                 <p className="mt-[5px] mb-[11px] text-[11px]" style={{ color: "var(--muted)" }}>
-                  {prof.description.split(" ").slice(0, 4).join(" ")}
+                  {prof.description}
                 </p>
                 <span className="text-[11px] font-extrabold" style={{ color: "var(--blue)" }}>
-                  View salary data&nbsp;\u2192
+                  View salary data&nbsp;→
                 </span>
               </a>
             ))}
           </div>
         </Section>
 
-        {/* 04 \u00b7 SALARY SNAPSHOT */}
+        {/* 04 · SALARY SNAPSHOT */}
         <Section className="py-[66px]">
           <div className="mb-7">
             <div
               className="mb-2 text-[10px] font-extrabold uppercase"
               style={{ color: "var(--blue)", letterSpacing: ".15em" }}
             >
-              03 \u00b7 US salary snapshot
+              03 · US salary snapshot
             </div>
             <h2
               className="text-[clamp(31px,4vw,46px)] font-bold leading-[1.05]"
@@ -382,7 +382,7 @@ export default function ProfessionsPage() {
                         style={{ color: "var(--blue)" }}
                         href={`/us/salary/${prof.slug}`}
                       >
-                        \u2192
+                        →
                       </a>
                     </div>
                   </div>
@@ -392,7 +392,7 @@ export default function ProfessionsPage() {
           </div>
         </Section>
 
-        {/* 05 \u00b7 COUNTRY CONTEXT */}
+        {/* 05 · COUNTRY CONTEXT */}
         <Section className="py-[66px]">
           <div className="mb-7 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between sm:gap-8">
             <div>
@@ -400,7 +400,7 @@ export default function ProfessionsPage() {
                 className="mb-2 text-[10px] font-extrabold uppercase"
                 style={{ color: "var(--blue)", letterSpacing: ".15em" }}
               >
-                04 \u00b7 Country context
+                04 · Country context
               </div>
               <h2
                 className="text-[clamp(31px,4vw,46px)] font-bold leading-[1.05]"
@@ -421,7 +421,7 @@ export default function ProfessionsPage() {
               style={{ color: "var(--blue)" }}
               href="/compare"
             >
-              Compare countries&nbsp;\u2192
+              Compare countries&nbsp;→
             </a>
           </div>
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -448,7 +448,7 @@ export default function ProfessionsPage() {
                     className="text-[11px] font-extrabold"
                     style={{ color: "var(--blue)" }}
                   >
-                    Explore&nbsp;\u2192
+                    Explore&nbsp;→
                   </a>
                 </div>
                 <div className="grid grid-cols-3 gap-[7px]">
@@ -485,7 +485,7 @@ export default function ProfessionsPage() {
           </div>
         </Section>
 
-        {/* 06 \u00b7 METHODOLOGY / TRUST */}
+        {/* 06 · METHODOLOGY / TRUST */}
         <section
           className="border-b py-[66px]"
           style={{ background: "var(--ink)", color: "#fff", borderBottomColor: "#30302d" }}
@@ -496,7 +496,7 @@ export default function ProfessionsPage() {
                 className="mb-2 text-[10px] font-extrabold uppercase"
                 style={{ color: "var(--blue)", letterSpacing: ".15em" }}
               >
-                05 \u00b7 Methodology
+                05 · Methodology
               </div>
               <h2
                 className="text-[clamp(31px,4vw,46px)] font-bold leading-[1.05]"
@@ -547,17 +547,17 @@ export default function ProfessionsPage() {
                     style={{ color: "#B9C8FF" }}
                   >
                     {card.title === "Data sources"
-                      ? "Inspect sources \u2192"
+                      ? "Inspect sources →"
                       : card.title === "Methodology"
-                        ? "Read methodology \u2192"
-                        : "Read policy \u2192"}
+                        ? "Read methodology →"
+                        : "Read policy →"}
                   </a>
                 </div>
               ))}
             </div>
           </div>
         </section>
-      </div>
+      </main>
     </Shell>
   )
 }

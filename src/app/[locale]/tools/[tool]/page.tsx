@@ -61,17 +61,6 @@ export default async function ToolPage({ params }: Props) {
         }}
       />
 
-      <nav className="text-sm text-zinc-500 mb-6">
-        {breadcrumbs.map((crumb, i) => (
-          <span key={crumb.href}>
-            {i > 0 && <span className="mx-2">/</span>}
-            <a href={crumb.href} className="hover:text-zinc-800">
-              {crumb.label}
-            </a>
-          </span>
-        ))}
-      </nav>
-
       <div className="rounded-lg border border-zinc-200 bg-white px-5 py-7 shadow-sm sm:px-8">
         <p className="mb-3 text-sm font-semibold uppercase text-emerald-700">
           {locale.name} calculator
@@ -80,6 +69,10 @@ export default async function ToolPage({ params }: Props) {
           {content.h1}
         </h1>
         <p className="mt-4 max-w-3xl text-lg leading-8 text-zinc-600">{content.intro}</p>
+      </div>
+
+      <div>
+        <CalculatorInteractive toolSlug={tool.slug} localeSlug={locale.slug} />
       </div>
 
       {content.directAnswer && (
@@ -107,10 +100,6 @@ export default async function ToolPage({ params }: Props) {
           </div>
         </div>
       )}
-
-      <div>
-        <CalculatorInteractive toolSlug={tool.slug} localeSlug={locale.slug} />
-      </div>
 
       <div className="flex flex-wrap gap-3 rounded-lg border border-zinc-200 bg-white p-4 shadow-sm">
         <span className="mr-1 self-center text-sm font-semibold text-zinc-600">Also explore:</span>
@@ -217,7 +206,7 @@ export default async function ToolPage({ params }: Props) {
                     href={`/${locale.slug}/guides/${g.slug}`}
                     className="block rounded-md px-2 py-1.5 text-sm text-zinc-700 hover:bg-zinc-100 hover:text-zinc-950"
                   >
-                    {g.name}
+                    {g.name.replaceAll("{country}", locale.name)}
                   </a>
                 ))}
             </div>

@@ -1,7 +1,7 @@
 import type { AffiliateProduct, SponsoredSlot } from "./types"
 
 export const affiliatesEnabled = true
-export const sponsoredEnabled = true
+export const sponsoredEnabled = false
 
 export const affiliateProducts: AffiliateProduct[] = [
   // --- INVESTMENT (all countries) ---

@@ -162,7 +162,7 @@ export default function GlobalSalaryIndexPage() {
       {
         id: "se-rankings",
         title: "Software Engineer Salary Rankings by Country",
-        subtitle: "Ranked by nominal average base salary with OGSS country context",
+        subtitle: "Ranked by composite Olikit Global Salary Score (OGSS)",
         headers: ["Rank", "Country", "Avg Salary", "OGSS Score", "Tax Efficiency", "PPP Multiplier"],
         rows: [
           { rank: 1, country: "United States", flag: "\u{1F1FA}\u{1F1F8}", ogssScore: 89.4, nominalSalary: "$120,000", pppMultiplier: "1.0x", taxEfficiency: "Moderate (15\u201325%)" },
@@ -181,7 +181,7 @@ export default function GlobalSalaryIndexPage() {
       {
         id: "ds-rankings",
         title: "Data Scientist Salary Rankings by Country",
-        subtitle: "Ranked by nominal average base salary with OGSS country context",
+        subtitle: "Ranked by composite Olikit Global Salary Score (OGSS)",
         headers: ["Rank", "Country", "Avg Salary", "OGSS Score", "Tax Efficiency", "PPP Multiplier"],
         rows: [
           { rank: 1, country: "United States", flag: "\u{1F1FA}\u{1F1F8}", ogssScore: 89.4, nominalSalary: "$125,000", pppMultiplier: "1.0x", taxEfficiency: "Moderate (15\u201325%)" },
@@ -200,7 +200,7 @@ export default function GlobalSalaryIndexPage() {
       {
         id: "pm-rankings",
         title: "Product Manager Salary Rankings by Country",
-        subtitle: "Ranked by nominal average base salary with OGSS country context",
+        subtitle: "Ranked by composite Olikit Global Salary Score (OGSS)",
         headers: ["Rank", "Country", "Avg Salary", "OGSS Score", "Tax Efficiency", "PPP Multiplier"],
         rows: [
           { rank: 1, country: "Australia", flag: "\u{1F1E6}\u{1F1FA}", ogssScore: 69.9, nominalSalary: "A$120,000", pppMultiplier: "0.95x", taxEfficiency: "Moderate (25\u201330%)" },

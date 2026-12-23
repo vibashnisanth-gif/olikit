@@ -50,37 +50,37 @@ export default function AboutPage() {
       <div className="max-w-3xl mx-auto px-4 py-12 space-y-10">
         <section>
           <h1 className="text-4xl font-bold mb-4">About Olikit</h1>
-          <p className="text-lg text-zinc-600 dark:text-zinc-400">
+          <p className="text-lg text-zinc-600">
             Free, accurate financial calculators designed for every country we serve. Olikit helps you understand your salary, taxes, mortgage, investments, and retirement across major economies.
           </p>
         </section>
 
         <section>
           <h2 className="text-2xl font-semibold mb-3">What Is Olikit?</h2>
-          <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          <p className="text-zinc-700 leading-relaxed">
             Olikit is a free online financial tools platform that provides salary calculators, tax calculators, mortgage calculators, investment calculators, retirement planners, business loan calculators, and profit margin calculators. Every tool is fully localized for the United States, United Kingdom, Australia, Canada, India, New Zealand, and Singapore. We also provide state-level calculators for regions with sub-national tax systems.
           </p>
-          <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed mt-3">
+          <p className="text-zinc-700 leading-relaxed mt-3">
             Our mission is to make financial planning accessible to everyone, regardless of where they live. We do not sell user data, require accounts, or charge for any calculator. Every tool is free to use, ad-supported, and updated annually to reflect the latest tax laws and financial regulations.
           </p>
         </section>
 
         <section>
           <h2 className="text-2xl font-semibold mb-3">Our Methodology</h2>
-          <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          <p className="text-zinc-700 leading-relaxed">
             Every calculator on Olikit applies country-specific rules sourced from official government publications. Salary calculators use the correct progressive tax brackets, social contribution rates, and deduction rules for each jurisdiction. Mortgage calculators factor in local stamp duty, transfer taxes, and loan-to-value limits. Retirement calculators model each country&apos;s state pension system and tax-advantaged retirement accounts.
           </p>
-          <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed mt-3">
+          <p className="text-zinc-700 leading-relaxed mt-3">
             State-level calculators for the US, Australia, Canada, and India incorporate regional income tax rates, minimum wage laws, and property tax rules. When tax years change, all affected rates, thresholds, and limits are updated in a coordinated release to prevent mixed-year calculations.
           </p>
         </section>
 
         <section>
           <h2 className="text-2xl font-semibold mb-3">Data Sources</h2>
-          <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed mb-4">
+          <p className="text-zinc-700 leading-relaxed mb-4">
             Tax brackets, contribution rates, and financial thresholds are sourced from official government publications for each country. Every calculator uses the most recent published data from the relevant national authority:
           </p>
-          <ul className="list-disc pl-6 space-y-1 text-sm text-zinc-600 dark:text-zinc-400">
+          <ul className="list-disc pl-6 space-y-1 text-sm text-zinc-600">
             <li>United States — <a href="https://www.irs.gov" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">IRS Publication 15</a>, state revenue departments, <a href="https://www.bls.gov/oes/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Bureau of Labor Statistics</a>, Social Security Administration</li>
             <li>United Kingdom — <a href="https://www.gov.uk/income-tax-rates" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">HMRC rates and allowances</a>, <a href="https://www.ons.gov.uk/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Office for National Statistics</a></li>
             <li>Australia — <a href="https://www.ato.gov.au/tax-rates-and-codes/tax-rates" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Australian Taxation Office</a>, Super Guarantee legislation, <a href="https://www.abs.gov.au/statistics/labour/earnings-and-work-hours" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Australian Bureau of Statistics</a></li>
@@ -99,10 +99,10 @@ export default function AboutPage() {
 
         <section>
           <h2 className="text-2xl font-semibold mb-3">Review and Update Process</h2>
-          <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          <p className="text-zinc-700 leading-relaxed">
             All financial data goes through a structured process before publication:
           </p>
-          <ol className="list-decimal pl-6 space-y-2 mt-3 text-zinc-700 dark:text-zinc-300">
+          <ol className="list-decimal pl-6 space-y-2 mt-3 text-zinc-700">
             <li><strong>Source Verification</strong> — Every tax rate, threshold, and contribution limit is traced to its official government publication (IRS revenue procedure, HMRC legislation, ATO ruling, etc.).</li>
             <li><strong>Cross-Reference</strong> — Rates are cross-referenced against at least two independent sources where available, including official government calculators and verified third-party references.</li>
             <li><strong>Calculation Testing</strong> — Each calculator is tested against known scenarios using published government examples or verified third-party calculations to confirm accuracy.</li>
@@ -114,34 +114,34 @@ export default function AboutPage() {
 
         <section>
           <h2 className="text-2xl font-semibold mb-3">Update Frequency</h2>
-          <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          <p className="text-zinc-700 leading-relaxed">
             Financial data is reviewed and updated at least annually following each country&apos;s budget cycle. Emergency updates are published within 48 hours of any unannounced rate changes. Each page displays the tax year it references, so you always know which rates are being applied.
           </p>
-          <p className="text-sm text-zinc-500 dark:text-zinc-500 mt-2">
+          <p className="text-sm text-zinc-500 mt-2">
             Last updated: {lastUpdated} — Data reflects current tax years.
           </p>
         </section>
 
         <section>
           <h2 className="text-2xl font-semibold mb-3">Editorial Independence</h2>
-          <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          <p className="text-zinc-700 leading-relaxed">
             Olikit operates independently. Our financial data, calculators, rankings, and recommendations are created using transparent, objective criteria and are not influenced by advertisers, affiliates, or any third party. We may earn revenue through advertising and affiliate links, but these partnerships never affect the accuracy, objectivity, or integrity of our content. Affiliate relationships are clearly disclosed on relevant pages.
           </p>
         </section>
 
         <section>
           <h2 className="text-2xl font-semibold mb-3">Why Trust Olikit?</h2>
-          <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          <p className="text-zinc-700 leading-relaxed">
             Olikit is designed for accuracy and transparency. Every calculation is based on official government data, not estimates. Our calculators are tested against published examples from tax authorities. When rates change, we update them promptly and flag which tax year each calculator references. We do not fabricate data or use unofficial sources.
           </p>
-          <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed mt-3">
+          <p className="text-zinc-700 leading-relaxed mt-3">
             Olikit is ad-supported, which means all calculators remain free to use. We do not require accounts, email sign-ups, or personal information to use any tool. Our privacy policy outlines exactly what data we collect and how it is used.
           </p>
         </section>
 
         <section>
           <h2 className="text-2xl font-semibold mb-3">What We Offer</h2>
-          <ul className="list-disc pl-6 space-y-2 text-zinc-700 dark:text-zinc-300">
+          <ul className="list-disc pl-6 space-y-2 text-zinc-700">
             <li><strong>Salary Calculators</strong> — Take-home pay after income tax, social contributions, and deductions in each country. State-level calculators for the US, Australia, Canada, and India.</li>
             <li><strong>Tax Calculators</strong> — Estimate your income tax liability with progressive brackets, credits, and offsets.</li>
             <li><strong>Mortgage Calculators</strong> — Monthly payments, affordability, stamp duty, and amortization schedules.</li>
@@ -155,7 +155,7 @@ export default function AboutPage() {
 
         <section className="border-t pt-8">
           <h2 className="text-2xl font-semibold mb-3">Start Calculating</h2>
-          <p className="text-zinc-700 dark:text-zinc-300">
+          <p className="text-zinc-700">
             Browse our calculators by country:{" "}
             <Link href="/us" className="text-blue-600 hover:underline">United States</Link>,{" "}
             <Link href="/uk" className="text-blue-600 hover:underline">United Kingdom</Link>,{" "}

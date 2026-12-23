@@ -60,7 +60,7 @@ export default async function SalaryHubPage(props: { params: Promise<{ locale: s
       "@type": "ItemList",
       itemListElement: [
         ...(salaryTool ? [{ "@type": "WebApplication", name: salaryTool.name, url: `${SITE_URL}/${locale.slug}/tools/salary-calculator` }] : []),
-        ...(salaryGuide ? [{ "@type": "Article", name: salaryGuide.name, url: `${SITE_URL}/${locale.slug}/guides/salary-after-tax-by-country` }] : []),
+        ...(salaryGuide ? [{ "@type": "Article", name: salaryGuide.name.replaceAll("{country}", locale.name), url: `${SITE_URL}/${locale.slug}/guides/salary-after-tax-by-country` }] : []),
       ],
     },
   }
@@ -71,12 +71,12 @@ export default async function SalaryHubPage(props: { params: Promise<{ locale: s
       <div className="max-w-4xl mx-auto px-4 py-12 space-y-10">
         <section>
           <h1 className="text-4xl font-bold mb-4">{content.h1}</h1>
-          <p className="text-lg text-zinc-600 dark:text-zinc-400">{content.intro}</p>
+          <p className="text-lg text-zinc-600">{content.intro}</p>
         </section>
 
-        <section className="bg-blue-50 dark:bg-blue-900/30 rounded-lg p-6 space-y-3 border border-blue-100 dark:border-blue-800/30">
-          <h2 className="text-xl font-semibold text-zinc-900 dark:text-zinc-100">Key Takeaways</h2>
-          <ul className="list-disc pl-6 space-y-2 text-zinc-800 dark:text-zinc-200">
+        <section className="bg-blue-50 rounded-lg p-6 space-y-3 border border-blue-100">
+          <h2 className="text-xl font-semibold text-zinc-900">Key Takeaways</h2>
+          <ul className="list-disc pl-6 space-y-2 text-zinc-800">
             {content.keyTakeaways.map((item, i) => (
               <li key={i}>{item}</li>
             ))}
@@ -85,7 +85,7 @@ export default async function SalaryHubPage(props: { params: Promise<{ locale: s
 
         <section>
           <h2 className="text-2xl font-semibold mb-4">Quick Answer</h2>
-          <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          <p className="text-zinc-700 leading-relaxed">
             Use our free salary calculator to estimate your take-home pay after federal and state taxes, Social Security, and Medicare. Explore average salary data by state, compare cost of living across regions, and read our expert guides on salary negotiation and tax planning.
           </p>
         </section>
@@ -95,7 +95,7 @@ export default async function SalaryHubPage(props: { params: Promise<{ locale: s
         {content.sections.map((section, i) => (
           <section key={i}>
             <h2 className="text-2xl font-semibold mb-3">{section.heading}</h2>
-            <div className="text-zinc-700 dark:text-zinc-300 leading-relaxed space-y-3">
+            <div className="text-zinc-700 leading-relaxed space-y-3">
               {section.body.split("\n\n").map((p, j) => (
                 <p key={j}>{p}</p>
               ))}
@@ -104,9 +104,9 @@ export default async function SalaryHubPage(props: { params: Promise<{ locale: s
         ))}
 
         {salaryTool && (
-          <section className="border rounded-lg p-6 bg-white dark:bg-zinc-800/50">
+          <section className="border rounded-lg p-6 bg-white">
             <h2 className="text-2xl font-semibold mb-4">Salary Calculator</h2>
-            <p className="text-zinc-700 dark:text-zinc-300 mb-4">
+            <p className="text-zinc-700 mb-4">
               Calculate your take-home pay after taxes and deductions in {locale.name}.
             </p>
             <Link
@@ -119,14 +119,14 @@ export default async function SalaryHubPage(props: { params: Promise<{ locale: s
         )}
 
         {salaryGuide && (
-          <section className="border rounded-lg p-6 bg-white dark:bg-zinc-800/50">
+          <section className="border rounded-lg p-6 bg-white">
             <h2 className="text-2xl font-semibold mb-4">Salary Guide</h2>
-            <p className="text-zinc-700 dark:text-zinc-300 mb-4">
+            <p className="text-zinc-700 mb-4">
               Learn how salary, taxes, and deductions work in {locale.name}.
             </p>
             <Link
               href={`/${locale.slug}/guides/salary-after-tax-by-country`}
-              className="inline-block bg-zinc-800 text-white px-6 py-3 rounded-lg hover:bg-zinc-700 transition dark:bg-zinc-200 dark:text-zinc-900"
+              className="inline-block bg-zinc-800 text-white px-6 py-3 rounded-lg hover:bg-zinc-700 transition"
             >
               Read Salary Guide
             </Link>
@@ -141,7 +141,7 @@ export default async function SalaryHubPage(props: { params: Promise<{ locale: s
                 <Link
                   key={s.stateSlug}
                   href={`/${locale.slug}/average-salary/${s.stateSlug}`}
-                  className="border rounded-lg p-4 hover:border-blue-400 transition text-zinc-700 dark:text-zinc-300 hover:text-blue-600 dark:hover:text-blue-400"
+                  className="border rounded-lg p-4 hover:border-blue-400 transition text-zinc-700 hover:text-blue-600"
                 >
                   {s.stateName}
                 </Link>
@@ -157,7 +157,7 @@ export default async function SalaryHubPage(props: { params: Promise<{ locale: s
               <Link
                 key={p.slug}
                 href={`/${locale.slug}/salary/${p.slug}`}
-                className="border rounded-lg p-4 hover:border-blue-400 transition text-zinc-700 dark:text-zinc-300 hover:text-blue-600 dark:hover:text-blue-400"
+                className="border rounded-lg p-4 hover:border-blue-400 transition text-zinc-700 hover:text-blue-600"
               >
                 {p.name}
               </Link>
@@ -170,15 +170,15 @@ export default async function SalaryHubPage(props: { params: Promise<{ locale: s
           <div className="space-y-4">
             {content.faqs.map((faq, i) => (
               <div key={i} className="border-b pb-4">
-                <h3 className="font-medium text-zinc-800 dark:text-zinc-200 mb-2">{faq.question}</h3>
-                <p className="text-zinc-600 dark:text-zinc-400">{faq.answer}</p>
+                <h3 className="font-medium text-zinc-800 mb-2">{faq.question}</h3>
+                <p className="text-zinc-600">{faq.answer}</p>
               </div>
             ))}
           </div>
         </section>
 
-        <section className="text-sm text-zinc-500 dark:text-zinc-500">
-          <h2 className="text-lg font-semibold text-zinc-700 dark:text-zinc-300 mb-2">Sources</h2>
+        <section className="text-sm text-zinc-500">
+          <h2 className="text-lg font-semibold text-zinc-700 mb-2">Sources</h2>
           <ul className="list-disc pl-6 space-y-1">
             <li>Bureau of Labor Statistics - Occupational Employment and Wage Statistics</li>
             <li>US Census Bureau - American Community Survey</li>
