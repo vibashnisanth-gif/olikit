@@ -6,6 +6,7 @@ import { professions } from "@/lib/content/professions-data"
 import { Shell } from "@/components/shell"
 import { formatSalaryBySlug, formatSalary, slugToCurrency, convertSalary } from "@/lib/currency"
 import { SalaryComparisonCalculator } from "@/components/salary-comparison-calculator"
+import { CustomOfferComparator } from "@/components/custom-offer-comparator"
 import type { CurrencyCode } from "@/lib/currency"
 
 export const metadata: Metadata = {
@@ -63,6 +64,8 @@ export default function ComparePage() {
       </section>
 
       <SalaryComparisonCalculator />
+
+      <CustomOfferComparator />
 
       <section className="rounded-xl border border-amber-200 bg-amber-50 px-6 py-4 sm:px-8">
         <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5">
