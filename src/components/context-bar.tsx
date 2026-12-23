@@ -1,6 +1,6 @@
 "use client"
 
-import { COUNTRY_FLAGS } from "@/lib/content/country-registry"
+import { CountryFlag } from "@/components/ui/country-flag"
 import { trackCountrySwitch } from "@/lib/tracking"
 
 type Props = {
@@ -23,14 +23,13 @@ const BAR_STYLES: Record<string, string> = {
 
 export function ContextBar({ slug, name, currencyCode, taxAuthority }: Props) {
   if (!slug) return null
-  const flag = COUNTRY_FLAGS[slug] || "🌍"
   const style = BAR_STYLES[slug] || BAR_STYLES.global
 
   return (
     <div className={`sticky top-0 z-40 ${style}`}>
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-1.5">
         <span className="flex min-w-0 items-center gap-1.5 text-xs font-semibold tracking-wide truncate">
-          <span className="text-sm leading-none shrink-0">{flag}</span>
+          <CountryFlag slug={slug} size="sm" />
           <span className="truncate">{name}</span>
           <span className="hidden sm:inline text-[11px] font-normal opacity-75 truncate">
             &bull; {currencyCode} &bull; {taxAuthority}

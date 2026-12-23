@@ -4,6 +4,7 @@ import { getDateModified } from "@/lib/seo/freshness"
 import { locales, getLocale } from "@/lib/seo/locales"
 import { getProfession } from "@/lib/content/professions-data"
 import { getAllCountries, COUNTRY_FLAGS, toUSD } from "@/lib/content/country-registry"
+import { CountryFlag } from "@/components/ui/country-flag"
 import { TaxCalculator } from "@/calculators/tax"
 import { Shell } from "@/components/shell"
 import { HeaderNew } from "@/components/homepage/header-new"
@@ -268,7 +269,7 @@ export default function GlobalHomePage() {
             </div>
             {displayCountries.map((c) => (
               <div key={c.slug} className="grid items-center gap-[18px] border-b px-[18px] py-4 text-[13px] last:border-b-0 transition-colors hover:bg-[var(--blue-soft)]" style={{ borderColor: "var(--line)", gridTemplateColumns: "1.2fr 1fr 120px" }}>
-                <div><a href={`/${c.slug}`} className="font-extrabold">{COUNTRY_FLAGS[c.slug]} {c.name}</a></div>
+                <div><a href={`/${c.slug}`} className="inline-flex items-center gap-2 font-extrabold"><CountryFlag slug={c.slug} size="sm" /> {c.name}</a></div>
                 <div style={{ color: "var(--muted)" }}>{countryDescriptions[c.slug] || "Financial context"}</div>
                 <div className="text-right"><a className="text-[12px] font-extrabold" style={{ color: "var(--blue)" }} href={`/${c.slug}`}>→</a></div>
               </div>
@@ -372,7 +373,7 @@ export default function GlobalHomePage() {
                 return (
                   <div key={r.slug} className="grid items-center gap-4 border-b px-[18px] py-4 text-[13px] last:border-b-0" style={{ borderColor: "#30302d", gridTemplateColumns: "55px 1fr 90px 110px" }}>
                     <div className="tabular-nums" style={{ color: "#9A9A94" }}>{String(i + 1).padStart(2, "0")}</div>
-                    <div className="font-bold">{r.flag} {r.name}</div>
+                    <div className="flex items-center gap-2 font-bold"><CountryFlag slug={r.slug} size="sm" /> {r.name}</div>
                     <div className="text-right font-extrabold tabular-nums">{score}</div>
                     <div className="text-right text-[11px]" style={{ color: "#8DD4AC" }}>{trend}</div>
                   </div>

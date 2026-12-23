@@ -4,8 +4,8 @@ import { usePathname } from "next/navigation"
 import { getCountry } from "@/lib/content/country-registry"
 import { getSiteIntelligence } from "@/lib/site-intelligence"
 import { ContextBar } from "./context-bar"
-import { Header } from "./header"
-import { Footer } from "./footer"
+import { HeaderNew } from "./homepage/header-new"
+import { FooterNew } from "./homepage/footer-new"
 import { Breadcrumbs } from "./breadcrumbs"
 import { CookieConsent } from "./cookie-consent"
 import { PageTracker } from "@/lib/analytics/page-tracker"
@@ -42,15 +42,15 @@ export function Shell({ children, localeSlug, customHeader, customFooter, bare }
   }
 
   return (
-    <div className="flex flex-col min-h-full">
+    <div className="flex flex-col min-h-full" style={{ background: "var(--paper)", color: "var(--ink)" }}>
       <ContextBar slug={country?.slug ?? null} name={country?.name ?? null} currencyCode={country?.currencyCode ?? ""} taxAuthority={country?.taxAuthority ?? ""} />
       <PageTracker />
-      {customHeader ?? <Header currentSlug={country?.slug ?? null} />}
+      {customHeader ?? <HeaderNew />}
       <main className="flex-1 mx-auto w-full max-w-6xl px-4 py-8 sm:py-10 min-w-0">
         <Breadcrumbs />
         {children}
       </main>
-      {customFooter ?? <Footer currentSlug={country?.slug ?? null} />}
+      {customFooter ?? <FooterNew />}
       <CookieConsent />
     </div>
   )

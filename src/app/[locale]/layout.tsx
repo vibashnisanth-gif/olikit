@@ -3,9 +3,9 @@ import { notFound } from "next/navigation"
 import { getLocale, locales as allLocales } from "@/lib/seo/locales"
 import { buildMetadata } from "@/lib/seo/metadata"
 import { ContextBar } from "@/components/context-bar"
-import { Header } from "@/components/header"
+import { HeaderNew } from "@/components/homepage/header-new"
 import { Breadcrumbs } from "@/components/breadcrumbs"
-import { Footer } from "@/components/footer"
+import { FooterNew } from "@/components/homepage/footer-new"
 import { CookieConsent } from "@/components/cookie-consent"
 import { PageTracker } from "@/lib/analytics/page-tracker"
 
@@ -34,15 +34,15 @@ export default async function LocaleLayout({
   const name = locale.name
 
   return (
-    <div className="flex flex-col min-h-full">
+    <div className="flex flex-col min-h-full" style={{ background: "var(--paper)", color: "var(--ink)" }}>
       <ContextBar slug={slug} name={name} currencyCode={locale.currency.code} taxAuthority={locale.taxAuthority} />
       <PageTracker />
-      <Header currentSlug={slug} />
+      <HeaderNew />
       <main className="flex-1 mx-auto w-full max-w-6xl px-4 py-8 sm:py-10 min-w-0">
         <Breadcrumbs />
         {children}
       </main>
-      <Footer currentSlug={slug} />
+      <FooterNew />
       <CookieConsent />
     </div>
   )

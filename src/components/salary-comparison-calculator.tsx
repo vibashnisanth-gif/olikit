@@ -3,6 +3,7 @@
 import { useState, useMemo, useEffect } from "react"
 import { professions } from "@/lib/content/professions-data"
 import { getAllCountries } from "@/lib/content/country-registry"
+import { CountryFlag } from "@/components/ui/country-flag"
 import { formatSalaryBySlug, slugToCurrency, convertSalary, formatSalary } from "@/lib/currency"
 import { TaxCalculator } from "@/calculators/tax"
 
@@ -162,7 +163,7 @@ export function SalaryComparisonCalculator() {
           <div key={r.slug} className="rounded-lg border border-zinc-200 bg-zinc-50 p-4">
             <div className="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-zinc-200">
               <span className="flex items-center gap-2 font-semibold text-zinc-900">
-                <span className="text-lg">{r.flag}</span>
+                <CountryFlag slug={r.slug} size="sm" />
                 {r.name}
               </span>
               <span
@@ -215,7 +216,7 @@ export function SalaryComparisonCalculator() {
               <tr key={r.slug} className="hover:bg-zinc-50 transition-colors">
                 <td className="py-3 pr-4 whitespace-nowrap">
                   <span className="flex items-center gap-2">
-                    <span className="text-lg">{r.flag}</span>
+                    <CountryFlag slug={r.slug} size="sm" />
                     <span className="font-medium text-zinc-900">{r.name}</span>
                     {showPPP && <span className="text-[10px] text-zinc-400">COL {r.colIndex}</span>}
                   </span>
