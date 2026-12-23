@@ -7,6 +7,7 @@ import { guides } from "@/lib/content/guide-templates"
 import { glossaryEntries } from "@/lib/content/glossary"
 import { researchReports } from "@/lib/content/research"
 import { stateDataSets } from "@/lib/content/state-data"
+import { COUNTRY_NAMES } from "@/lib/content/country-registry"
 
 type SearchResult = {
   label: string
@@ -23,12 +24,13 @@ export function SearchClient({ localeSlug }: Props) {
   const [query, setQuery] = useState("")
 
   const allResults: SearchResult[] = useMemo(() => {
+    const countryName = COUNTRY_NAMES[localeSlug] || "your country"
     const results: SearchResult[] = []
 
     for (const tool of tools) {
       results.push({
-        label: tool.name,
-        description: tool.description.replace("{country}", "your country"),
+        label: tool.name.replaceAll("{country}", countryName),
+        description: tool.description.replaceAll("{country}", countryName),
         href: `/${localeSlug}/tools/${tool.slug}`,
         category: "Calculator",
       })
@@ -36,8 +38,8 @@ export function SearchClient({ localeSlug }: Props) {
 
     for (const guide of guides) {
       results.push({
-        label: guide.name,
-        description: guide.description.replace("{country}", "your country"),
+        label: guide.name.replaceAll("{country}", countryName),
+        description: guide.description.replaceAll("{country}", countryName),
         href: `/${localeSlug}/guides/${guide.slug}`,
         category: "Guide",
       })

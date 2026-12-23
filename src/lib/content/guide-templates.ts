@@ -136,7 +136,7 @@ export const guides: Guide[] = [
     description:
       "Find the best tax software for filing your taxes in {country}. Compare features, pricing, and ease of use for top tax filing platforms.",
     metaTitleTemplate:
-      "Best Tax Software in {country} (2025) - Compare Top Tax Filing Platforms",
+      "Best Tax Software in {country} (2026) - Compare Top Tax Filing Platforms",
     metaDescriptionTemplate:
       "Compare the best tax software in {country}. Find affordable options, free filing, and expert-assisted tax preparation with our comprehensive guide.",
     keywords: [
@@ -157,7 +157,7 @@ export const guides: Guide[] = [
     description:
       "Compare the best investment platforms and trading apps available in {country}. Find low-fee options for stocks, ETFs, and managed portfolios.",
     metaTitleTemplate:
-      "Best Investment Platforms in {country} (2025) - Compare Trading Apps",
+      "Best Investment Platforms in {country} (2026) - Compare Trading Apps",
     metaDescriptionTemplate:
       "Compare the best investment platforms in {country}. Find low-fee trading apps, robo-advisors, and managed portfolios. Start investing with confidence.",
     keywords: [

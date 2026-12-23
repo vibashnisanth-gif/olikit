@@ -212,7 +212,7 @@ export default async function GuidePage({ params }: Props) {
                       : "text-zinc-700 hover:text-zinc-950"
                   }`}
                 >
-                  {g.name}
+                  {g.name.replaceAll("{country}", locale.name)}
                 </a>
               ))}
             </div>
