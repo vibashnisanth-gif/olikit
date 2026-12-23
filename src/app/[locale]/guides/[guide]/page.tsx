@@ -45,7 +45,8 @@ export default async function GuidePage({ params }: Props) {
   const content = generateGuideContent(guide, locale)
   const breadcrumbs = buildBreadcrumbs(locale)
 
-  const guideName = guide.name
+  const guideName = guide.name.replaceAll("{country}", locale.name)
+  const guideDescription = guide.description.replaceAll("{country}", locale.name)
   const schemas = [
     buildArticleJsonLd(content.h1, content.intro, path, locale),
     buildWebPageJsonLd(locale, path),
@@ -56,7 +57,7 @@ export default async function GuidePage({ params }: Props) {
     buildSpeakableJsonLd(),
     ...(content.faqs.length > 0 ? [buildFaqJsonLd(content.faqs)] : []),
     ...(content.steps && content.steps.length > 0
-      ? [buildHowToJsonLd(guideName, guide.description, content.steps.map((s) => ({ name: s.name, text: s.text })))]
+      ? [buildHowToJsonLd(guideName, guideDescription, content.steps.map((s) => ({ name: s.name, text: s.text })))]
       : []),
   ]
 

@@ -115,7 +115,7 @@ export const guides: Guide[] = [
     description:
       "Compare the best money transfer services for sending money internationally from {country}. Find low-fee options with great exchange rates.",
     metaTitleTemplate:
-      "Best Money Transfer Services in {country} (2025) - Compare Fees & Rates",
+      "Best Money Transfer Services in {country} (2026) - Compare Fees & Rates",
     metaDescriptionTemplate:
       "Compare the best money transfer services in {country}. See fees, exchange rates, and transfer speeds for Wise, Revolut, Remitly, and more. Save on international transfers.",
     keywords: [

@@ -65,11 +65,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     if (!pair) return {}
     const pc = generateProfessionComparison(pair.professionSlug, pair.pairA, pair.pairB)
     if (!pc) return {}
+    const canonicalLocale = pair.pairA === "us" || pair.pairB === "us" ? "us" : pair.pairA
+    const canonicalUrl = `${SITE_URL}/${canonicalLocale}/comparisons/${type}/${slug}`
     return {
       title: pc.h1,
       description: pc.metaDescription,
-      alternates: { canonical: `${SITE_URL}/${locale.slug}/comparisons/${type}/${slug}` },
-      openGraph: { title: pc.h1, description: pc.metaDescription, url: `${SITE_URL}/${locale.slug}/comparisons/${type}/${slug}`, siteName: "Olikit", locale: locale.code, type: "article" },
+      alternates: { canonical: canonicalUrl },
+      robots: locale.slug === canonicalLocale ? { index: true, follow: true } : { index: false, follow: true },
+      openGraph: { title: pc.h1, description: pc.metaDescription, url: canonicalUrl, siteName: "Olikit", locale: locale.code, type: "article" },
     }
   }
 
@@ -77,11 +80,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!pair) return {}
   const content = generateComparisonPage(pair.type, pair.pairA, pair.pairB, pair.regionA, pair.regionB)
   if (!content) return {}
+  const canonicalLocale = pair.pairA === "us" || pair.pairB === "us" ? "us" : pair.pairA
+  const canonicalUrl = `${SITE_URL}/${canonicalLocale}/comparisons/${type}/${slug}`
   return {
     title: content.h1,
     description: content.metaDescription,
-    alternates: { canonical: `${SITE_URL}/${locale.slug}/comparisons/${type}/${slug}` },
-    openGraph: { title: content.h1, description: content.metaDescription, url: `${SITE_URL}/${locale.slug}/comparisons/${type}/${slug}`, siteName: "Olikit", locale: locale.code, type: "article" },
+    alternates: { canonical: canonicalUrl },
+    robots: locale.slug === canonicalLocale ? { index: true, follow: true } : { index: false, follow: true },
+    openGraph: { title: content.h1, description: content.metaDescription, url: canonicalUrl, siteName: "Olikit", locale: locale.code, type: "article" },
   }
 }
 

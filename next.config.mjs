@@ -62,6 +62,31 @@ const nextConfig = {
         destination: "/us/best-states-for-cost-of-living",
         permanent: true,
       },
+      {
+        source: "/guides/:slug",
+        destination: "/us/guides/:slug",
+        permanent: true,
+      },
+      {
+        source: "/comparisons/tax/:slug",
+        destination: "/us/comparisons/tax/:slug",
+        permanent: true,
+      },
+      {
+        source: "/comparisons/profession-salary/:slug",
+        destination: "/us/comparisons/profession-salary/:slug",
+        permanent: true,
+      },
+      {
+        source: "/comparisons/cost-of-living/:slug",
+        destination: "/us/comparisons/cost-of-living/:slug",
+        permanent: true,
+      },
+      {
+        source: "/comparisons/purchasing-power/:slug",
+        destination: "/us/comparisons/purchasing-power/:slug",
+        permanent: true,
+      },
     ]
   },
   async headers() {

@@ -11,13 +11,7 @@ import { LastUpdated } from "@/components/last-updated"
 type Props = { params: Promise<{ locale: string; report: string }> }
 
 export async function generateStaticParams() {
-  const params: { locale: string; report: string }[] = []
-  for (const locale of locales) {
-    for (const report of researchReports) {
-      params.push({ locale: locale.slug, report: report.slug })
-    }
-  }
-  return params
+  return researchReports.map((report) => ({ locale: "us", report: report.slug }))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -25,11 +19,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const locale = getLocale(localeSlug)
   const report = getResearchReport(reportSlug)
   if (!locale || !report) return {}
+  const canonicalUrl = `${SITE_URL}/us/research/${report.slug}`
+  const isCanonical = locale.slug === "us"
   return {
-    title: `${report.title} - Research Report - Olikit`,
+    title: `${report.title} — Research Report`,
     description: report.metaDescription,
-    alternates: { canonical: `${SITE_URL}/${locale.slug}/research/${report.slug}` },
-    openGraph: { title: report.title, description: report.metaDescription, url: `${SITE_URL}/${locale.slug}/research/${report.slug}`, siteName: "Olikit", type: "article" },
+    alternates: { canonical: canonicalUrl },
+    robots: isCanonical ? { index: true, follow: true } : { index: false, follow: true },
+    openGraph: { title: report.title, description: report.metaDescription, url: canonicalUrl, siteName: "Olikit", type: "article" },
   }
 }
 

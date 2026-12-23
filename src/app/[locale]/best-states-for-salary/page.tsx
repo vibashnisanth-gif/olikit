@@ -12,17 +12,19 @@ import { LastUpdated } from "@/components/last-updated"
 type Props = { params: Promise<{ locale: string }> }
 
 export async function generateStaticParams() {
-  return locales.map((locale) => ({ locale: locale.slug }))
+  return [{ locale: "us" }]
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale: localeSlug } = await params
   const locale = getLocale(localeSlug)
   if (!locale) return {}
+  const isCanonical = locale.slug === "us"
   return {
     title: "US State Rankings - Salary, Cost of Living, Retirement & Housing",
     description: "Comprehensive US state rankings by average salary, cost of living, retirement friendliness, and home affordability. Compare all 50 states with official data.",
-    alternates: { canonical: `${SITE_URL}/${locale.slug}/best-states-for-salary` },
+    alternates: { canonical: `${SITE_URL}/us/best-states-for-salary` },
+    robots: isCanonical ? { index: true, follow: true } : { index: false, follow: true },
     openGraph: { title: "US State Rankings", description: "Compare states by salary, cost of living, retirement, and home affordability.", siteName: "Olikit", type: "website" },
   }
 }

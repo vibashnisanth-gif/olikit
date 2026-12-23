@@ -11,17 +11,19 @@ import { LastUpdated } from "@/components/last-updated"
 type Props = { params: Promise<{ locale: string }> }
 
 export async function generateStaticParams() {
-  return locales.map((locale) => ({ locale: locale.slug }))
+  return [{ locale: "us" }]
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale: localeSlug } = await params
   const locale = getLocale(localeSlug)
   if (!locale) return {}
+  const isCanonical = locale.slug === "us"
   return {
     title: "Best States for Retirement (2025-2026)",
     description: "Top US states ranked for retirement based on cost of living, tax friendliness, and healthcare costs. Find the best state to retire.",
-    alternates: { canonical: `${SITE_URL}/${locale.slug}/best-states-for-retirement` },
+    alternates: { canonical: `${SITE_URL}/us/best-states-for-retirement` },
+    robots: isCanonical ? { index: true, follow: true } : { index: false, follow: true },
   }
 }
 

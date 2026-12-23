@@ -72,6 +72,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.75,
     })
+
+    entries.push({
+      url: `${SITE_URL}/${locale.slug}/guides/best-money-transfer-services`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.85,
+    })
   }
 
   // Research reports (flagship editorial assets)
