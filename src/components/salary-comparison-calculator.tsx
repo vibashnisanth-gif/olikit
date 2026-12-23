@@ -176,6 +176,28 @@ export function SalaryComparisonCalculator() {
         </button>
       </div>
 
+      {/* Shareable headline verdict */}
+      {rows.length > 0 && (() => {
+        const topTakeHome = [...rows].sort((a, b) => b.takeHomeUsd - a.takeHomeUsd)[0]
+        const topPpp = [...rows].sort((a, b) => b.pppAdjusted - a.pppAdjusted)[0]
+        const roleName = professions.find((p) => p.id === selectedProfession)?.name ?? "This role"
+        return (
+          <div className="mt-5 rounded-xl border border-emerald-200 bg-emerald-50/70 px-4 py-3 text-sm text-zinc-800">
+            <span className="font-semibold text-emerald-900">Key takeaway:</span> For a{" "}
+            <strong>{roleName}</strong>, <strong>{topTakeHome.name}</strong> leads in raw take-home
+            pay (<strong>{topTakeHome.takeHomeUsdFormatted}</strong> USD)
+            {showPPP && topPpp ? (
+              <>
+                , while <strong>{topPpp.name}</strong> leads in purchasing-power-adjusted income (
+                <strong>{topPpp.pppAdjustedFormatted}</strong> USD PPP).
+              </>
+            ) : (
+              "."
+            )}
+          </div>
+        )
+      })()}
+
       {/* Mobile card layout (<640px) to eliminate horizontal overflow */}
       <div className="mt-6 space-y-3 sm:hidden">
         {rows.map((r) => (

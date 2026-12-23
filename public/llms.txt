@@ -20,7 +20,7 @@ Olikit helps professionals, job seekers, and remote workers compare what an inco
 ## Country Hubs & Calculators
 - [United States](https://olikit.com/us): Salaries, IRS tax calculator, mortgage calculator, all 50 states, and [Send Money from US to India (2026)](https://olikit.com/us/guides/send-money-us-to-india).
 - [United Kingdom](https://olikit.com/uk): Salaries, HMRC tax calculator, [Best Money Transfer Services in the UK (2026)](https://olikit.com/uk/guides/best-money-transfer-services), and [Send Money from UK to India (2026)](https://olikit.com/uk/guides/send-money-uk-to-india).
-- [Australia](https://olikit.com/au): Salaries, ATO tax calculator, and state hubs.
+- [Australia](https://olikit.com/au): Salaries, ATO tax calculator, state hubs, and [Send Money from Australia to India (2026)](https://olikit.com/au/guides/send-money-au-to-india).
 - [Canada](https://olikit.com/ca): Salaries, CRA tax calculator, and provincial hubs.
 - [New Zealand](https://olikit.com/nz): Salaries and IRD tax calculator.
 - [Singapore](https://olikit.com/sg): Salaries and IRAS tax calculator.

@@ -97,6 +97,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.85,
       })
     }
+
+    if (locale.slug === "au") {
+      entries.push({
+        url: `${SITE_URL}/au/guides/send-money-au-to-india`,
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.85,
+      })
+      entries.push({
+        url: `${SITE_URL}/comparisons/london-vs-new-york-software-engineer`,
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.85,
+      })
+    }
   }
 
   // Research reports (flagship editorial assets)
