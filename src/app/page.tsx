@@ -36,6 +36,20 @@ const organizationJsonLd = {
   name: "Olikit",
   url: SITE_URL,
   description: "Career and financial intelligence platform helping professionals compare salaries, taxes and living costs across countries.",
+  publishingPrinciples: `${SITE_URL}/editorial-policy`,
+  correctionsPolicy: `${SITE_URL}/contact`,
+  department: {
+    "@type": "Organization",
+    name: "Olikit Editorial & Research Team",
+    url: `${SITE_URL}/about`,
+  },
+  knowsAbout: [
+    "International salary benchmarks",
+    "National income tax and payroll contributions",
+    "Purchasing power parity (PPP)",
+    "Cost of living comparisons",
+    "International money transfers",
+  ],
 }
 
 const webSiteJsonLd = {
