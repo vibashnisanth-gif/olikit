@@ -111,6 +111,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: "monthly",
         priority: 0.85,
       })
+      entries.push({
+        url: `${SITE_URL}/comparisons/toronto-vs-sydney-software-engineer`,
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.85,
+      })
+      entries.push({
+        url: `${SITE_URL}/comparisons/singapore-vs-bengaluru-software-engineer`,
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.85,
+      })
     }
   }
 

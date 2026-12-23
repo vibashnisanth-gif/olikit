@@ -218,6 +218,31 @@ export default function ComparePage() {
       </section>
 
       <section className="rounded-xl border border-zinc-200 bg-white px-6 py-8 shadow-sm sm:px-10">
+        <h2 className="mb-2 text-lg font-semibold text-zinc-950 sm:text-xl">City Comparisons &amp; Corridor Guides</h2>
+        <p className="mb-6 text-sm leading-6 text-zinc-500">
+          Deep-dive take-home pay after rent and real international money transfer costs.
+        </p>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            { label: "London vs New York (SWE)", href: "/comparisons/london-vs-new-york-software-engineer" },
+            { label: "Toronto vs Sydney (SWE)", href: "/comparisons/toronto-vs-sydney-software-engineer" },
+            { label: "Singapore vs Bengaluru (SWE)", href: "/comparisons/singapore-vs-bengaluru-software-engineer" },
+            { label: "Send Money: UK → India", href: "/uk/guides/send-money-uk-to-india" },
+            { label: "Send Money: US → India", href: "/us/guides/send-money-us-to-india" },
+            { label: "Send Money: Australia → India", href: "/au/guides/send-money-au-to-india" },
+          ].map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              className="rounded-lg border border-zinc-200 bg-zinc-50 px-4 py-3 text-sm font-medium text-zinc-900 hover:border-emerald-300 hover:bg-emerald-50/50 transition-colors"
+            >
+              {item.label} →
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <section className="rounded-xl border border-zinc-200 bg-white px-6 py-8 shadow-sm sm:px-10">
         <h2 className="mb-6 text-lg font-semibold text-zinc-950 sm:text-xl">Quick Country Facts</h2>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {countries.map((c) => (

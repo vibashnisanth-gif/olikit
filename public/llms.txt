@@ -9,7 +9,7 @@ Olikit helps professionals, job seekers, and remote workers compare what an inco
 - [Global Salary Comparison Tool](https://olikit.com/compare): Interactive cross-country salary, tax, and PPP comparison calculator with shareable URLs.
 - [Career Intelligence Index](https://olikit.com/professions): Directory of 21 professions with salary benchmarks across 7 countries.
 - [Global Rankings](https://olikit.com/rankings): Highest-paying countries and cities for software engineers, data scientists, and product managers.
-- [Salary Comparisons Hub](https://olikit.com/comparisons): Side-by-side country and cross-profession comparisons.
+- [Salary Comparisons Hub](https://olikit.com/comparisons): Side-by-side country, city ([London vs New York](https://olikit.com/comparisons/london-vs-new-york-software-engineer), [Toronto vs Sydney](https://olikit.com/comparisons/toronto-vs-sydney-software-engineer), [Singapore vs Bengaluru](https://olikit.com/comparisons/singapore-vs-bengaluru-software-engineer)), and cross-profession comparisons.
 
 ## Flagship 2026 Research Reports
 - [Global Tech Salary Index 2026](https://olikit.com/research/global-salary-index-2026): Composite Olikit Global Salary Score (OGSS) across 12 profiled jurisdictions (7 core hubs + 5 benchmarked tech markets).
