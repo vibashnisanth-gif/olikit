@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useMemo } from "react"
+import { useState, useMemo, useEffect } from "react"
 import { getAllCountries } from "@/lib/content/country-registry"
 import { CountryFlag } from "@/components/ui/country-flag"
 import { slugToCurrency, convertSalary, formatSalary } from "@/lib/currency"
@@ -25,6 +25,46 @@ export function CustomOfferComparator() {
   const [countryB, setCountryB] = useState("uk")
   const [salaryB, setSalaryB] = useState(88000)
   const [filingStatus, setFilingStatus] = useState<"single" | "married">("single")
+  const [copied, setCopied] = useState(false)
+
+  useEffect(() => {
+    try {
+      const params = new URLSearchParams(window.location.search)
+      const parseOffer = (raw: string | null) => {
+        if (!raw) return null
+        const [slug, amtStr] = raw.split(":")
+        const amt = Number(amtStr)
+        if (slug && countries.some((c) => c.slug === slug) && Number.isFinite(amt) && amt >= 0) {
+          return { slug, amt }
+        }
+        return null
+      }
+      const offerA = parseOffer(params.get("a"))
+      const offerB = parseOffer(params.get("b"))
+      if (offerA) {
+        setCountryA(offerA.slug)
+        setSalaryA(offerA.amt)
+      }
+      if (offerB) {
+        setCountryB(offerB.slug)
+        setSalaryB(offerB.amt)
+      }
+    } catch {}
+  }, [countries])
+
+  const handleCopyOfferLink = async () => {
+    try {
+      const url = new URL(window.location.href)
+      url.searchParams.set("a", `${countryA}:${salaryA}`)
+      url.searchParams.set("b", `${countryB}:${salaryB}`)
+      url.hash = "custom-offer-mode"
+      await navigator.clipboard.writeText(url.toString())
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    } catch {
+      setCopied(false)
+    }
+  }
 
   const compute = (slug: string, gross: number) => {
     const safeGross = Number.isFinite(gross) && gross > 0 ? gross : 0
@@ -201,12 +241,45 @@ export function CustomOfferComparator() {
       </div>
 
       {/* Winner verdict */}
-      <div className="mt-5 rounded-xl border border-emerald-200 bg-emerald-50/70 px-4 py-3 text-sm text-zinc-800">
-        <strong>Verdict:</strong> <strong>{cashWinner.name}</strong> wins on raw cash take-home by{" "}
-        <strong>{formatSalary(cashDiff, "USD")}/yr</strong>. Adjusted for cost of living (PPP),{" "}
-        <strong>{pppWinner.name}</strong> comes out ahead by{" "}
-        <strong>{formatSalary(pppDiff, "USD")}/yr</strong>.
+      <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-200 bg-emerald-50/70 px-4 py-3 text-sm text-zinc-800">
+        <div>
+          <strong>Verdict:</strong> <strong>{cashWinner.name}</strong> wins on raw cash take-home by{" "}
+          <strong>{formatSalary(cashDiff, "USD")}/yr</strong>. Adjusted for cost of living (PPP),{" "}
+          <strong>{pppWinner.name}</strong> comes out ahead by{" "}
+          <strong>{formatSalary(pppDiff, "USD")}/yr</strong>.
+        </div>
+        <button
+          type="button"
+          onClick={handleCopyOfferLink}
+          className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-emerald-300 bg-white px-3 py-1.5 text-xs font-medium text-emerald-900 shadow-sm hover:bg-emerald-50 transition-colors cursor-pointer"
+        >
+          <svg
+            width="13"
+            height="13"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            {copied ? (
+              <path d="M20 6 9 17l-5-5" />
+            ) : (
+              <>
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+              </>
+            )}
+          </svg>
+          {copied ? "Link copied!" : "Copy offer link"}
+        </button>
       </div>
+      <p className="mt-2.5 text-[11px] text-zinc-500">
+        Models progressive national income tax plus mandatory employee payroll contributions (FICA,
+        NI, Medicare levy, CPP/EI, ACC, CPF, Cess). Excludes state/provincial taxes and rent.
+      </p>
     </section>
   )
 }
